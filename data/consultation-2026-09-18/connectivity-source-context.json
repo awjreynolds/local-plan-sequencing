@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "record_kind": "published_connectivity_source_context",
+  "context_date": "2026-09-18",
+  "purpose": "Reader-facing qualified public source context for the published connectivity reassessment. This record adds locators and provenance qualifications without changing the computed observations.",
+  "status": "QUALIFIED_PUBLIC_CONTEXT_INTEGRATED",
+  "source_origin_rule": "An official explanatory or landing page is not treated as proof that retained local bytes were historically downloaded from that URL. Current payload equivalence or attribute-level agreement is recorded separately and does not establish historical origin of the retained bytes.",
+  "retained_guidance_manifest": {
+    "path": "references/consultation-2026-09-18/connectivity-source-context/manifest.json",
+    "scope": "Three core official explanatory pages retained with response headers, capture timestamps, URLs, byte counts and SHA-256 values.",
+    "captured_at": "2026-09-18T23:00:39Z"
+  },
+  "official_sources": [
+    {
+      "id": "ons-ruc2011-methodology",
+      "role": "ONS RUC2011 methodology and small-area download landing page",
+      "url": "https://www.ons.gov.uk/methodology/geography/geographicalproducts/ruralurbanclassifications/2011ruralurbanclassification",
+      "publisher": "Office for National Statistics",
+      "accessed": "2026-09-18",
+      "locator_kind": "official methodology/landing page",
+      "scope": "The page identifies RUC2011 at output-area level as the base classification and directs users to the Open Geography Portal for small-area data, user guide and methodology report.",
+      "exact_retained_payload_proof": false,
+      "local_capture": {
+        "path": "references/consultation-2026-09-18/connectivity-source-context/ons-ruc2011-methodology.html",
+        "headers_path": "references/consultation-2026-09-18/connectivity-source-context/ons-ruc2011-methodology.html.headers.txt",
+        "captured_at": "2026-09-18T23:00:39Z",
+        "bytes": 37203,
+        "sha256": "40d4c52585de0aec6bb535bf341e50acec9aff6b534bf6df0bcadd9df80ed85a",
+        "status": "HTTP/2 200",
+        "content_type": "text/html;charset=utf-8"
+      },
+      "current_dataset_match": {
+        "retrieval_record": "research/launch-2026-09-18/connectivity-current-payload-retrieval.json",
+        "dataset_url": "https://geoportal.statistics.gov.uk/datasets/53360acabd1e4567bc4b8d35081b36ff/about",
+        "download_url": "https://www.arcgis.com/sharing/rest/content/items/53360acabd1e4567bc4b8d35081b36ff/data?f=json",
+        "official_download_sha256": "8a76522d31c6b4eb58444edf0c382d24640b60892e97c39daf75cc1809efc3cc",
+        "local_features_checked": 583,
+        "classification_mismatches": 0,
+        "attribute_match_scope": "OA11CD-keyed RUC11CD/RUC11 values match local RUCOA11CD/RUCOA11NM for every retained B&NES feature.",
+        "local_geojson_geometry_origin": "UNKNOWN",
+        "current_geometry_match": {
+          "verification_record": "research/launch-2026-09-18/connectivity-ons-geometry-verification.json",
+          "verification_record_sha256": "4ab0dce64fe1fe8c68cd1aba05177d59d9312af7faa0ed2a4e56c8854aa7e464",
+          "service_item_url": "https://www.arcgis.com/sharing/rest/content/items/b2f8a8abdea94e7a9cddc6909be22875?f=json",
+          "service_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/OA_EW_BGC_with_RUCOA11/FeatureServer",
+          "query_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/OA_EW_BGC_with_RUCOA11/FeatureServer/0/query?where=lad11cd%3D%27E06000022%27&outFields=oa11cd%2Clad11cd%2CRUCOA11CD%2CRUCOA11NM&returnGeometry=true&outSR=4326&f=geojson",
+          "official_response_sha256": "0313dc6e74045d3be2b85510c0646d713c17cc889cf5a748ef1f897eaf6666b2",
+          "official_features_checked": 583,
+          "local_features_checked": 583,
+          "crs_normalization": "Both parsed GeoJSON FeatureCollections declare EPSG:4326; the official query requested outSR=4326 and the deterministic comparison sorted complete features by OA11CD.",
+          "canonical_sorted_feature_sha256": "a8b16cd7be8e16d8e0f3f5e47fbc050e687927a5d96fc2f198de103bfd09d0b2",
+          "matching_ids": 583,
+          "property_mismatches": 0,
+          "geometry_mismatches": 0,
+          "raw_byte_equal": false,
+          "historical_local_capture_route": "UNKNOWN",
+          "qualification": "The current official ONS OA11 BGC/RUC Feature Service matches all 583 retained identifiers, classifications and polygon coordinates after explicit EPSG:4326 normalization; historical local capture route/date remains UNKNOWN."
+        }
+      }
+    },
+    {
+      "id": "dft-data-guidance",
+      "role": "DfT connectivity data and methodology guidance",
+      "url": "https://connectivity-tool-lite.dft.gov.uk/help/understand-the-data",
+      "publisher": "Department for Transport",
+      "accessed": "2026-09-18",
+      "locator_kind": "official explanatory page",
+      "scope": "Explains the 100-metre grid, connectivity metric, data sources, score construction and limitations.",
+      "exact_retained_payload_proof": false,
+      "local_capture": {
+        "path": "references/consultation-2026-09-18/connectivity-source-context/dft-understand-the-data.html",
+        "headers_path": "references/consultation-2026-09-18/connectivity-source-context/dft-understand-the-data.html.headers.txt",
+        "captured_at": "2026-09-18T23:00:39Z",
+        "bytes": 49150,
+        "sha256": "2b5ba52d0998b5b0079cd460c69e2afb67d7b3b8e79557c65943e014e32223ce",
+        "status": "HTTP/2 200",
+        "content_type": "text/html"
+      }
+    },
+    {
+      "id": "dft-matrix-guidance",
+      "role": "DfT Connectivity Matrix interpretation guidance",
+      "url": "https://connectivity-tool-lite.dft.gov.uk/help/interpreting-connectivity-scores",
+      "publisher": "Department for Transport",
+      "accessed": "2026-09-18",
+      "locator_kind": "official explanatory page",
+      "scope": "Explains percentile thresholds, the six comparison classes, and how the ONS RUC2011 classification is used. The linked current public script now exposes the exact current Matrix payload URL; its fresh response matches the retained matrix byte-for-byte, while the retained file’s historical origin remains unknown.",
+      "exact_retained_payload_proof": false,
+      "local_capture": {
+        "path": "references/consultation-2026-09-18/connectivity-source-context/dft-interpreting-connectivity-scores.html",
+        "headers_path": "references/consultation-2026-09-18/connectivity-source-context/dft-interpreting-connectivity-scores.html.headers.txt",
+        "captured_at": "2026-09-18T23:00:39Z",
+        "bytes": 59598,
+        "sha256": "6011db77a8fb5bcf136865140cf0d0b59b64f4422a9324e9281112c507a16652",
+        "status": "HTTP/2 200",
+        "content_type": "text/html"
+      },
+      "current_payload_equivalence": {
+        "retrieval_record": "research/launch-2026-09-18/connectivity-current-payload-retrieval.json",
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/connectivity-matrix.json",
+        "sha256": "a9629452ef7010314ed8be68104adca62655f9d02cfd74ae9f38668654e667e1",
+        "bytes": 46447,
+        "top_level_entries": 35,
+        "byte_equal_to_retained": true,
+        "historical_origin_of_retained_file": "UNKNOWN"
+      }
+    }
+  ],
+  "retained_inputs": [
+    {
+      "path": "sources/ons_ruc2011_banes_oa.geojson",
+      "sha256": "501e4a9088a263e137af29826f42f698e544e4a61ef3164a2af00ba116c47703",
+      "bytes": 660656,
+      "local_snapshot_facts": {
+        "type": "FeatureCollection",
+        "features": 583,
+        "crs": "EPSG:4326"
+      },
+      "exact_historical_origin": "UNKNOWN",
+      "public_locator_ids": [
+        "ons-ruc2011-methodology"
+      ],
+      "current_official_attribute_match": {
+        "retrieval_record": "research/launch-2026-09-18/connectivity-current-payload-retrieval.json",
+        "dataset_download_sha256": "8a76522d31c6b4eb58444edf0c382d24640b60892e97c39daf75cc1809efc3cc",
+        "local_features_checked": 583,
+        "classification_mismatches": 0,
+        "qualification": "Current official ONS CSV attributes match all 583 retained OA records; the CSV does not contain polygon geometry, so local GeoJSON geometry origin remains UNKNOWN."
+      },
+      "current_official_geometry_match": {
+        "verification_record": "research/launch-2026-09-18/connectivity-ons-geometry-verification.json",
+        "verification_record_sha256": "4ab0dce64fe1fe8c68cd1aba05177d59d9312af7faa0ed2a4e56c8854aa7e464",
+        "official_service_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/OA_EW_BGC_with_RUCOA11/FeatureServer",
+        "official_query_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/OA_EW_BGC_with_RUCOA11/FeatureServer/0/query?where=lad11cd%3D%27E06000022%27&outFields=oa11cd%2Clad11cd%2CRUCOA11CD%2CRUCOA11NM&returnGeometry=true&outSR=4326&f=geojson",
+        "official_response_sha256": "0313dc6e74045d3be2b85510c0646d713c17cc889cf5a748ef1f897eaf6666b2",
+        "features_checked": 583,
+        "crs_normalization": "EPSG:4326 (identity; both inputs declare EPSG:4326)",
+        "canonical_sorted_feature_sha256": "a8b16cd7be8e16d8e0f3f5e47fbc050e687927a5d96fc2f198de103bfd09d0b2",
+        "matching_ids": 583,
+        "property_mismatches": 0,
+        "geometry_mismatches": 0,
+        "qualification": "Current official service content matches all retained geometry and classification records; historical local capture route/date remains UNKNOWN.",
+        "parent_review": {
+          "path": "research/launch-2026-09-18/connectivity-ons-geometry-parent-review.json",
+          "sha256": "af04267043f7458d00fb2403a19ea8812f89d140ef9938a53cac9632b8458ef2",
+          "status": "PASS_CURRENT_OFFICIAL_CONTENT_EQUIVALENCE",
+          "reviewed_record_sha256": "4ab0dce64fe1fe8c68cd1aba05177d59d9312af7faa0ed2a4e56c8854aa7e464",
+          "source_hashes_verified": [
+            {
+              "path": "references/consultation-2026-09-18/connectivity-ons-geometry/ons-arcgis-search-oa11-boundaries.json",
+              "sha256": "b481b70f865d06f7c21f539dc4b0a95eb03d01a5131a513079eb163091573110"
+            },
+            {
+              "path": "references/consultation-2026-09-18/connectivity-ons-geometry/ons-arcgis-search-boundaries.json",
+              "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+            },
+            {
+              "path": "references/consultation-2026-09-18/connectivity-ons-geometry/ons-oa11-bgc-item.json",
+              "sha256": "22df2eedaa2eb4181b91a7ce12553f2aa9a1db3cb42570e242ffdbd7e0b1b097"
+            },
+            {
+              "path": "references/consultation-2026-09-18/connectivity-ons-geometry/ons-oa11-bgc-service.json",
+              "sha256": "7195b78acb039478eac72c341ed2df399551bffa51b499610bc5aa6f5b7c49f1"
+            },
+            {
+              "path": "references/consultation-2026-09-18/connectivity-ons-geometry/ons-oa11-bgc-layer.json",
+              "sha256": "7ae1ab5de24192e0d041790fdbe482ba25ce0438f26eeab5795305170be0f679"
+            },
+            {
+              "path": "references/consultation-2026-09-18/connectivity-ons-geometry/ons-oa11-bgc-banes-count.json",
+              "sha256": "52954448f462198004dc9bec6c7b0146e5417eda77f4c797a6bcea79cd098e6f"
+            },
+            {
+              "path": "references/consultation-2026-09-18/connectivity-ons-geometry/ons-oa11-bgc-banes-geojson.json",
+              "sha256": "0313dc6e74045d3be2b85510c0646d713c17cc889cf5a748ef1f897eaf6666b2"
+            }
+          ],
+          "model_inputs_changed": false,
+          "historical_limit": "Current authoritative service equivalence does not establish the historical capture route or date. No capacity or planning merits inference."
+        }
+      }
+    },
+    {
+      "path": "sources/dft/connectivity-matrix.json",
+      "sha256": "a9629452ef7010314ed8be68104adca62655f9d02cfd74ae9f38668654e667e1",
+      "bytes": 46447,
+      "local_snapshot_facts": {
+        "top_level_entries": 35,
+        "threshold_fields": "P10 through P90 in national and ruralUrban tables"
+      },
+      "exact_historical_origin": "UNKNOWN",
+      "public_locator_ids": [
+        "dft-data-guidance",
+        "dft-matrix-guidance"
+      ],
+      "current_official_payload_equivalence": {
+        "retrieval_record": "research/launch-2026-09-18/connectivity-current-payload-retrieval.json",
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/connectivity-matrix.json",
+        "response_sha256": "a9629452ef7010314ed8be68104adca62655f9d02cfd74ae9f38668654e667e1",
+        "response_bytes": 46447,
+        "top_level_entries": 35,
+        "byte_equal_to_retained": true,
+        "qualification": "Current equivalence is verified; historical origin of the retained file remains UNKNOWN."
+      }
+    }
+  ],
+  "verified_tile_captures": {
+    "url_template": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/{x}/{y}.pbf",
+    "zoom": 15,
+    "required_tile_count": 350,
+    "captured_url_count": 350,
+    "verification_basis": "Each required tile URL and SHA-256 remains recorded in outputs/provenance.json; the independent review reproduced the required 350-tile union and matched the retained bytes.",
+    "underlying_score_reference_date": "UNKNOWN",
+    "qualification": "The verified URL template and tile captures are separate from the unknown historical origin of the retained ONS geometry and DfT threshold matrix. Capture time does not establish the underlying DfT score reference date."
+  },
+  "locator_review": {
+    "path": "research/launch-2026-09-18/connectivity-source-locator-review.json",
+    "sha256": "e8f5983f137963b33f68875f4672fe4b2daec3dafb2933e051c908c6cc3b5802"
+  },
+  "current_geometry_verification": {
+    "verification_record": "research/launch-2026-09-18/connectivity-ons-geometry-verification.json",
+    "verification_record_sha256": "4ab0dce64fe1fe8c68cd1aba05177d59d9312af7faa0ed2a4e56c8854aa7e464",
+    "service_item_url": "https://www.arcgis.com/sharing/rest/content/items/b2f8a8abdea94e7a9cddc6909be22875?f=json",
+    "service_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/OA_EW_BGC_with_RUCOA11/FeatureServer",
+    "query_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/OA_EW_BGC_with_RUCOA11/FeatureServer/0/query?where=lad11cd%3D%27E06000022%27&outFields=oa11cd%2Clad11cd%2CRUCOA11CD%2CRUCOA11NM&returnGeometry=true&outSR=4326&f=geojson",
+    "official_response_sha256": "0313dc6e74045d3be2b85510c0646d713c17cc889cf5a748ef1f897eaf6666b2",
+    "official_features_checked": 583,
+    "local_features_checked": 583,
+    "crs_normalized_to": "EPSG:4326",
+    "crs_normalization": "Both parsed GeoJSON FeatureCollections declare EPSG:4326; the official query requested outSR=4326 and the deterministic comparison sorted complete features by OA11CD.",
+    "canonical_sorted_feature_sha256": "a8b16cd7be8e16d8e0f3f5e47fbc050e687927a5d96fc2f198de103bfd09d0b2",
+    "matching_ids": 583,
+    "property_mismatches": 0,
+    "geometry_mismatches": 0,
+    "raw_byte_equal": false,
+    "historical_local_capture_route": "UNKNOWN",
+    "parent_review": {
+      "path": "research/launch-2026-09-18/connectivity-ons-geometry-parent-review.json",
+      "sha256": "af04267043f7458d00fb2403a19ea8812f89d140ef9938a53cac9632b8458ef2",
+      "status": "PASS_CURRENT_OFFICIAL_CONTENT_EQUIVALENCE",
+      "reviewed_record_sha256": "4ab0dce64fe1fe8c68cd1aba05177d59d9312af7faa0ed2a4e56c8854aa7e464",
+      "source_hashes_verified": [
+        {
+          "path": "references/consultation-2026-09-18/connectivity-ons-geometry/ons-arcgis-search-oa11-boundaries.json",
+          "sha256": "b481b70f865d06f7c21f539dc4b0a95eb03d01a5131a513079eb163091573110"
+        },
+        {
+          "path": "references/consultation-2026-09-18/connectivity-ons-geometry/ons-arcgis-search-boundaries.json",
+          "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67"
+        },
+        {
+          "path": "references/consultation-2026-09-18/connectivity-ons-geometry/ons-oa11-bgc-item.json",
+          "sha256": "22df2eedaa2eb4181b91a7ce12553f2aa9a1db3cb42570e242ffdbd7e0b1b097"
+        },
+        {
+          "path": "references/consultation-2026-09-18/connectivity-ons-geometry/ons-oa11-bgc-service.json",
+          "sha256": "7195b78acb039478eac72c341ed2df399551bffa51b499610bc5aa6f5b7c49f1"
+        },
+        {
+          "path": "references/consultation-2026-09-18/connectivity-ons-geometry/ons-oa11-bgc-layer.json",
+          "sha256": "7ae1ab5de24192e0d041790fdbe482ba25ce0438f26eeab5795305170be0f679"
+        },
+        {
+          "path": "references/consultation-2026-09-18/connectivity-ons-geometry/ons-oa11-bgc-banes-count.json",
+          "sha256": "52954448f462198004dc9bec6c7b0146e5417eda77f4c797a6bcea79cd098e6f"
+        },
+        {
+          "path": "references/consultation-2026-09-18/connectivity-ons-geometry/ons-oa11-bgc-banes-geojson.json",
+          "sha256": "0313dc6e74045d3be2b85510c0646d713c17cc889cf5a748ef1f897eaf6666b2"
+        }
+      ],
+      "model_inputs_changed": false,
+      "historical_limit": "Current authoritative service equivalence does not establish the historical capture route or date. No capacity or planning merits inference."
+    },
+    "status": "PASS_CURRENT_OFFICIAL_GEOMETRY_MATCH_AFTER_EXPLICIT_EPSG4326_NORMALIZATION; HISTORICAL_LOCAL_CAPTURE_ORIGIN_UNRESOLVED",
+    "features_compared": 583
+  },
+  "reader_facing_qualification": "The reassessment is reproducible from the retained, hash-bound local inputs. A fresh response from the current official DfT Matrix endpoint is byte-for-byte equal to the retained 35-entry threshold matrix. The current official ONS RUC CSV matches the classification attributes of all 583 retained B&NES OA records, and the current official ONS OA11 BGC/RUC Feature Service matches all 583 retained identifiers, classifications and polygon coordinates after explicit EPSG:4326 normalization. These checks establish current source/content equivalence, not the historical origin, route or date of the retained DfT matrix or local GeoJSON file. The 350 score-tile captures have a verified DfT URL template and per-tile hash records. This provenance qualification does not change the calculated observations.",
+  "current_payload_retrieval": {
+    "path": "research/launch-2026-09-18/connectivity-current-payload-retrieval.json",
+    "sha256": "25a219afa5129698d7cd09da6508411e4d5f134353ea378b87305711b91dfde9",
+    "status": "PASS_DFT_CURRENT_EQUIVALENCE_WITH_QUALIFIED_ONS_ATTRIBUTE_MATCH; LOCAL_ONS_GEOMETRY_ORIGIN_UNRESOLVED",
+    "dft_matrix": {
+      "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/connectivity-matrix.json",
+      "response_sha256": "a9629452ef7010314ed8be68104adca62655f9d02cfd74ae9f38668654e667e1",
+      "response_bytes": 46447,
+      "top_level_entries": 35,
+      "byte_equal_to_retained": true,
+      "current_payload_verified_from": "literal relative fetch path in retained-page-linked official chunk DgIcbH-w.js",
+      "historical_origin_of_retained_matrix": "UNKNOWN"
+    },
+    "ons_ruc": {
+      "dataset_url": "https://geoportal.statistics.gov.uk/datasets/53360acabd1e4567bc4b8d35081b36ff/about",
+      "download_url": "https://www.arcgis.com/sharing/rest/content/items/53360acabd1e4567bc4b8d35081b36ff/data?f=json",
+      "download_sha256": "8a76522d31c6b4eb58444edf0c382d24640b60892e97c39daf75cc1809efc3cc",
+      "local_features_checked": 583,
+      "classification_mismatches": 0,
+      "local_geojson_geometry_origin": "UNKNOWN"
+    }
+  }
+}

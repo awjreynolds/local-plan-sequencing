@@ -1,0 +1,13 @@
+{
+  "policy": "4.10",
+  "method": "four named reference features, nearest DfT square to each, equal-weight arithmetic mean; point proxy only",
+  "mean_score": 72.25,
+  "sample_count": 4,
+  "peer_groups": [
+    "urbanCityAndTown"
+  ],
+  "peer_percentile_display": "76.2",
+  "illustrative_grade": "C",
+  "boundary_status": "No numbered Policy 4.10 polygon in Council sitesv100 KMZ; this framework covers multiple opportunity areas",
+  "source": "Council 2025 masterplan physical p51; OSM Nominatim named-feature coordinates captured 10 December 2026"
+}

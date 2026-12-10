@@ -1,0 +1,3159 @@
+{
+  "schema_version": "1.0",
+  "evidence_date": "2026-09-18",
+  "baseline": "Published current area policies; no pre-launch geometry or quantities",
+  "review_status": "BOUNDED_INDEPENDENT_PROJECTION_REVIEW_PASSED",
+  "method": "Retain all source-bound current quantities and units; separately identify a qualified 51-policy dwelling-scope inventory containing numerical and unquantified records and 57 published mapped policies. These scopes are not interchangeable. Unknown demand is not zero; application-stage and conditional components are not automatically additional.",
+  "inputs": [
+    {
+      "path": "data/consultation-2026-09-18/topic-reviews/hra-current-policy-quantities.json",
+      "sha256": "6acd34f34989e7a43575924e9acf94bbdf116e9e4c20bbd30d4d5eb1f7b418da"
+    },
+    {
+      "path": "data/consultation-2026-09-18/mapped-sites.json",
+      "sha256": "8b3ab08625a8c6fe808208988c11a6d583cde0d8487123dbd848e3055131fb35"
+    },
+    {
+      "path": "data/infrastructure/scope-exclusions.json",
+      "sha256": "b95e9ad44a54ba4a040c3f65432db482bb4182508f78169b7d00c9cd9f2caf71"
+    }
+  ],
+  "records": [
+    {
+      "policy": "2.1",
+      "site": "Bath Quays North & Bath College",
+      "area": "Bath",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter2.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter2.pdf",
+        "sha256": "34280d8cb88d2040bb357c0aba6c6cbc38ab043028cdd5af52e12b57c7eb74dd",
+        "physical_pdf_pages": [
+          33,
+          34,
+          35,
+          36
+        ],
+        "locator": "Current Chapter2.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 38,000 sq.m. (GIA) of new floorspace",
+          "value": 38000,
+          "unit": "sq m",
+          "qualifier": "around",
+          "component": "Bath Quays North whole allocation; mixed-use floorspace",
+          "status": "QUANTIFIED",
+          "basis": "GIA",
+          "comparability_key": "bqn_total_floorspace",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            33
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "A minimum of 20,000 sq.m. gross of office floorspace",
+          "value": 20000,
+          "unit": "sq m",
+          "qualifier": "minimum",
+          "component": "Bath Quays North office component",
+          "status": "QUANTIFIED",
+          "basis": "gross; Class E(g)(i)",
+          "comparability_key": "bqn_office",
+          "quantity_id": "current-2",
+          "physical_pdf_pages": [
+            33
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "A minimum of 70 residential units",
+          "value": 70,
+          "unit": "units",
+          "qualifier": "minimum",
+          "component": "Bath Quays North residential component",
+          "status": "QUANTIFIED",
+          "comparability_key": "bqn_residential",
+          "quantity_id": "current-3",
+          "physical_pdf_pages": [
+            33
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "Around 60 residential flats",
+          "value": 60,
+          "unit": "flats",
+          "qualifier": "around; anticipated if intensification is demonstrated",
+          "component": "Bath College conditional component",
+          "status": "QUANTIFIED",
+          "comparability_key": "bath_college_residential",
+          "quantity_id": "current-4",
+          "physical_pdf_pages": [
+            33
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "Around 4,500sqm of employment floorspace",
+          "value": 4500,
+          "unit": "sq m",
+          "qualifier": "around; anticipated if intensification is demonstrated",
+          "component": "Bath College conditional employment component",
+          "status": "QUANTIFIED",
+          "basis": "Class E",
+          "comparability_key": "bath_college_employment",
+          "quantity_id": "current-5",
+          "physical_pdf_pages": [
+            33
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": ">=70",
+        "status": "MINIMUM_COMPONENT_ONLY",
+        "basis": "Minimum 70 residential units at Bath Quays North. The around-60-flat Bath College component is conditional and is retained separately, not added to the minimum. No finite whole-policy upper bound is established.",
+        "quantity_ids": [
+          "current-3"
+        ],
+        "excluded_conditional_quantity_ids": [
+          "current-4"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "2.1",
+        "locator": "Placemark ExtendedData Policy = Policy 2.1: Bath Quays North &amp; Bath College"
+      }
+    },
+    {
+      "policy": "2.2",
+      "site": "Green Park Station (A) And Sydenham Park(B) Sites",
+      "area": "Bath",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter2.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter2.pdf",
+        "sha256": "34280d8cb88d2040bb357c0aba6c6cbc38ab043028cdd5af52e12b57c7eb74dd",
+        "physical_pdf_pages": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45
+        ],
+        "locator": "Current Chapter2.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "over 500 units",
+          "value": 500,
+          "unit": "units",
+          "qualifier": "over",
+          "component": "Sydenham Park residential component",
+          "status": "QUANTIFIED",
+          "comparability_key": "sydenham_residential",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            42
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "around 14,000sqm GIA",
+          "value": 14000,
+          "unit": "sq m",
+          "qualifier": "around",
+          "component": "Sydenham Park employment floorspace",
+          "status": "QUANTIFIED",
+          "basis": "GIA",
+          "comparability_key": "sydenham_employment",
+          "quantity_id": "current-2",
+          "physical_pdf_pages": [
+            42
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "around 7,000sqm net sales floorspace",
+          "value": 7000,
+          "unit": "sq m",
+          "qualifier": "around; subject to retail-centre competition qualification",
+          "component": "Sydenham Park retail component",
+          "status": "QUANTIFIED",
+          "basis": "net sales floorspace",
+          "comparability_key": "sydenham_retail",
+          "quantity_id": "current-3",
+          "physical_pdf_pages": [
+            42
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "around 150 beds",
+          "value": 150,
+          "unit": "beds",
+          "qualifier": "around",
+          "component": "Sydenham Park hotel component",
+          "status": "QUANTIFIED",
+          "comparability_key": "sydenham_hotel",
+          "quantity_id": "current-4",
+          "physical_pdf_pages": [
+            42
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "unquantified",
+        "status": "COMPONENTS_REQUIRE_RECONCILIATION",
+        "basis": "The over-500-unit Sydenham Park component is not a reconciled whole-policy C3 dwelling total; mixed residential uses and existing/committed components must remain distinct.",
+        "quantity_ids": []
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "2.2",
+        "locator": "Placemark ExtendedData Policy = Policy 2.2: Green Park Station West and Sydenham Park"
+      }
+    },
+    {
+      "policy": "2.3",
+      "site": "North Bank, Bath Riverside",
+      "area": "Bath",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter2.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter2.pdf",
+        "sha256": "34280d8cb88d2040bb357c0aba6c6cbc38ab043028cdd5af52e12b57c7eb74dd",
+        "physical_pdf_pages": [
+          47,
+          48,
+          49
+        ],
+        "locator": "Current Chapter2.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "176 dwellings",
+          "value": 176,
+          "unit": "dwellings",
+          "qualifier": "planning permission; works commenced",
+          "component": "Council Depot and former Recycling Centre subcomponent",
+          "status": "QUANTIFIED",
+          "comparability_key": "council_depot_permission",
+          "note": "This is one component within a multi-site allocation; it is not stated as the capacity of the whole allocation.",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            48
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "unquantified",
+        "status": "COMPONENTS_REQUIRE_RECONCILIATION",
+        "basis": "The 176 dwellings are an approved, commenced subcomponent. They are not a quantified net additional whole-policy demand or a second demand credit; retained separately without treating them as a whole-policy lower bound.",
+        "quantity_ids": []
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "2.3",
+        "locator": "Placemark ExtendedData Policy=2.3; Policy nam=North Bank"
+      }
+    },
+    {
+      "policy": "2.4",
+      "site": "Stable Yard Industrial Estate",
+      "area": "Bath",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter2.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter2.pdf",
+        "sha256": "34280d8cb88d2040bb357c0aba6c6cbc38ab043028cdd5af52e12b57c7eb74dd",
+        "physical_pdf_pages": [
+          53,
+          54
+        ],
+        "locator": "Current Chapter2.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "existing quantum of commercial floorspace",
+          "value": null,
+          "unit": "commercial floorspace",
+          "qualifier": "existing quantum; unquantified",
+          "component": "whole allocation redevelopment",
+          "status": "UNQUANTIFIED_NOT_ZERO",
+          "comparability_key": "existing_commercial_quantum",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            53
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "unquantified",
+        "status": "UNQUANTIFIED_RESIDENTIAL_OR_MIXED_USE",
+        "basis": "No reconciled C3 dwelling quantity is established by the reviewed policy. Unknown demand is retained, not replaced by zero. Employment, PBSA and other development quantities are retained in their own units.",
+        "quantity_ids": []
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "2.4",
+        "locator": "Placemark ExtendedData Policy = Policy 2.4: Stable Yard Industrial Estate"
+      }
+    },
+    {
+      "policy": "2.5",
+      "site": "Roseberry Place",
+      "area": "Bath",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter2.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter2.pdf",
+        "sha256": "34280d8cb88d2040bb357c0aba6c6cbc38ab043028cdd5af52e12b57c7eb74dd",
+        "physical_pdf_pages": [
+          57,
+          58
+        ],
+        "locator": "Current Chapter2.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "a minimum of 1,000 sqm of flexible Class E(g) floorspace",
+          "value": 1000,
+          "unit": "sq m",
+          "qualifier": "minimum",
+          "component": "employment component",
+          "status": "QUANTIFIED",
+          "basis": "flexible Class E(g)",
+          "comparability_key": "employment_floorspace",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            57
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "unquantified",
+        "status": "UNQUANTIFIED_RESIDENTIAL_OR_MIXED_USE",
+        "basis": "No reconciled C3 dwelling quantity is established by the reviewed policy. Unknown demand is retained, not replaced by zero. Employment, PBSA and other development quantities are retained in their own units.",
+        "quantity_ids": []
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "2.5",
+        "locator": "Placemark ExtendedData Policy = Policy 2.5: Roseberry Place"
+      }
+    },
+    {
+      "policy": "2.6",
+      "site": "Lower Bristol Road Group of Sites",
+      "area": "Bath",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter2.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter2.pdf",
+        "sha256": "34280d8cb88d2040bb357c0aba6c6cbc38ab043028cdd5af52e12b57c7eb74dd",
+        "physical_pdf_pages": [
+          61,
+          62
+        ],
+        "locator": "Current Chapter2.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "existing quantum of commercial floorspace on each individual site",
+          "value": null,
+          "unit": "commercial floorspace",
+          "qualifier": "existing quantum per site; unquantified",
+          "component": "each site within group allocation",
+          "status": "UNQUANTIFIED_NOT_ZERO",
+          "comparability_key": "existing_commercial_quantum",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            61
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "unquantified",
+        "status": "UNQUANTIFIED_RESIDENTIAL_OR_MIXED_USE",
+        "basis": "No reconciled C3 dwelling quantity is established by the reviewed policy. Unknown demand is retained, not replaced by zero. Employment, PBSA and other development quantities are retained in their own units.",
+        "quantity_ids": []
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "2.6",
+        "locator": "Placemark ExtendedData Policy = Policy 2.6: Lower Bristol Road Group of Sites"
+      }
+    },
+    {
+      "policy": "2.7",
+      "site": "The Production Quarter",
+      "area": "Bath",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter2.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter2.pdf",
+        "sha256": "34280d8cb88d2040bb357c0aba6c6cbc38ab043028cdd5af52e12b57c7eb74dd",
+        "physical_pdf_pages": [
+          66,
+          67
+        ],
+        "locator": "Current Chapter2.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 25,000sqm GIA",
+          "value": 25000,
+          "unit": "sq m",
+          "qualifier": "around; net increase",
+          "component": "whole allocation business space",
+          "status": "QUANTIFIED",
+          "basis": "GIA; Use Classes E(g), B2 and B8",
+          "comparability_key": "business_space",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            66
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "unquantified",
+        "status": "CONDITIONAL_RESIDENTIAL_EXCEPTION",
+        "basis": "No reconciled C3 dwelling quantity is established by the reviewed policy. Unknown demand is retained, not replaced by zero. Employment, PBSA and other development quantities are retained in their own units.",
+        "quantity_ids": []
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "2.7",
+        "locator": "Placemark ExtendedData Policy = Policy 2.7: The Production Quarter"
+      }
+    },
+    {
+      "policy": "2.8",
+      "site": "Julian Road (rear of St James's Square)",
+      "area": "Bath",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter2.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter2.pdf",
+        "sha256": "34280d8cb88d2040bb357c0aba6c6cbc38ab043028cdd5af52e12b57c7eb74dd",
+        "physical_pdf_pages": [
+          70
+        ],
+        "locator": "Current Chapter2.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "Re-provide the existing quantum of employment floorspace",
+          "value": null,
+          "unit": "employment floorspace",
+          "qualifier": "existing quantum; unquantified",
+          "component": "whole allocation redevelopment",
+          "status": "UNQUANTIFIED_NOT_ZERO",
+          "comparability_key": "existing_employment_quantum",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            70
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "unquantified",
+        "status": "UNQUANTIFIED_RESIDENTIAL_OR_MIXED_USE",
+        "basis": "No reconciled C3 dwelling quantity is established by the reviewed policy. Unknown demand is retained, not replaced by zero. Employment, PBSA and other development quantities are retained in their own units.",
+        "quantity_ids": []
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "2.8",
+        "locator": "Placemark ExtendedData Policy = Policy 2.8: Julian Road (rear of St James’s Square)"
+      }
+    },
+    {
+      "policy": "2.9",
+      "site": "Kingswood School Playing Fields",
+      "area": "Bath",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter2.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter2.pdf",
+        "sha256": "34280d8cb88d2040bb357c0aba6c6cbc38ab043028cdd5af52e12b57c7eb74dd",
+        "physical_pdf_pages": [
+          73,
+          74,
+          75,
+          76,
+          77
+        ],
+        "locator": "Current Chapter2.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 90 homes",
+          "value": 90,
+          "unit": "homes",
+          "qualifier": "around; subject to further site-capacity assessment",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            73
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "90",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "2.9",
+        "locator": "Placemark ExtendedData Policy = Policy 2.9: Kingswood School Playing Fields"
+      }
+    },
+    {
+      "policy": "2.10",
+      "site": "Bath Equestrian Centre",
+      "area": "Bath",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter2.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter2.pdf",
+        "sha256": "34280d8cb88d2040bb357c0aba6c6cbc38ab043028cdd5af52e12b57c7eb74dd",
+        "physical_pdf_pages": [
+          80,
+          81,
+          82,
+          83
+        ],
+        "locator": "Current Chapter2.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 40 homes",
+          "value": 40,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            80
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "40",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "2.10",
+        "locator": "Placemark ExtendedData Policy = Policy 2.10: Bath Equestrian Centre"
+      }
+    },
+    {
+      "policy": "2.11",
+      "site": "North of Napier Road",
+      "area": "Bath",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter2.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter2.pdf",
+        "sha256": "34280d8cb88d2040bb357c0aba6c6cbc38ab043028cdd5af52e12b57c7eb74dd",
+        "physical_pdf_pages": [
+          86,
+          87,
+          88,
+          89
+        ],
+        "locator": "Current Chapter2.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 40 homes",
+          "value": 40,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            86
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "40",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "2.11",
+        "locator": "Placemark ExtendedData Policy = Policy 2.11: North of Napier Road"
+      }
+    },
+    {
+      "policy": "2.12",
+      "site": "Car Park adjacent to Combe Park",
+      "area": "Bath",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter2.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter2.pdf",
+        "sha256": "34280d8cb88d2040bb357c0aba6c6cbc38ab043028cdd5af52e12b57c7eb74dd",
+        "physical_pdf_pages": [
+          91,
+          92,
+          93
+        ],
+        "locator": "Current Chapter2.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 30 homes",
+          "value": 30,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            91
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "30",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "2.12",
+        "locator": "Placemark ExtendedData Policy = Policy 2.12: Car Park adjacent to Combe Park"
+      }
+    },
+    {
+      "policy": "2.13",
+      "site": "Land East of Station Road",
+      "area": "Bath",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter2.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter2.pdf",
+        "sha256": "34280d8cb88d2040bb357c0aba6c6cbc38ab043028cdd5af52e12b57c7eb74dd",
+        "physical_pdf_pages": [
+          95,
+          96,
+          97,
+          98
+        ],
+        "locator": "Current Chapter2.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 20 homes",
+          "value": 20,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            95
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "20",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "2.13",
+        "locator": "Placemark ExtendedData Policy = Policy 2.13: Land East of Station Road"
+      }
+    },
+    {
+      "policy": "2.14",
+      "site": "SW of the Odd Down Park & Ride site",
+      "area": "Bath",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter2.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter2.pdf",
+        "sha256": "34280d8cb88d2040bb357c0aba6c6cbc38ab043028cdd5af52e12b57c7eb74dd",
+        "physical_pdf_pages": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "locator": "Current Chapter2.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "The capacity and extent of employment development will be determined by the ecological assessment",
+          "value": null,
+          "unit": "employment development capacity",
+          "qualifier": "conditional; unquantified pending detailed ecological assessment",
+          "component": "whole allocation employment development",
+          "status": "UNQUANTIFIED_NOT_ZERO",
+          "comparability_key": "employment_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            101
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": false,
+        "expression": "unquantified",
+        "status": "NON_RESIDENTIAL_POLICY",
+        "basis": "The allocation policy identifies employment development and associated ecological, utility and access requirements; it does not allocate homes or a residential component in the reviewed policy text.",
+        "quantity_ids": []
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "2.14",
+        "locator": "Placemark ExtendedData Policy = Policy 2.14: SW of the Odd Down Park &amp; Ride site"
+      }
+    },
+    {
+      "policy": "3.1",
+      "site": "North Keynsham",
+      "area": "Keynsham and northern corridor",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter3.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter3.pdf",
+        "sha256": "4ec6e990a0d0a69a5a32c0cd3dcf716407e20d274c8c5501c0d30de47d46e9c4",
+        "physical_pdf_pages": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "locator": "Current Chapter3.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 1,450-1,700 homes",
+          "value": [
+            1450,
+            1700
+          ],
+          "unit": "homes",
+          "qualifier": "around range",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            26
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "a minimum of 3.5ha employment land",
+          "value": 3.5,
+          "unit": "ha",
+          "qualifier": "minimum",
+          "component": "whole allocation employment land",
+          "status": "QUANTIFIED",
+          "comparability_key": "employment_land",
+          "quantity_id": "current-2",
+          "physical_pdf_pages": [
+            26
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "1450-1700",
+        "status": "APPROXIMATE_RANGE_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "3.1",
+        "locator": "Placemark ExtendedData Policy = Policy 3.1: North Keynsham"
+      }
+    },
+    {
+      "policy": "3.2",
+      "site": "East of Avon Mill Lane",
+      "area": "Keynsham and northern corridor",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter3.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter3.pdf",
+        "sha256": "4ec6e990a0d0a69a5a32c0cd3dcf716407e20d274c8c5501c0d30de47d46e9c4",
+        "physical_pdf_pages": [
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "locator": "Current Chapter3.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 100 homes",
+          "value": 100,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            36
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "100",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "3.2",
+        "locator": "Placemark ExtendedData Policy = Policy 3.2: East of Avon Mill Lane"
+      }
+    },
+    {
+      "policy": "3.3",
+      "site": "Ashton Way and the Labbott Car Parks",
+      "area": "Keynsham and northern corridor",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter3.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter3.pdf",
+        "sha256": "4ec6e990a0d0a69a5a32c0cd3dcf716407e20d274c8c5501c0d30de47d46e9c4",
+        "physical_pdf_pages": [
+          43,
+          44,
+          45,
+          46
+        ],
+        "locator": "Current Chapter3.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 30 homes",
+          "value": 30,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential component",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            43
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "a minimum of: a) 3,920sqm of Class E(g)",
+          "value": 3920,
+          "unit": "sq m",
+          "qualifier": "minimum",
+          "component": "whole allocation employment component",
+          "status": "QUANTIFIED",
+          "basis": "Class E(g) offices/research and development",
+          "comparability_key": "employment_floorspace",
+          "quantity_id": "current-2",
+          "physical_pdf_pages": [
+            43
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "30",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "3.3",
+        "locator": "Placemark ExtendedData Policy = Policy 3.3: Ashton Way and the Labbott Car Parks"
+      }
+    },
+    {
+      "policy": "3.4",
+      "site": "West Keynsham",
+      "area": "Keynsham and northern corridor",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter3.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter3.pdf",
+        "sha256": "4ec6e990a0d0a69a5a32c0cd3dcf716407e20d274c8c5501c0d30de47d46e9c4",
+        "physical_pdf_pages": [
+          49,
+          50,
+          51,
+          52,
+          53,
+          54
+        ],
+        "locator": "Current Chapter3.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 480 homes",
+          "value": 480,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity; current Policy 3.4 West Keynsham",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            49
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "480",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "3.4",
+        "locator": "Placemark ExtendedData Policy = Policy 3.4: West Keynsham"
+      }
+    },
+    {
+      "policy": "3.5",
+      "site": "South West Keynsham",
+      "area": "Keynsham and northern corridor",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter3.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter3.pdf",
+        "sha256": "4ec6e990a0d0a69a5a32c0cd3dcf716407e20d274c8c5501c0d30de47d46e9c4",
+        "physical_pdf_pages": [
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64
+        ],
+        "locator": "Current Chapter3.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 950 homes",
+          "value": 950,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity; current Policy 3.5 South West Keynsham",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            57
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "950",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "3.5",
+        "locator": "Placemark ExtendedData Policy = Policy 3.5: South West Keynsham"
+      }
+    },
+    {
+      "policy": "3.6",
+      "site": "South East Keynsham",
+      "area": "Keynsham and northern corridor",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter3.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter3.pdf",
+        "sha256": "4ec6e990a0d0a69a5a32c0cd3dcf716407e20d274c8c5501c0d30de47d46e9c4",
+        "physical_pdf_pages": [
+          68,
+          69,
+          70,
+          71,
+          72,
+          73
+        ],
+        "locator": "Current Chapter3.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 390 homes",
+          "value": 390,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            68
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "390",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "3.6",
+        "locator": "Placemark ExtendedData Policy = Policy 3.6: South East Keynsham"
+      }
+    },
+    {
+      "policy": "3.7",
+      "site": "West Saltford",
+      "area": "Keynsham and northern corridor",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter3.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter3.pdf",
+        "sha256": "4ec6e990a0d0a69a5a32c0cd3dcf716407e20d274c8c5501c0d30de47d46e9c4",
+        "physical_pdf_pages": [
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86
+        ],
+        "locator": "Current Chapter3.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 960 homes",
+          "value": 960,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            80
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "960",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "3.7",
+        "locator": "Placemark ExtendedData Policy = Policy 3.7: West Saltford"
+      }
+    },
+    {
+      "policy": "3.8",
+      "site": "South Saltford",
+      "area": "Keynsham and northern corridor",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter3.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter3.pdf",
+        "sha256": "4ec6e990a0d0a69a5a32c0cd3dcf716407e20d274c8c5501c0d30de47d46e9c4",
+        "physical_pdf_pages": [
+          90,
+          91,
+          92,
+          93,
+          94,
+          95
+        ],
+        "locator": "Current Chapter3.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 330 homes",
+          "value": 330,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            90
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "330",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "3.8",
+        "locator": "Placemark ExtendedData Policy = Policy 3.8: South Saltford"
+      }
+    },
+    {
+      "policy": "3.9",
+      "site": "Hicks Gate",
+      "area": "Keynsham and northern corridor",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter3.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter3.pdf",
+        "sha256": "4ec6e990a0d0a69a5a32c0cd3dcf716407e20d274c8c5501c0d30de47d46e9c4",
+        "physical_pdf_pages": [
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115
+        ],
+        "locator": "Current Chapter3.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 2,000 homes",
+          "value": 2000,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            104
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "2000",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "3.9",
+        "locator": "Placemark ExtendedData Policy = Policy 3.9: Hicks Gate"
+      }
+    },
+    {
+      "policy": "3.10",
+      "site": "Devonport House",
+      "area": "Keynsham and northern corridor",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter3.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter3.pdf",
+        "sha256": "4ec6e990a0d0a69a5a32c0cd3dcf716407e20d274c8c5501c0d30de47d46e9c4",
+        "physical_pdf_pages": [
+          118,
+          119,
+          120,
+          121
+        ],
+        "locator": "Current Chapter3.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 50 homes",
+          "value": 50,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential component",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            118
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "a minimum of 1,000 sqm",
+          "value": 1000,
+          "unit": "sq m",
+          "qualifier": "minimum",
+          "component": "whole allocation employment component",
+          "status": "QUANTIFIED",
+          "basis": "Class E(g)",
+          "comparability_key": "employment_floorspace",
+          "quantity_id": "current-2",
+          "physical_pdf_pages": [
+            118
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "50",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "3.10",
+        "locator": "Placemark ExtendedData Policy = Policy 3.10: Devonport House"
+      }
+    },
+    {
+      "policy": "3.11",
+      "site": "Durley Farm",
+      "area": "Keynsham and northern corridor",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter3.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter3.pdf",
+        "sha256": "4ec6e990a0d0a69a5a32c0cd3dcf716407e20d274c8c5501c0d30de47d46e9c4",
+        "physical_pdf_pages": [
+          124,
+          125,
+          126
+        ],
+        "locator": "Current Chapter3.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "Approximately 10,000 sqm",
+          "value": 10000,
+          "unit": "sq m",
+          "qualifier": "approximately",
+          "component": "whole allocation employment floorspace",
+          "status": "QUANTIFIED",
+          "basis": "Class E(g), B2 and B8",
+          "comparability_key": "employment_floorspace",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            124
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": false,
+        "expression": "unquantified",
+        "status": "NON_RESIDENTIAL_POLICY",
+        "basis": "The allocation policy is for employment land in Classes E(g), B2 and B8. The policy text does not allocate homes or a residential component, so it is excluded from dwelling demand while its site infrastructure requirements remain policy evidence.",
+        "quantity_ids": []
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "3.11",
+        "locator": "Placemark ExtendedData Policy = Policy 3.11: Durley Farm"
+      }
+    },
+    {
+      "policy": "3.12",
+      "site": "North Whitchurch Village – Secondary School",
+      "area": "Keynsham and northern corridor",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter3.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter3.pdf",
+        "sha256": "4ec6e990a0d0a69a5a32c0cd3dcf716407e20d274c8c5501c0d30de47d46e9c4",
+        "physical_pdf_pages": [
+          131,
+          132,
+          133
+        ],
+        "locator": "Current Chapter3.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "Deliver a new secondary school",
+          "value": null,
+          "unit": "school development",
+          "qualifier": "unquantified; no school-place count in current policy",
+          "component": "whole allocation community infrastructure",
+          "status": "UNQUANTIFIED_NOT_ZERO",
+          "comparability_key": "school_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            131
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": false,
+        "expression": "unquantified",
+        "status": "INFRASTRUCTURE_SHARED_PROJECT",
+        "basis": "This policy allocates a new secondary school and associated facilities rather than homes. Its infrastructure requirement is assessed as a shared project serving the linked North Whitchurch and corridor housing allocations; it must remain visible in the infrastructure scope even though it is outside the dwelling inventory.",
+        "quantity_ids": []
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "3.12",
+        "locator": "Placemark ExtendedData Policy = Policy 3.12: North Whitchurch Village Secondary School"
+      }
+    },
+    {
+      "policy": "3.13",
+      "site": "East Whitchurch Village",
+      "area": "Keynsham and northern corridor",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter3.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter3.pdf",
+        "sha256": "4ec6e990a0d0a69a5a32c0cd3dcf716407e20d274c8c5501c0d30de47d46e9c4",
+        "physical_pdf_pages": [
+          136,
+          137,
+          138,
+          139,
+          140,
+          141
+        ],
+        "locator": "Current Chapter3.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 1,040 homes",
+          "value": 1040,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            136
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "1040",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "3.13",
+        "locator": "Placemark ExtendedData Policy = Policy 3.13: East Whitchurch Village"
+      }
+    },
+    {
+      "policy": "3.14",
+      "site": "South-west Whitchurch Village",
+      "area": "Keynsham and northern corridor",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter3.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter3.pdf",
+        "sha256": "4ec6e990a0d0a69a5a32c0cd3dcf716407e20d274c8c5501c0d30de47d46e9c4",
+        "physical_pdf_pages": [
+          145,
+          146,
+          147,
+          148,
+          149,
+          150,
+          151
+        ],
+        "locator": "Current Chapter3.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 700 homes",
+          "value": 700,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            145
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "700",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "3.14",
+        "locator": "Placemark ExtendedData Policy = Policy 3.14: South-West Whitchurch Village"
+      }
+    },
+    {
+      "policy": "4.1",
+      "site": "South Peasedown",
+      "area": "Somer Valley",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter4.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter4.pdf",
+        "sha256": "af88f69743c46d1f1dd474e0941adea1f56e6e75d96b31a1a1c5139cacf96568",
+        "physical_pdf_pages": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "locator": "Current Chapter4.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 860 homes",
+          "value": 860,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            21
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "860",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "4.1",
+        "locator": "Placemark ExtendedData Policy = Policy 4.1: South Peasedown"
+      }
+    },
+    {
+      "policy": "4.2",
+      "site": "Land adjacent to Bath Business Park",
+      "area": "Somer Valley",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter4.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter4.pdf",
+        "sha256": "af88f69743c46d1f1dd474e0941adea1f56e6e75d96b31a1a1c5139cacf96568",
+        "physical_pdf_pages": [
+          30,
+          31,
+          32,
+          33
+        ],
+        "locator": "Current Chapter4.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "56,175 sqm of employment floor space",
+          "value": 56175,
+          "unit": "sq m",
+          "qualifier": "minimum",
+          "component": "whole allocation employment floorspace",
+          "status": "QUANTIFIED",
+          "basis": "Class E(g), B2 and B8",
+          "comparability_key": "employment_floorspace",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            30
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "21,400 – Office",
+          "value": 21400,
+          "unit": "sq m",
+          "qualifier": "component minimum",
+          "component": "office component",
+          "status": "QUANTIFIED",
+          "comparability_key": "employment_office",
+          "quantity_id": "current-2",
+          "physical_pdf_pages": [
+            30
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "21,400 – Industrial",
+          "value": 21400,
+          "unit": "sq m",
+          "qualifier": "component minimum",
+          "component": "industrial component",
+          "status": "QUANTIFIED",
+          "comparability_key": "employment_industrial",
+          "quantity_id": "current-3",
+          "physical_pdf_pages": [
+            30
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "13,375 - Warehouse",
+          "value": 13375,
+          "unit": "sq m",
+          "qualifier": "component minimum",
+          "component": "warehouse component",
+          "status": "QUANTIFIED",
+          "comparability_key": "employment_warehouse",
+          "quantity_id": "current-4",
+          "physical_pdf_pages": [
+            30
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": false,
+        "expression": "unquantified",
+        "status": "NON_RESIDENTIAL_POLICY",
+        "basis": "The allocation policy provides employment floorspace, utilities, green infrastructure, drainage and transport requirements but does not allocate homes or a residential component in the reviewed policy text.",
+        "quantity_ids": []
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "4.2",
+        "locator": "Placemark ExtendedData Policy = Policy 4.2: Land Adjacent to Bath Business Park"
+      }
+    },
+    {
+      "policy": "4.3",
+      "site": "Lower Peasedown",
+      "area": "Somer Valley",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter4.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter4.pdf",
+        "sha256": "af88f69743c46d1f1dd474e0941adea1f56e6e75d96b31a1a1c5139cacf96568",
+        "physical_pdf_pages": [
+          37,
+          38,
+          39
+        ],
+        "locator": "Current Chapter4.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 80 homes",
+          "value": 80,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            37
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "80",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "4.3",
+        "locator": "Placemark ExtendedData Policy = Policy 4.3: Lower Peasedown"
+      }
+    },
+    {
+      "policy": "4.4",
+      "site": "North Radstock",
+      "area": "Somer Valley",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter4.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter4.pdf",
+        "sha256": "af88f69743c46d1f1dd474e0941adea1f56e6e75d96b31a1a1c5139cacf96568",
+        "physical_pdf_pages": [
+          43,
+          44,
+          45,
+          46,
+          47,
+          48
+        ],
+        "locator": "Current Chapter4.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 950 homes",
+          "value": 950,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            43
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "950",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "4.4",
+        "locator": "Placemark ExtendedData Policy = Policy 4.4: North Radstock"
+      }
+    },
+    {
+      "policy": "4.5",
+      "site": "Writhlington",
+      "area": "Somer Valley",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter4.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter4.pdf",
+        "sha256": "af88f69743c46d1f1dd474e0941adea1f56e6e75d96b31a1a1c5139cacf96568",
+        "physical_pdf_pages": [
+          52,
+          53,
+          54,
+          55,
+          56
+        ],
+        "locator": "Current Chapter4.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 300 homes",
+          "value": 300,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "B&NES component of cross-boundary strategic site",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_banes_component",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            52
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "around 1,020 homes on the entire strategic site",
+          "value": 1020,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole cross-boundary strategic site",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_whole_crossboundary",
+          "quantity_id": "current-2",
+          "physical_pdf_pages": [
+            52
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "210 school places",
+          "value": 210,
+          "unit": "school places",
+          "qualifier": "safeguarded land to enable addition",
+          "component": "education component",
+          "status": "QUANTIFIED",
+          "comparability_key": "school_places",
+          "quantity_id": "current-3",
+          "physical_pdf_pages": [
+            52
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "300 within B&NES",
+        "status": "APPROXIMATE_BANES_COMPONENT_SCENARIO",
+        "basis": "Around 300 homes is the B&NES component. The around-1,020-home cross-boundary whole site is retained separately and is not added again. The numerical scenario is not a minimum or maximum.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "4.5",
+        "locator": "Placemark ExtendedData Policy = Policy 4.5: Writhlington"
+      }
+    },
+    {
+      "policy": "4.6",
+      "site": "Haydon",
+      "area": "Somer Valley",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter4.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter4.pdf",
+        "sha256": "af88f69743c46d1f1dd474e0941adea1f56e6e75d96b31a1a1c5139cacf96568",
+        "physical_pdf_pages": [
+          59,
+          60,
+          61
+        ],
+        "locator": "Current Chapter4.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 140 homes",
+          "value": 140,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            59
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "140",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "4.6",
+        "locator": "Placemark ExtendedData Policy = Policy 4.6: Haydon"
+      }
+    },
+    {
+      "policy": "4.7",
+      "site": "Westfield Industrial Estate",
+      "area": "Somer Valley",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter4.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter4.pdf",
+        "sha256": "af88f69743c46d1f1dd474e0941adea1f56e6e75d96b31a1a1c5139cacf96568",
+        "physical_pdf_pages": [
+          65,
+          66,
+          67
+        ],
+        "locator": "Current Chapter4.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 32,000sqm",
+          "value": 32000,
+          "unit": "sq m",
+          "qualifier": "around",
+          "component": "whole allocation employment floorspace",
+          "status": "QUANTIFIED",
+          "comparability_key": "employment_floorspace",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            65
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "12,200 – Office",
+          "value": 12200,
+          "unit": "sq m",
+          "qualifier": "component",
+          "component": "office component",
+          "status": "QUANTIFIED",
+          "comparability_key": "employment_office",
+          "quantity_id": "current-2",
+          "physical_pdf_pages": [
+            65
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "12,200 – Industrial",
+          "value": 12200,
+          "unit": "sq m",
+          "qualifier": "component",
+          "component": "industrial component",
+          "status": "QUANTIFIED",
+          "comparability_key": "employment_industrial",
+          "quantity_id": "current-3",
+          "physical_pdf_pages": [
+            65
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "7,600 – Warehouse",
+          "value": 7600,
+          "unit": "sq m",
+          "qualifier": "component",
+          "component": "warehouse component",
+          "status": "QUANTIFIED",
+          "comparability_key": "employment_warehouse",
+          "quantity_id": "current-4",
+          "physical_pdf_pages": [
+            65
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": false,
+        "expression": "unquantified",
+        "status": "NON_RESIDENTIAL_POLICY",
+        "basis": "The allocation policy is an employment estate allocation with associated green infrastructure, drainage, sewer and movement requirements. It does not allocate homes or a residential component in the reviewed policy text.",
+        "quantity_ids": []
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "4.7",
+        "locator": "Placemark ExtendedData Policy = Policy 4.7: Westfield Industrial Estate"
+      }
+    },
+    {
+      "policy": "4.8",
+      "site": "Chilcompton Road",
+      "area": "Somer Valley",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter4.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter4.pdf",
+        "sha256": "af88f69743c46d1f1dd474e0941adea1f56e6e75d96b31a1a1c5139cacf96568",
+        "physical_pdf_pages": [
+          70,
+          71,
+          72
+        ],
+        "locator": "Current Chapter4.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 160 homes",
+          "value": 160,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            70
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "160",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "4.8",
+        "locator": "Placemark ExtendedData Policy = Policy 4.8: Chilcompton Road"
+      }
+    },
+    {
+      "policy": "4.9",
+      "site": "Thicket Mead",
+      "area": "Somer Valley",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter4.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter4.pdf",
+        "sha256": "af88f69743c46d1f1dd474e0941adea1f56e6e75d96b31a1a1c5139cacf96568",
+        "physical_pdf_pages": [
+          75,
+          76,
+          77
+        ],
+        "locator": "Current Chapter4.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 130 homes",
+          "value": 130,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            75
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "130",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "4.9",
+        "locator": "Placemark ExtendedData Policy = Policy 4.9: Thicket Mead"
+      }
+    },
+    {
+      "policy": "4.10",
+      "site": "Midsomer Norton Town Centre Masterplan",
+      "area": "Somer Valley",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter4.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter4.pdf",
+        "sha256": "af88f69743c46d1f1dd474e0941adea1f56e6e75d96b31a1a1c5139cacf96568",
+        "physical_pdf_pages": [
+          79,
+          80
+        ],
+        "locator": "Current Chapter4.pdf policy text"
+      },
+      "published_quantities": [],
+      "quantity_note": "Current Policy 4.10 is a town-centre masterplan allocation; no numeric development quantum is stated in the current policy text reviewed.",
+      "dwelling_model": {
+        "included": true,
+        "expression": "unquantified",
+        "status": "UNQUANTIFIED_RESIDENTIAL_OR_MIXED_USE",
+        "basis": "No reconciled C3 dwelling quantity is established by the reviewed policy. Unknown demand is retained, not replaced by zero. Employment, PBSA and other development quantities are retained in their own units.",
+        "quantity_ids": []
+      },
+      "geometry": {
+        "status": "NO_NUMBERED_ALLOCATION_POLYGON_IN_PUBLISHED_KMZ",
+        "source_path": null,
+        "source_sha256": null,
+        "policy_id": "4.10",
+        "locator": "Policy 4.10 requires a separately verified town-centre boundary; no point or proxy is inferred."
+      }
+    },
+    {
+      "policy": "4.11",
+      "site": "Farrington Road North",
+      "area": "Somer Valley",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter4.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter4.pdf",
+        "sha256": "af88f69743c46d1f1dd474e0941adea1f56e6e75d96b31a1a1c5139cacf96568",
+        "physical_pdf_pages": [
+          83,
+          84
+        ],
+        "locator": "Current Chapter4.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 30 homes",
+          "value": 30,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            83
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "30",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "4.11",
+        "locator": "Placemark ExtendedData Policy = Policy 4.11: Farrington Road North"
+      }
+    },
+    {
+      "policy": "4.12",
+      "site": "Farrington Road South",
+      "area": "Somer Valley",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter4.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter4.pdf",
+        "sha256": "af88f69743c46d1f1dd474e0941adea1f56e6e75d96b31a1a1c5139cacf96568",
+        "physical_pdf_pages": [
+          86,
+          87,
+          88
+        ],
+        "locator": "Current Chapter4.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 70 homes",
+          "value": 70,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            86
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "70",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "4.12",
+        "locator": "Placemark ExtendedData Policy = Policy 4.12: Farrington Road South"
+      }
+    },
+    {
+      "policy": "4.13",
+      "site": "Paulton South",
+      "area": "Somer Valley",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter4.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter4.pdf",
+        "sha256": "af88f69743c46d1f1dd474e0941adea1f56e6e75d96b31a1a1c5139cacf96568",
+        "physical_pdf_pages": [
+          91,
+          92,
+          93,
+          94
+        ],
+        "locator": "Current Chapter4.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 300 homes",
+          "value": 300,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            91
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "300",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "4.13",
+        "locator": "Placemark ExtendedData Policy = Policy 4.13: Paulton South"
+      }
+    },
+    {
+      "policy": "4.14",
+      "site": "Paulton Mendip Close",
+      "area": "Somer Valley",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter4.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter4.pdf",
+        "sha256": "af88f69743c46d1f1dd474e0941adea1f56e6e75d96b31a1a1c5139cacf96568",
+        "physical_pdf_pages": [
+          96,
+          97
+        ],
+        "locator": "Current Chapter4.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 20 homes",
+          "value": 20,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            96
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "20",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "4.14",
+        "locator": "Placemark ExtendedData Policy = Policy 4.14: Paulton Mendip Close"
+      }
+    },
+    {
+      "policy": "4.15",
+      "site": "Farrington Gurney South",
+      "area": "Somer Valley",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter4.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter4.pdf",
+        "sha256": "af88f69743c46d1f1dd474e0941adea1f56e6e75d96b31a1a1c5139cacf96568",
+        "physical_pdf_pages": [
+          101,
+          102,
+          103,
+          104,
+          105
+        ],
+        "locator": "Current Chapter4.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 500 homes",
+          "value": 500,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            101
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "500",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "4.15",
+        "locator": "Placemark ExtendedData Policy = Policy 4.15: Farrington Gurney South"
+      }
+    },
+    {
+      "policy": "5.1",
+      "site": "Bathford Nurseries",
+      "area": "Rural areas",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter5.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter5.pdf",
+        "sha256": "c64d0e366bf553d164abccd6a07af4d1e02dc6036b45bebf217eaf6143cfcf5c",
+        "physical_pdf_pages": [
+          14,
+          15
+        ],
+        "locator": "Current Chapter5.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 20 homes",
+          "value": 20,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            14
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "20",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "5.1",
+        "locator": "Placemark ExtendedData Policy = Policy 5.1: Bathford Nurseries"
+      }
+    },
+    {
+      "policy": "5.2",
+      "site": "Box Road",
+      "area": "Rural areas",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter5.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter5.pdf",
+        "sha256": "c64d0e366bf553d164abccd6a07af4d1e02dc6036b45bebf217eaf6143cfcf5c",
+        "physical_pdf_pages": [
+          17,
+          18
+        ],
+        "locator": "Current Chapter5.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "Around 3,000 sqm of employment floorspace",
+          "value": 3000,
+          "unit": "sq m",
+          "qualifier": "around",
+          "component": "whole allocation employment floorspace",
+          "status": "QUANTIFIED",
+          "basis": "Class E(g)",
+          "comparability_key": "employment_floorspace",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            17
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": false,
+        "expression": "unquantified",
+        "status": "NON_RESIDENTIAL_POLICY",
+        "basis": "The allocation policy is for rural employment floorspace and related access, travel, ecology and water-quality requirements. It does not allocate homes or a residential component in the reviewed policy text.",
+        "quantity_ids": []
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "5.2",
+        "locator": "Placemark ExtendedData Policy = Policy 5.2: Box Road"
+      }
+    },
+    {
+      "policy": "5.3",
+      "site": "Ashley Road",
+      "area": "Rural areas",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter5.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter5.pdf",
+        "sha256": "c64d0e366bf553d164abccd6a07af4d1e02dc6036b45bebf217eaf6143cfcf5c",
+        "physical_pdf_pages": [
+          21,
+          22
+        ],
+        "locator": "Current Chapter5.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 10 homes",
+          "value": 10,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            21
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "10",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "5.3",
+        "locator": "Placemark ExtendedData Policy = Policy 5.3: Ashley Road"
+      }
+    },
+    {
+      "policy": "5.4",
+      "site": "Land West of Corston Lane",
+      "area": "Rural areas",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter5.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter5.pdf",
+        "sha256": "c64d0e366bf553d164abccd6a07af4d1e02dc6036b45bebf217eaf6143cfcf5c",
+        "physical_pdf_pages": [
+          24,
+          25
+        ],
+        "locator": "Current Chapter5.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 60 homes",
+          "value": 60,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            24
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "60",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "5.4",
+        "locator": "Placemark ExtendedData Policy = Policy 5.4: Land West of Corston Lane"
+      }
+    },
+    {
+      "policy": "5.5",
+      "site": "Timsbury Road",
+      "area": "Rural areas",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter5.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter5.pdf",
+        "sha256": "c64d0e366bf553d164abccd6a07af4d1e02dc6036b45bebf217eaf6143cfcf5c",
+        "physical_pdf_pages": [
+          29,
+          30
+        ],
+        "locator": "Current Chapter5.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 200 homes",
+          "value": 200,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_whole_allocation",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            29
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "200",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "5.5",
+        "locator": "Placemark ExtendedData Policy = Policy 5.5: Timsbury Road"
+      }
+    },
+    {
+      "policy": "5.6",
+      "site": "West Timsbury",
+      "area": "Rural areas",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter5.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter5.pdf",
+        "sha256": "c64d0e366bf553d164abccd6a07af4d1e02dc6036b45bebf217eaf6143cfcf5c",
+        "physical_pdf_pages": [
+          33,
+          34,
+          35
+        ],
+        "locator": "Current Chapter5.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 170 homes",
+          "value": 170,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            33
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "170",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "5.6",
+        "locator": "Placemark ExtendedData Policy = Policy 5.6: West Timsbury"
+      }
+    },
+    {
+      "policy": "5.7",
+      "site": "East Timsbury",
+      "area": "Rural areas",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter5.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter5.pdf",
+        "sha256": "c64d0e366bf553d164abccd6a07af4d1e02dc6036b45bebf217eaf6143cfcf5c",
+        "physical_pdf_pages": [
+          37,
+          38
+        ],
+        "locator": "Current Chapter5.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 240 homes",
+          "value": 240,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_whole_allocation",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            37
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": "The current Policy 5.7 text requires an initial phase adjoining East of St Mary’s School but does not quantify that phase within the policy text; the whole-allocation quantity is around 240 homes.",
+      "dwelling_model": {
+        "included": true,
+        "expression": "240",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "5.7",
+        "locator": "Placemark ExtendedData Policy = Policy 5.7: East Timsbury"
+      }
+    },
+    {
+      "policy": "5.8",
+      "site": "North of Fox Fields",
+      "area": "Rural areas",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter5.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter5.pdf",
+        "sha256": "c64d0e366bf553d164abccd6a07af4d1e02dc6036b45bebf217eaf6143cfcf5c",
+        "physical_pdf_pages": [
+          41,
+          42
+        ],
+        "locator": "Current Chapter5.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 50 homes",
+          "value": 50,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            41
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "50",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "5.8",
+        "locator": "Placemark ExtendedData Policy = Policy 5.8: North of Fox Fields"
+      }
+    },
+    {
+      "policy": "5.9",
+      "site": "West of Clutton",
+      "area": "Rural areas",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter5.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter5.pdf",
+        "sha256": "c64d0e366bf553d164abccd6a07af4d1e02dc6036b45bebf217eaf6143cfcf5c",
+        "physical_pdf_pages": [
+          45,
+          46,
+          47
+        ],
+        "locator": "Current Chapter5.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 300 homes",
+          "value": 300,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            45
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "300",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "5.9",
+        "locator": "Placemark ExtendedData Policy = Policy 5.9: West of Clutton"
+      }
+    },
+    {
+      "policy": "5.10",
+      "site": "Maypole Close",
+      "area": "Rural areas",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter5.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter5.pdf",
+        "sha256": "c64d0e366bf553d164abccd6a07af4d1e02dc6036b45bebf217eaf6143cfcf5c",
+        "physical_pdf_pages": [
+          49,
+          50,
+          51
+        ],
+        "locator": "Current Chapter5.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 30 homes",
+          "value": 30,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            49
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "30",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "5.10",
+        "locator": "Placemark ExtendedData Policy = Policy 5.10: Maypole Close"
+      }
+    },
+    {
+      "policy": "5.11",
+      "site": "North of Temple Cloud",
+      "area": "Rural areas",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter5.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter5.pdf",
+        "sha256": "c64d0e366bf553d164abccd6a07af4d1e02dc6036b45bebf217eaf6143cfcf5c",
+        "physical_pdf_pages": [
+          53,
+          54,
+          55
+        ],
+        "locator": "Current Chapter5.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 130 homes",
+          "value": 130,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            53
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "130",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "5.11",
+        "locator": "Placemark ExtendedData Policy = Policy 5.11: North of Temple Cloud"
+      }
+    },
+    {
+      "policy": "5.12",
+      "site": "Old Tennis Courts",
+      "area": "Rural areas",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter5.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter5.pdf",
+        "sha256": "c64d0e366bf553d164abccd6a07af4d1e02dc6036b45bebf217eaf6143cfcf5c",
+        "physical_pdf_pages": [
+          58,
+          59,
+          60
+        ],
+        "locator": "Current Chapter5.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 20 homes",
+          "value": 20,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            58
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "20",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "5.12",
+        "locator": "Placemark ExtendedData Policy = Policy 5.12: Old Tennis Courts"
+      }
+    },
+    {
+      "policy": "5.13",
+      "site": "Hedgehogs",
+      "area": "Rural areas",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter5.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter5.pdf",
+        "sha256": "c64d0e366bf553d164abccd6a07af4d1e02dc6036b45bebf217eaf6143cfcf5c",
+        "physical_pdf_pages": [
+          63,
+          64
+        ],
+        "locator": "Current Chapter5.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 100 homes",
+          "value": 100,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            63
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": true,
+        "expression": "100",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "5.13",
+        "locator": "Placemark ExtendedData Policy = Policy 5.13: Hedgehogs"
+      }
+    },
+    {
+      "policy": "5.14",
+      "site": "West Bishop Sutton",
+      "area": "Rural areas",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter5.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter5.pdf",
+        "sha256": "c64d0e366bf553d164abccd6a07af4d1e02dc6036b45bebf217eaf6143cfcf5c",
+        "physical_pdf_pages": [
+          66,
+          68,
+          69
+        ],
+        "locator": "Current Chapter5.pdf Policy 5.14 and supporting paragraph 5.121"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "around 280 homes",
+          "value": 280,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "whole allocation residential capacity",
+          "status": "QUANTIFIED",
+          "comparability_key": "residential_capacity",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            68
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        },
+        {
+          "raw_quote": "An initial phase of around 90 homes",
+          "value": 90,
+          "unit": "homes",
+          "qualifier": "around",
+          "component": "initial western phase, part of the whole allocation",
+          "status": "QUANTIFIED",
+          "comparability_key": "initial_phase_residential_capacity",
+          "quantity_id": "current-2",
+          "physical_pdf_pages": [
+            66
+          ],
+          "source_locator": "Supporting paragraph 5.121"
+        }
+      ],
+      "quantity_note": "Around 90 homes is the initial western phase within the around-280 allocation, not additional housing.",
+      "dwelling_model": {
+        "included": true,
+        "expression": "280",
+        "status": "APPROXIMATE_NOMINAL_SCENARIO",
+        "basis": "The published around quantity is used only as an illustrative dwelling-demand scenario. Its numerical endpoints are not proven minimum/maximum capacity, delivery or net additional supply. Named phases remain components of this total.",
+        "quantity_ids": [
+          "current-1"
+        ]
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "5.14",
+        "locator": "Placemark ExtendedData Policy = Policy 5.14: West Bishop Sutton"
+      }
+    },
+    {
+      "policy": "5.15",
+      "site": "Westway Farm extension",
+      "area": "Rural areas",
+      "policy_source": {
+        "document": "references/consultation-2026-09-18/documents/Chapter5.pdf",
+        "url": "https://haveyoursay.bathnes.gov.uk/localplan/documents/Chapter5.pdf",
+        "sha256": "c64d0e366bf553d164abccd6a07af4d1e02dc6036b45bebf217eaf6143cfcf5c",
+        "physical_pdf_pages": [
+          71,
+          72
+        ],
+        "locator": "Current Chapter5.pdf policy text"
+      },
+      "published_quantities": [
+        {
+          "raw_quote": "Around 3,000 sqm of employment floorspace",
+          "value": 3000,
+          "unit": "sq m",
+          "qualifier": "around",
+          "component": "whole allocation employment floorspace",
+          "status": "QUANTIFIED",
+          "basis": "Use Class E(g)",
+          "comparability_key": "employment_floorspace",
+          "quantity_id": "current-1",
+          "physical_pdf_pages": [
+            71
+          ],
+          "source_locator": "current quantity excerpt in allocation policy text"
+        }
+      ],
+      "quantity_note": null,
+      "dwelling_model": {
+        "included": false,
+        "expression": "unquantified",
+        "status": "NON_RESIDENTIAL_POLICY",
+        "basis": "The allocation policy extends an existing business park for employment uses and sets related utility, drainage, access and ecological requirements. It does not allocate homes or a residential component in the reviewed policy text.",
+        "quantity_ids": []
+      },
+      "geometry": {
+        "status": "PUBLISHED_KMZ_POLYGON",
+        "source_path": "references/consultation-2026-09-18/sitesv100.kmz",
+        "source_sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+        "policy_id": "5.15",
+        "locator": "Placemark ExtendedData Policy = Policy 5.15: Westway Farm Extension"
+      }
+    }
+  ],
+  "independent_review": {
+    "path": "research/launch-2026-09-18/published-inventory-independent-review.json",
+    "sha256": "959aa53c2f4b2b54d4206b8b7b3fc7ff1b96cb3e796717d179b4dcb2a71b7a7c",
+    "records_sha256": "cac0a99f7d263d116f5813ae008762714266d807be6f5f1182b12b0c1c22e53b"
+  }
+}

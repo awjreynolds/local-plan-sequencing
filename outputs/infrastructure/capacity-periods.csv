@@ -1,0 +1,1 @@
+period_id,asset_id,valid_from,valid_to,baseline_capacity,baseline_load,background_reservation,unit,confidence,evidence_ids,baseline_includes_modelled_allocations,capacity_includes_interventions

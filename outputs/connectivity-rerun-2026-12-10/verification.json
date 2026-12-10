@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "sites": 58,
+  "sample_squares": 1009,
+  "paired_rank_sites": 34,
+  "excel_table_rows": 58,
+  "excel_sample_rows": 1009,
+  "appendix_pages": 2,
+  "replacement_pages": 1,
+  "checked_files": {
+    "outputs/connectivity-rerun-2026-12-10/Banes_connectivity_recalculated_10_December_2026.xlsx": "4280ff5a9d039d2fe02aaec56f150b716be7109e24d4673292becc2b9b74ad33",
+    "outputs/connectivity-rerun-2026-12-10/Banes_connectivity_site_appendix_10_December_2026.pdf": "ca444bd85c60911368346602370e710f3d8520edec6e7d659f8794004d303741",
+    "outputs/connectivity-rerun-2026-12-10/Replacement_grading_page_15_December_2026.pdf": "ab645655d78456ffb88104a680d0710f189d2e494b18593c89f5ba0dc46deea4",
+    "outputs/connectivity-rerun-2026-12-10/site-comparison.csv": "91903646b9f6b198787143b4e97195cf56209fdd3840043e9938c6634951a484",
+    "outputs/connectivity-rerun-2026-12-10/allocation_connectivity_summary.csv": "faa30931753b9c1fa952f201c4da3c88ae30115ca882542b1f2ab4a4e5dd18bf",
+    "outputs/connectivity-rerun-2026-12-10/allocation_connectivity_grid_samples.csv": "6428b32f15e2e2423592d628c79f4228d16ac0ff70857b83ba60c72981b3bf40"
+  }
+}

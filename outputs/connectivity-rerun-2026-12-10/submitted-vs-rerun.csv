@@ -1,0 +1,59 @@
+policy,site,submitted_grade,rerun_grade,submitted_peer_order,submitted_common_grade_position,rerun_common_grade_position,common_position_change,raw_score_change,sampled_square_change,reason
+2.1,Bath Quays North & Bath College,A,A,1,1,1,0,0,0,No result change
+2.2,Green Park Station (A) And Sydenham Park(B) Sites,A,A,2,1,1,0,0,0,No result change
+2.3,"North Bank, Bath Riverside",A,A,6,1,1,0,0,0,No result change
+2.4,Stable Yard Industrial Estate,A,A,3,1,1,0,0,0,No result change
+2.5,Roseberry Place,A,A,4,1,1,0,0,0,No result change
+2.6,Lower Bristol Road Group of Sites,A,A,8,1,1,0,0,0,No result change
+2.7,The Production Quarter,C,C,20,18,18,0,0,0,No result change
+2.8,Julian Road (rear of St James's Square),A,A,5,1,1,0,0,0,No result change
+2.9,Kingswood School Playing Fields,,G,,,,,0,0,Conservative lower grade of published DfT range; upper grade remains possible
+2.10,Bath Equestrian Centre,H,H,32,31,31,0,0,0,No result change
+2.11,North of Napier Road,,H,,,,,0,0,Conservative lower grade of published DfT range; upper grade remains possible
+2.12,Car Park adjacent to Combe Park,B,B,15,13,13,0,0,0,No result change
+2.13,Land East of Station Road,A,A,7,1,1,0,0,0,No result change
+2.14,SW of the Odd Down Park & Ride site,A,A,9,1,1,0,0,0,No result change
+3.1,North Keynsham,,I,,,,,0,0,Bounded grade only; exact mixed-peer percentile unavailable
+3.2,East of Avon Mill Lane,D,D,24,23,23,0,0,0,No result change
+3.3,Ashton Way and the Labbott Car Parks,B,B,13,13,13,0,0,0,No result change
+3.4,West Keynsham,,G,,,,,0,0,Bounded grade only; exact mixed-peer percentile unavailable
+3.5,South West Keynsham,,G,,,,,0,0,Conservative lower grade of published DfT range; upper grade remains possible
+3.6,South East Keynsham,,J,,,,,0,0,Conservative lower grade of published DfT range; upper grade remains possible
+3.7,West Saltford,,F,,,,,0,0,Conservative lower grade of published DfT range; upper grade remains possible
+3.8,South Saltford,G,G,30,29,29,0,0,0,No result change
+3.9,Hicks Gate,,I,,,,,0,0,Published DfT band supports this letter
+3.10,Devonport House,I,I,33,33,33,0,0,0,No result change
+3.11,Durley Farm,H,H,31,31,31,0,0,0,No result change
+3.12,North Whitchurch Village – Secondary School,,F,,,,,0,0,Published DfT band supports this letter
+3.13,East Whitchurch Village,J,J,40,37,37,0,0,0,No result change
+3.14,South-west Whitchurch Village,,H,,,,,0,0,Bounded grade only; exact mixed-peer percentile unavailable
+4.1,South Peasedown,,F,,,,,0,0,Bounded grade only; exact mixed-peer percentile unavailable
+4.2,Land adjacent to Bath Business Park,E,E,26,25,25,0,0,0,No result change
+4.3,Lower Peasedown,G,G,29,29,29,0,0,0,No result change
+4.4,North Radstock,,I,,,,,0,0,Conservative lower grade of published DfT range; upper grade remains possible
+4.5,Writhlington,,E,,,,,0,0,Conservative lower grade of published DfT range; upper grade remains possible
+4.6,Haydon,D,D,23,23,23,0,0,0,No result change
+4.7,Westfield Industrial Estate,J,J,41,37,37,0,0,0,No result change
+4.8,Chilcompton Road,J,J,37,37,37,0,0,0,No result change
+4.9,Thicket Mead,I,I,36,33,33,0,0,0,No result change
+4.10,Midsomer Norton Town Centre Masterplan,,C,,,,,,,Estimated from four named reference points; no numbered site boundary
+4.11,Farrington Road North,A,A,10,1,1,0,0,0,No result change
+4.12,Farrington Road South,J,J,39,37,37,0,0,0,No result change
+4.13,Paulton South,,H,,,,,0,0,Conservative lower grade of published DfT range; upper grade remains possible
+4.14,Paulton Mendip Close,I,I,35,33,33,0,0,0,No result change
+4.15,Farrington Gurney South,A,A,12,1,1,0,0,0,No result change
+5.1,Bathford Nurseries,J,J,38,37,37,0,0,0,No result change
+5.2,Box Road,J,J,43,37,37,0,0,0,No result change
+5.3,Ashley Road,J,J,42,37,37,0,0,0,No result change
+5.4,Land West of Corston Lane,A,A,11,1,1,0,0,0,No result change
+5.5,Timsbury Road,C,C,18,18,18,0,0,0,No result change
+5.6,West Timsbury,E,E,25,25,25,0,0,0,No result change
+5.7,East Timsbury,I,I,34,33,33,0,0,0,No result change
+5.8,North of Fox Fields,B,B,16,13,13,0,0,0,No result change
+5.9,West of Clutton,C,C,22,18,18,0,0,0,No result change
+5.10,Maypole Close,C,C,21,18,18,0,0,0,No result change
+5.11,North of Temple Cloud,B,B,14,13,13,0,0,0,No result change
+5.12,Old Tennis Courts,B,B,17,13,13,0,0,0,No result change
+5.13,Hedgehogs,C,C,19,18,18,0,0,0,No result change
+5.14,West Bishop Sutton,F,F,27,27,27,0,0,0,No result change
+5.15,Westway Farm extension,F,F,28,27,27,0,0,0,No result change

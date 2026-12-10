@@ -1,0 +1,158 @@
+{
+  "policy_count": 58,
+  "published_polygons": 57,
+  "sampled_squares": 1009,
+  "submitted_independent_grades": 43,
+  "rerun_band_supported_grades": 49,
+  "rerun_conservative_floor_grades": 8,
+  "rerun_point_proxy_grades": 1,
+  "rerun_all_scored": 58,
+  "point_proxy_only": 1,
+  "published_council_plain_grades": 34,
+  "published_council_qualified_grades": 3,
+  "missing_council_grades": 21,
+  "paired_rank_sites": 34,
+  "new_grades": [
+    {
+      "policy": "4.10",
+      "grade": "C",
+      "status": "Estimated point proxy",
+      "basis": "Estimated from four named reference points; no numbered site boundary"
+    },
+    {
+      "policy": "4.5",
+      "grade": "E",
+      "status": "Conservative floor",
+      "basis": "Conservative lower grade of published DfT range; upper grade remains possible"
+    },
+    {
+      "policy": "3.12",
+      "grade": "F",
+      "status": "Band-supported",
+      "basis": "Published DfT band supports this letter"
+    },
+    {
+      "policy": "3.7",
+      "grade": "F",
+      "status": "Conservative floor",
+      "basis": "Conservative lower grade of published DfT range; upper grade remains possible"
+    },
+    {
+      "policy": "4.1",
+      "grade": "F",
+      "status": "Band-supported",
+      "basis": "Bounded grade only; exact mixed-peer percentile unavailable"
+    },
+    {
+      "policy": "3.4",
+      "grade": "G",
+      "status": "Band-supported",
+      "basis": "Bounded grade only; exact mixed-peer percentile unavailable"
+    },
+    {
+      "policy": "3.5",
+      "grade": "G",
+      "status": "Conservative floor",
+      "basis": "Conservative lower grade of published DfT range; upper grade remains possible"
+    },
+    {
+      "policy": "2.9",
+      "grade": "G",
+      "status": "Conservative floor",
+      "basis": "Conservative lower grade of published DfT range; upper grade remains possible"
+    },
+    {
+      "policy": "3.14",
+      "grade": "H",
+      "status": "Band-supported",
+      "basis": "Bounded grade only; exact mixed-peer percentile unavailable"
+    },
+    {
+      "policy": "4.13",
+      "grade": "H",
+      "status": "Conservative floor",
+      "basis": "Conservative lower grade of published DfT range; upper grade remains possible"
+    },
+    {
+      "policy": "2.11",
+      "grade": "H",
+      "status": "Conservative floor",
+      "basis": "Conservative lower grade of published DfT range; upper grade remains possible"
+    },
+    {
+      "policy": "3.9",
+      "grade": "I",
+      "status": "Band-supported",
+      "basis": "Published DfT band supports this letter"
+    },
+    {
+      "policy": "3.1",
+      "grade": "I",
+      "status": "Band-supported",
+      "basis": "Bounded grade only; exact mixed-peer percentile unavailable"
+    },
+    {
+      "policy": "4.4",
+      "grade": "I",
+      "status": "Conservative floor",
+      "basis": "Conservative lower grade of published DfT range; upper grade remains possible"
+    },
+    {
+      "policy": "3.6",
+      "grade": "J",
+      "status": "Conservative floor",
+      "basis": "Conservative lower grade of published DfT range; upper grade remains possible"
+    }
+  ],
+  "existing_grades_changed": [],
+  "common_set_positions_changed": [],
+  "no_unique_band_supported_grade": [
+    {
+      "policy": "4.5",
+      "conservative_grade": "E",
+      "reason": "No unique grade: mixed peer classes; DfT tail bounds 54.234 to 61.526 span E to D (17 below 10; 18 at least 90). E is the conservative floor"
+    },
+    {
+      "policy": "3.7",
+      "conservative_grade": "F",
+      "reason": "No unique grade: mixed peer classes; DfT tail bounds 49.560 to 51.760 span F to E (9 below 10; 2 at least 90). F is the conservative floor"
+    },
+    {
+      "policy": "3.5",
+      "conservative_grade": "G",
+      "reason": "No unique grade: mixed peer classes; DfT tail bounds 36.169 to 41.612 span G to F (25 below 10; 18 at least 90). G is the conservative floor"
+    },
+    {
+      "policy": "2.9",
+      "conservative_grade": "G",
+      "reason": "No unique grade: mixed peer classes; DfT tail bounds 34.664 to 42.846 span G to F (5 below 10; 4 at least 90). G is the conservative floor"
+    },
+    {
+      "policy": "4.13",
+      "conservative_grade": "H",
+      "reason": "No unique grade: mixed peer classes; DfT tail bounds 24.679 to 31.822 span H to G (10 below 10; 5 at least 90). H is the conservative floor"
+    },
+    {
+      "policy": "2.11",
+      "conservative_grade": "H",
+      "reason": "No unique grade: mixed peer classes; DfT tail bounds 22.500 to 32.500 span H to G (3 below 10; 1 at least 90). H is the conservative floor"
+    },
+    {
+      "policy": "4.4",
+      "conservative_grade": "I",
+      "reason": "No unique grade: mixed peer classes; DfT tail bounds 13.896 to 23.106 span I to H (59 below 10; 11 at least 90). I is the conservative floor"
+    },
+    {
+      "policy": "3.6",
+      "conservative_grade": "J",
+      "reason": "No unique grade: mixed peer classes; DfT tail bounds 2.228 to 11.319 span J to I (30 below 10; 0 at least 90). J is the conservative floor"
+    }
+  ],
+  "boundary_gap": {
+    "policy": "4.10",
+    "proxy_grade": "C",
+    "reason": "No numbered Policy 4.10 polygon in published KMZ; full-site boundary-based grade unavailable. Four named masterplan points give an illustrative C"
+  },
+  "tie_rule": "Competition rank by grade A to J; every site with the same letter shares its first position, and the next rank skips the tied count. Within a grade, the table displays higher raw S46 first, then policy number; this display order does not break the rank tie.",
+  "paired_rule": "Council and analyst grade positions use exactly the same sites with a single verified published option letter and an analyst letter, including clearly marked conservative floors. Positive shift means earlier in the analyst order."
+}

@@ -1,0 +1,2847 @@
+{
+  "checked_utc": "2026-12-10T10:29:02.720025+00:00",
+  "council_kmz": {
+    "url": "https://haveyoursay.bathnes.gov.uk/localplan/files/sitesv100.kmz",
+    "sha256": "cc5b3a4e87fbee43063caf8f6f528bcccd0fd9f6ae3c2cdb681413b1853766cb",
+    "retained_path": "references/consultation-2026-09-18/sitesv100.kmz"
+  },
+  "dft_matrix": {
+    "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/connectivity-matrix.json",
+    "sha256": "a9629452ef7010314ed8be68104adca62655f9d02cfd74ae9f38668654e667e1",
+    "file": "matrix.json"
+  },
+  "dft_tiles": {
+    "count": 350,
+    "changed": 0,
+    "records": [
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16143/10916.pbf",
+        "sha256": "3b52199d2b9bec3783cc271de7931f3c6656ffe9174fc3ac2681fcca2a4386f6",
+        "december_8_sha256": "3b52199d2b9bec3783cc271de7931f3c6656ffe9174fc3ac2681fcca2a4386f6",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16143-10916.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16143/10917.pbf",
+        "sha256": "7d713e0b64699e84abc984eb1ea44116b0f11754cbf919597fcd825eba1cf672",
+        "december_8_sha256": "7d713e0b64699e84abc984eb1ea44116b0f11754cbf919597fcd825eba1cf672",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16143-10917.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16143/10918.pbf",
+        "sha256": "b84416c68da4a9fb238a73bff4d9c06e89b4afbfd1d0fe6cb1a3e332860ccbdb",
+        "december_8_sha256": "b84416c68da4a9fb238a73bff4d9c06e89b4afbfd1d0fe6cb1a3e332860ccbdb",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16143-10918.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16143/10919.pbf",
+        "sha256": "c631384c6e049c9d3646e7f9d3d840a3f95fb28cc715f0a41f0bc43745b93acb",
+        "december_8_sha256": "c631384c6e049c9d3646e7f9d3d840a3f95fb28cc715f0a41f0bc43745b93acb",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16143-10919.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16144/10915.pbf",
+        "sha256": "a83af693b204584e29becccb18a7536390f0df39e8c5d967b08ab7d094165b73",
+        "december_8_sha256": "a83af693b204584e29becccb18a7536390f0df39e8c5d967b08ab7d094165b73",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16144-10915.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16144/10916.pbf",
+        "sha256": "1deb5a76e4b4f2a4d79482df9fdac544d737de7591dc873e0901fda37047d913",
+        "december_8_sha256": "1deb5a76e4b4f2a4d79482df9fdac544d737de7591dc873e0901fda37047d913",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16144-10916.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16144/10917.pbf",
+        "sha256": "8ca5ddd48691099eae48770a004ac272724cf2c9979e4f5f6ed2783d5557a6c9",
+        "december_8_sha256": "8ca5ddd48691099eae48770a004ac272724cf2c9979e4f5f6ed2783d5557a6c9",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16144-10917.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16144/10918.pbf",
+        "sha256": "4aebaac9c6c7ea3b0112017eaf410a3032b500d3183dc9190b649b99cba62290",
+        "december_8_sha256": "4aebaac9c6c7ea3b0112017eaf410a3032b500d3183dc9190b649b99cba62290",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16144-10918.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16144/10919.pbf",
+        "sha256": "9a4ac593f28f2c7e8c3bbdca36a27df0afcdbb319686205d6336bf97f6bed116",
+        "december_8_sha256": "9a4ac593f28f2c7e8c3bbdca36a27df0afcdbb319686205d6336bf97f6bed116",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16144-10919.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16145/10915.pbf",
+        "sha256": "0c4343bf65c0e4a92ef35b46163ae763aa66460a0d6fa5bd1ba6094308e877e7",
+        "december_8_sha256": "0c4343bf65c0e4a92ef35b46163ae763aa66460a0d6fa5bd1ba6094308e877e7",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16145-10915.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16145/10916.pbf",
+        "sha256": "60b44c09659f67a1ba80e465ca1e58c2e006e75f6fec1ea61b4b405c809b80bb",
+        "december_8_sha256": "60b44c09659f67a1ba80e465ca1e58c2e006e75f6fec1ea61b4b405c809b80bb",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16145-10916.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16145/10917.pbf",
+        "sha256": "36776aea84a4811fac07aa218735ebf8bf2d378431ad140f91c2224301c0a322",
+        "december_8_sha256": "36776aea84a4811fac07aa218735ebf8bf2d378431ad140f91c2224301c0a322",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16145-10917.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16145/10918.pbf",
+        "sha256": "d144e70cbcef24273d64f5d1e73309594c03db885985dae6221fa9d36d355bfb",
+        "december_8_sha256": "d144e70cbcef24273d64f5d1e73309594c03db885985dae6221fa9d36d355bfb",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16145-10918.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16145/10919.pbf",
+        "sha256": "f7c32d90ae44eeb18dc9b50cbdbd72a107e7369d208751f2a2f0dd9cd0ec7f01",
+        "december_8_sha256": "f7c32d90ae44eeb18dc9b50cbdbd72a107e7369d208751f2a2f0dd9cd0ec7f01",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16145-10919.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16145/10920.pbf",
+        "sha256": "937c2e94af26ede0f0ea8d1264aaff06afa3d32a3a0a78c494dc08b63507f75b",
+        "december_8_sha256": "937c2e94af26ede0f0ea8d1264aaff06afa3d32a3a0a78c494dc08b63507f75b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16145-10920.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16145/10921.pbf",
+        "sha256": "0ad7758ed5c5e27f7f114bc9105765717bdad3f4b78186cf25a154561683a1e3",
+        "december_8_sha256": "0ad7758ed5c5e27f7f114bc9105765717bdad3f4b78186cf25a154561683a1e3",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16145-10921.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16145/10922.pbf",
+        "sha256": "e90762eda82085571a9fc98c35b5a410d685087cb141f4fbd4127ecfd4feda3b",
+        "december_8_sha256": "e90762eda82085571a9fc98c35b5a410d685087cb141f4fbd4127ecfd4feda3b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16145-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16145/10923.pbf",
+        "sha256": "9486c2615452ea259a78041f0c5931d369c4e0fa989931c7307587687a5a469a",
+        "december_8_sha256": "9486c2615452ea259a78041f0c5931d369c4e0fa989931c7307587687a5a469a",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16145-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16146/10915.pbf",
+        "sha256": "6a284a1b7223c71999807c1ef7170b34b19f2881fdd804a951f85c1d8bc7ad4d",
+        "december_8_sha256": "6a284a1b7223c71999807c1ef7170b34b19f2881fdd804a951f85c1d8bc7ad4d",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16146-10915.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16146/10916.pbf",
+        "sha256": "5eb9ef0787531abfed884a313d5a6a267d657f0120a0b1c0602f7212407e22af",
+        "december_8_sha256": "5eb9ef0787531abfed884a313d5a6a267d657f0120a0b1c0602f7212407e22af",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16146-10916.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16146/10917.pbf",
+        "sha256": "473a09b249ab601d6905f0c9a05c140f46b6d42744774778350436c03918ff52",
+        "december_8_sha256": "473a09b249ab601d6905f0c9a05c140f46b6d42744774778350436c03918ff52",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16146-10917.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16146/10920.pbf",
+        "sha256": "31bd6891d6147d9c4a51fab6421d1c46c0ce2f579138e614903b1090c57ba32d",
+        "december_8_sha256": "31bd6891d6147d9c4a51fab6421d1c46c0ce2f579138e614903b1090c57ba32d",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16146-10920.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16146/10921.pbf",
+        "sha256": "5e63d79359c08d6b427889c03102ed5c3c9c176418a160e8c67551e4fa5e3280",
+        "december_8_sha256": "5e63d79359c08d6b427889c03102ed5c3c9c176418a160e8c67551e4fa5e3280",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16146-10921.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16146/10922.pbf",
+        "sha256": "20a7ca7bdea96cb300063baa60792c6723348f049f9f9bfaac7989e16f9a1a72",
+        "december_8_sha256": "20a7ca7bdea96cb300063baa60792c6723348f049f9f9bfaac7989e16f9a1a72",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16146-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16146/10923.pbf",
+        "sha256": "1321e8f74382fc16972459779f46d0c5b118b54122f17dabd96a2896f66125df",
+        "december_8_sha256": "1321e8f74382fc16972459779f46d0c5b118b54122f17dabd96a2896f66125df",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16146-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16147/10920.pbf",
+        "sha256": "1350168f04c2282df77ea2ebf4dd651e2ef44e0916d370359eeafeadb7e9847c",
+        "december_8_sha256": "1350168f04c2282df77ea2ebf4dd651e2ef44e0916d370359eeafeadb7e9847c",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16147-10920.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16147/10921.pbf",
+        "sha256": "c7913c2226ae13b5591af44088ccb61cb1db2d012bbd3fe00f0edc82b54c6ce7",
+        "december_8_sha256": "c7913c2226ae13b5591af44088ccb61cb1db2d012bbd3fe00f0edc82b54c6ce7",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16147-10921.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16147/10922.pbf",
+        "sha256": "1e53137478582da4a0e90ad347d27634bf1d68f0db6b5d5a53a2bd84f4e2a996",
+        "december_8_sha256": "1e53137478582da4a0e90ad347d27634bf1d68f0db6b5d5a53a2bd84f4e2a996",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16147-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16147/10923.pbf",
+        "sha256": "20e2de506e3c60b468016ab8f28c205d070a740b84305949fe06d937dd55c993",
+        "december_8_sha256": "20e2de506e3c60b468016ab8f28c205d070a740b84305949fe06d937dd55c993",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16147-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16148/10920.pbf",
+        "sha256": "c4dc81ea1d0d82e99af1fa017bb096dcf72103e2bea6ddaa90f023210437d6af",
+        "december_8_sha256": "c4dc81ea1d0d82e99af1fa017bb096dcf72103e2bea6ddaa90f023210437d6af",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16148-10920.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16148/10921.pbf",
+        "sha256": "394de363c7b24f8e72604caf409ab1e82c6d53a2f7b9376e55a70c9af36c7bee",
+        "december_8_sha256": "394de363c7b24f8e72604caf409ab1e82c6d53a2f7b9376e55a70c9af36c7bee",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16148-10921.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16148/10922.pbf",
+        "sha256": "53da181937ead44deee29bb2c097af7aa4097c5904134db2959c918ea507ba03",
+        "december_8_sha256": "53da181937ead44deee29bb2c097af7aa4097c5904134db2959c918ea507ba03",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16148-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16149/10910.pbf",
+        "sha256": "68be77ce580e9c7b4471bd6b757677c0ff33f1cc973203ed1cb03b6b5a0a916b",
+        "december_8_sha256": "68be77ce580e9c7b4471bd6b757677c0ff33f1cc973203ed1cb03b6b5a0a916b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16149-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16149/10911.pbf",
+        "sha256": "880d3bc1ce8fa0e811d4420e485c4160389ce9e9b51559f94754f607d3894c28",
+        "december_8_sha256": "880d3bc1ce8fa0e811d4420e485c4160389ce9e9b51559f94754f607d3894c28",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16149-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16149/10912.pbf",
+        "sha256": "cfd00228e0edef604c8afd6e7c59724b7998f38a6295e2a81c97380a346737ac",
+        "december_8_sha256": "cfd00228e0edef604c8afd6e7c59724b7998f38a6295e2a81c97380a346737ac",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16149-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16149/10913.pbf",
+        "sha256": "39c93f20f2cbd49a8d62567a30ac2fa8a5eb9faa1e5ff1e4f67945018f3eacc4",
+        "december_8_sha256": "39c93f20f2cbd49a8d62567a30ac2fa8a5eb9faa1e5ff1e4f67945018f3eacc4",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16149-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16150/10909.pbf",
+        "sha256": "3dcc9713618bc6eaa4f803b7e98183468b388348023d4c4bac750f554c86b668",
+        "december_8_sha256": "3dcc9713618bc6eaa4f803b7e98183468b388348023d4c4bac750f554c86b668",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16150-10909.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16150/10910.pbf",
+        "sha256": "fd909997abfc8a4ea58e7c877859b47a627d0e8d72c73c6b685082f426a354fb",
+        "december_8_sha256": "fd909997abfc8a4ea58e7c877859b47a627d0e8d72c73c6b685082f426a354fb",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16150-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16150/10911.pbf",
+        "sha256": "3f0a97c3ed3a1b97a5545f2ae89dde672b4bc3cdf0367a08285c1bbf4bb92bd0",
+        "december_8_sha256": "3f0a97c3ed3a1b97a5545f2ae89dde672b4bc3cdf0367a08285c1bbf4bb92bd0",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16150-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16150/10912.pbf",
+        "sha256": "bd0cfc42e40a6bed5e17f14ece1eb687ebb9a322b52ae05a6af5586f3e997bf5",
+        "december_8_sha256": "bd0cfc42e40a6bed5e17f14ece1eb687ebb9a322b52ae05a6af5586f3e997bf5",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16150-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16150/10913.pbf",
+        "sha256": "b1cf3fdcd2f7ee9c5c85978e55ff49c262786198daedda0957136c10ed995338",
+        "december_8_sha256": "b1cf3fdcd2f7ee9c5c85978e55ff49c262786198daedda0957136c10ed995338",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16150-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16150/10920.pbf",
+        "sha256": "50516f8d3131a2980c2b27b6ddb417baaf083f836c709065dc999eddbab671e7",
+        "december_8_sha256": "50516f8d3131a2980c2b27b6ddb417baaf083f836c709065dc999eddbab671e7",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16150-10920.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16150/10921.pbf",
+        "sha256": "89e1cbb5f7b22b987bd28dbbf11be89d685b3698923c262e4a907850680773d9",
+        "december_8_sha256": "89e1cbb5f7b22b987bd28dbbf11be89d685b3698923c262e4a907850680773d9",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16150-10921.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16150/10922.pbf",
+        "sha256": "975dc503f5d3a1e507d15f151a1b6aee19250c927cf89c6950e97daadfd8d007",
+        "december_8_sha256": "975dc503f5d3a1e507d15f151a1b6aee19250c927cf89c6950e97daadfd8d007",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16150-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16150/10923.pbf",
+        "sha256": "1f5398c05ac911ae179796d5eb2e80d275c11f8af53743a7693a73757c435c51",
+        "december_8_sha256": "1f5398c05ac911ae179796d5eb2e80d275c11f8af53743a7693a73757c435c51",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16150-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16151/10906.pbf",
+        "sha256": "25a1442a02d3053d75cfeb511e19b3632a828c640268c0be898a50b948fbcf95",
+        "december_8_sha256": "25a1442a02d3053d75cfeb511e19b3632a828c640268c0be898a50b948fbcf95",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16151-10906.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16151/10907.pbf",
+        "sha256": "368e6d221acdf93f4b41052ca0037a65d1c0269973b8a85217966452c8bbadab",
+        "december_8_sha256": "368e6d221acdf93f4b41052ca0037a65d1c0269973b8a85217966452c8bbadab",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16151-10907.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16151/10908.pbf",
+        "sha256": "1f197a700ee634322e81804843fa8bdf3c5e6156e1caed9ab24435ce1805a4f3",
+        "december_8_sha256": "1f197a700ee634322e81804843fa8bdf3c5e6156e1caed9ab24435ce1805a4f3",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16151-10908.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16151/10909.pbf",
+        "sha256": "ea06a8675e0d58ef0484ba494d67a1fd5fc41667d03f6bc9c5857e1e92ced1c7",
+        "december_8_sha256": "ea06a8675e0d58ef0484ba494d67a1fd5fc41667d03f6bc9c5857e1e92ced1c7",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16151-10909.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16151/10910.pbf",
+        "sha256": "515f75970b74df1de75172fae10fee96b317815c259a687d8dab63e56dbaa3f1",
+        "december_8_sha256": "515f75970b74df1de75172fae10fee96b317815c259a687d8dab63e56dbaa3f1",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16151-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16151/10911.pbf",
+        "sha256": "de3e6f9ddc91da165ce8f630209401d4e4b5edf854ff01ac01db9c97daa11234",
+        "december_8_sha256": "de3e6f9ddc91da165ce8f630209401d4e4b5edf854ff01ac01db9c97daa11234",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16151-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16151/10912.pbf",
+        "sha256": "a0bf1d491f612a1e548f93824b81d9950b9913aa192cbe6f7c3035f318ec5226",
+        "december_8_sha256": "a0bf1d491f612a1e548f93824b81d9950b9913aa192cbe6f7c3035f318ec5226",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16151-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16151/10913.pbf",
+        "sha256": "4aad855762e2df1ed34a7be06f3e37ab26bba9cd4a1f8541195c117fddaf155f",
+        "december_8_sha256": "4aad855762e2df1ed34a7be06f3e37ab26bba9cd4a1f8541195c117fddaf155f",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16151-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16151/10920.pbf",
+        "sha256": "8e06525d9433974d756ee628095bb78edf77fd74bc11d1778b47c1c55799383b",
+        "december_8_sha256": "8e06525d9433974d756ee628095bb78edf77fd74bc11d1778b47c1c55799383b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16151-10920.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16151/10921.pbf",
+        "sha256": "a1af1062d1eb2031c97931bdda48256dfccca1200b3b2899c72a83beff7a521d",
+        "december_8_sha256": "a1af1062d1eb2031c97931bdda48256dfccca1200b3b2899c72a83beff7a521d",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16151-10921.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16151/10922.pbf",
+        "sha256": "596c638804bfa6a56f7f09bd85c7cbd5ecbcbd46d60ea1a939e64701ef48093c",
+        "december_8_sha256": "596c638804bfa6a56f7f09bd85c7cbd5ecbcbd46d60ea1a939e64701ef48093c",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16151-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16151/10923.pbf",
+        "sha256": "c379cd0e8126b98442ea49106d4683649d697b05476bd7a5963cfbaeb6073eb5",
+        "december_8_sha256": "c379cd0e8126b98442ea49106d4683649d697b05476bd7a5963cfbaeb6073eb5",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16151-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16151/10924.pbf",
+        "sha256": "0e170d71b615dac502e102f56a4441fb9f4968a5c56485a8e8b4097747728016",
+        "december_8_sha256": "0e170d71b615dac502e102f56a4441fb9f4968a5c56485a8e8b4097747728016",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16151-10924.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16152/10906.pbf",
+        "sha256": "df7dcaec6da0da5b8462ff02a2ec6cb80586069faf7ea9a08a436f1a4bf8ee7e",
+        "december_8_sha256": "df7dcaec6da0da5b8462ff02a2ec6cb80586069faf7ea9a08a436f1a4bf8ee7e",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16152-10906.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16152/10907.pbf",
+        "sha256": "79ff0183419656a5d214f4a90a77523383cdf286153a9ee677ceb5df75680274",
+        "december_8_sha256": "79ff0183419656a5d214f4a90a77523383cdf286153a9ee677ceb5df75680274",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16152-10907.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16152/10908.pbf",
+        "sha256": "081e215fec17f26c03f4bc5271e3612cdc424555710ba50deb3361387e9ae016",
+        "december_8_sha256": "081e215fec17f26c03f4bc5271e3612cdc424555710ba50deb3361387e9ae016",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16152-10908.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16152/10909.pbf",
+        "sha256": "4413b189fe83938523b43cb698d79522e56e4578a01dd1cbeadd2f7bd74d8de6",
+        "december_8_sha256": "4413b189fe83938523b43cb698d79522e56e4578a01dd1cbeadd2f7bd74d8de6",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16152-10909.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16152/10910.pbf",
+        "sha256": "0a94e5f05ee02cc9a741b296f22c0d95394188c884e1b4629a1d149df8d9e90f",
+        "december_8_sha256": "0a94e5f05ee02cc9a741b296f22c0d95394188c884e1b4629a1d149df8d9e90f",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16152-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16152/10911.pbf",
+        "sha256": "23d4b705545f35fc6de248fbb98172e26eccf8302e23fd966ec6ddd2676b11b7",
+        "december_8_sha256": "23d4b705545f35fc6de248fbb98172e26eccf8302e23fd966ec6ddd2676b11b7",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16152-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16152/10912.pbf",
+        "sha256": "641a5e2d0e1332a4d75ba8f4a8364e8cf27ce206fff458c9198526367fff5024",
+        "december_8_sha256": "641a5e2d0e1332a4d75ba8f4a8364e8cf27ce206fff458c9198526367fff5024",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16152-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16152/10913.pbf",
+        "sha256": "39fded8cd452b99573d9bd1d20755e95e5661cd95bc88d3ec9090fccb9c8325b",
+        "december_8_sha256": "39fded8cd452b99573d9bd1d20755e95e5661cd95bc88d3ec9090fccb9c8325b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16152-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16152/10920.pbf",
+        "sha256": "0b37a537f3ed578d96cb0f7d5b494379d99d30be56daecd20e323b461c25dc7c",
+        "december_8_sha256": "0b37a537f3ed578d96cb0f7d5b494379d99d30be56daecd20e323b461c25dc7c",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16152-10920.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16152/10921.pbf",
+        "sha256": "6252f4c9d1d23acd600604ec2538725eb9a20b038f75e14df4da2c97feda6a3c",
+        "december_8_sha256": "6252f4c9d1d23acd600604ec2538725eb9a20b038f75e14df4da2c97feda6a3c",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16152-10921.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16152/10922.pbf",
+        "sha256": "ae56e14f2616742f6ee41fc6f5854e7aea8d477b39534a620a578f0125152de4",
+        "december_8_sha256": "ae56e14f2616742f6ee41fc6f5854e7aea8d477b39534a620a578f0125152de4",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16152-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16152/10923.pbf",
+        "sha256": "fde949ab308c469ad8b219e288da1458853f0d2c27805dea9c0aefa9107f9b30",
+        "december_8_sha256": "fde949ab308c469ad8b219e288da1458853f0d2c27805dea9c0aefa9107f9b30",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16152-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16152/10924.pbf",
+        "sha256": "1b17f8ec52562cdf3a004cbdacb437083fc109f70b9f98f9fb54d15c9f7d8890",
+        "december_8_sha256": "1b17f8ec52562cdf3a004cbdacb437083fc109f70b9f98f9fb54d15c9f7d8890",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16152-10924.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16152/10925.pbf",
+        "sha256": "b2c32a18fc15e2b38c8b48ec8eb5706f27c1c3bc70511083fc61c11cd5f9916d",
+        "december_8_sha256": "b2c32a18fc15e2b38c8b48ec8eb5706f27c1c3bc70511083fc61c11cd5f9916d",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16152-10925.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16152/10926.pbf",
+        "sha256": "3cb616cc2ebf2868c63f9a37ff10777f552f31ce0b01ec71d0a75056c9f8ce31",
+        "december_8_sha256": "3cb616cc2ebf2868c63f9a37ff10777f552f31ce0b01ec71d0a75056c9f8ce31",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16152-10926.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16152/10927.pbf",
+        "sha256": "29c8fbd81ddc66a0228248d092e7f679add577dd2c5d1f5f566eb4a8df29d320",
+        "december_8_sha256": "29c8fbd81ddc66a0228248d092e7f679add577dd2c5d1f5f566eb4a8df29d320",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16152-10927.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16152/10928.pbf",
+        "sha256": "2fc6fa1b44cf1e7e3bb31ae6738b452163a918ae92d8435d12068213963db83f",
+        "december_8_sha256": "2fc6fa1b44cf1e7e3bb31ae6738b452163a918ae92d8435d12068213963db83f",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16152-10928.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16153/10906.pbf",
+        "sha256": "40b6339a00620f343e1310911532e1ea9eaae080cb5132ac14c2961f379e4c4b",
+        "december_8_sha256": "40b6339a00620f343e1310911532e1ea9eaae080cb5132ac14c2961f379e4c4b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16153-10906.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16153/10907.pbf",
+        "sha256": "e32c5055a527d3728af639304a2d27b4d842dd0d0e51c47f24a0adfbfbd6bc64",
+        "december_8_sha256": "e32c5055a527d3728af639304a2d27b4d842dd0d0e51c47f24a0adfbfbd6bc64",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16153-10907.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16153/10908.pbf",
+        "sha256": "4200b6588eab4625a6c1fd211bab77ba3ef56816271b509d7c6f02176f1551c8",
+        "december_8_sha256": "4200b6588eab4625a6c1fd211bab77ba3ef56816271b509d7c6f02176f1551c8",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16153-10908.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16153/10909.pbf",
+        "sha256": "b8610e594e0acd2d4efbddc354a433ddd86265a36790e6f1d125d902920a2500",
+        "december_8_sha256": "b8610e594e0acd2d4efbddc354a433ddd86265a36790e6f1d125d902920a2500",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16153-10909.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16153/10910.pbf",
+        "sha256": "3296b69f1cb0e5f47d95a303195e6f1202c0e643035b6455c9d00952805fd58d",
+        "december_8_sha256": "3296b69f1cb0e5f47d95a303195e6f1202c0e643035b6455c9d00952805fd58d",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16153-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16153/10911.pbf",
+        "sha256": "3f616d65878877ab035070711d0029d880a59bd5403fdf3d09b7479cdf1225e1",
+        "december_8_sha256": "3f616d65878877ab035070711d0029d880a59bd5403fdf3d09b7479cdf1225e1",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16153-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16153/10912.pbf",
+        "sha256": "85c8878c5cacbe050eab9b69429c395dd10896e3a1565d1d196001cd5f5e8185",
+        "december_8_sha256": "85c8878c5cacbe050eab9b69429c395dd10896e3a1565d1d196001cd5f5e8185",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16153-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16153/10913.pbf",
+        "sha256": "677e648919a02ea83cc6dbbe9093ad1555778bbe540b8059918f85c405ed6264",
+        "december_8_sha256": "677e648919a02ea83cc6dbbe9093ad1555778bbe540b8059918f85c405ed6264",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16153-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16153/10920.pbf",
+        "sha256": "82979a696f22b5d1ffb9943de6826476c2f79b3095e1932de5989b97bd65eef2",
+        "december_8_sha256": "82979a696f22b5d1ffb9943de6826476c2f79b3095e1932de5989b97bd65eef2",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16153-10920.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16153/10921.pbf",
+        "sha256": "bc02b8cbf0a4463453466c4d0dba703a284c3b7b021b562622bd9acd0ca4d4b2",
+        "december_8_sha256": "bc02b8cbf0a4463453466c4d0dba703a284c3b7b021b562622bd9acd0ca4d4b2",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16153-10921.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16153/10922.pbf",
+        "sha256": "6f004bbab4355a204495a1ccd159e2ac5f4b903f932d5c736094ab751b9c54ad",
+        "december_8_sha256": "6f004bbab4355a204495a1ccd159e2ac5f4b903f932d5c736094ab751b9c54ad",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16153-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16153/10923.pbf",
+        "sha256": "49287b30210d23e3a2993c9c6615ad2f659a3b0115912233bd7dae0349ac51b0",
+        "december_8_sha256": "49287b30210d23e3a2993c9c6615ad2f659a3b0115912233bd7dae0349ac51b0",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16153-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16153/10924.pbf",
+        "sha256": "6b625f496632220fa6ebb00ac3830b34b112ada931a93b64305224ae9f24a672",
+        "december_8_sha256": "6b625f496632220fa6ebb00ac3830b34b112ada931a93b64305224ae9f24a672",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16153-10924.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16153/10925.pbf",
+        "sha256": "7fd3be5b63bb45033aaf2aced117c1e75e9940d1ac9b377ce37a476c3fd84969",
+        "december_8_sha256": "7fd3be5b63bb45033aaf2aced117c1e75e9940d1ac9b377ce37a476c3fd84969",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16153-10925.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16153/10926.pbf",
+        "sha256": "7355329954e34a4b75b475348fb2983d400e83fd5eddfbc08fe1d15bea5675ca",
+        "december_8_sha256": "7355329954e34a4b75b475348fb2983d400e83fd5eddfbc08fe1d15bea5675ca",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16153-10926.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16153/10927.pbf",
+        "sha256": "21eb9b3fb2f9bc7f59a6e4e78cf494437fca93eaa685ff63541c58394db9f79b",
+        "december_8_sha256": "21eb9b3fb2f9bc7f59a6e4e78cf494437fca93eaa685ff63541c58394db9f79b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16153-10927.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16153/10928.pbf",
+        "sha256": "2eb56d9a6e039c01681c9262f27dff3c039c3b41424294b0853e5a5e9b6b2248",
+        "december_8_sha256": "2eb56d9a6e039c01681c9262f27dff3c039c3b41424294b0853e5a5e9b6b2248",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16153-10928.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16154/10906.pbf",
+        "sha256": "31d335a010974118630b09136e86a70b5cf35e433e681a19582fca165d9b5ff0",
+        "december_8_sha256": "31d335a010974118630b09136e86a70b5cf35e433e681a19582fca165d9b5ff0",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16154-10906.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16154/10907.pbf",
+        "sha256": "8a0b0e6d1bad4e3adef6eeed4a39bca66bd8d19e54f90b7ecab9e933909c75e0",
+        "december_8_sha256": "8a0b0e6d1bad4e3adef6eeed4a39bca66bd8d19e54f90b7ecab9e933909c75e0",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16154-10907.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16154/10908.pbf",
+        "sha256": "6bbfb3b67ff1eba9d379e9b1fcb2a5e1d1066c62e480c3f05857045b7cefd739",
+        "december_8_sha256": "6bbfb3b67ff1eba9d379e9b1fcb2a5e1d1066c62e480c3f05857045b7cefd739",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16154-10908.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16154/10909.pbf",
+        "sha256": "5e1fe39ece39e301688a723ecc613a817b90611a4de8007b149d0f10f4e4c5d0",
+        "december_8_sha256": "5e1fe39ece39e301688a723ecc613a817b90611a4de8007b149d0f10f4e4c5d0",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16154-10909.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16154/10910.pbf",
+        "sha256": "27d5dea4b0973241b4e1a8c4ef7b27c1ace5d86177649fb7b3404e7931464aea",
+        "december_8_sha256": "27d5dea4b0973241b4e1a8c4ef7b27c1ace5d86177649fb7b3404e7931464aea",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16154-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16154/10911.pbf",
+        "sha256": "e884722e947e5eeaf05440cc21b20f1bc28c20694a8b129db5efb48ff9f64db2",
+        "december_8_sha256": "e884722e947e5eeaf05440cc21b20f1bc28c20694a8b129db5efb48ff9f64db2",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16154-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16154/10912.pbf",
+        "sha256": "49d7c72f3fa8322a1f9dc8e0a51c28b81417a433b3fc6b6754e820a1a221e50f",
+        "december_8_sha256": "49d7c72f3fa8322a1f9dc8e0a51c28b81417a433b3fc6b6754e820a1a221e50f",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16154-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16154/10913.pbf",
+        "sha256": "f9907feb47e8bfe8ebd89114de688363e40f7005949b43dfe670b890d318989d",
+        "december_8_sha256": "f9907feb47e8bfe8ebd89114de688363e40f7005949b43dfe670b890d318989d",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16154-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16154/10923.pbf",
+        "sha256": "3589463021044f5252e7e05161cacb5bd3158750196b5f8b3a180e30711c4541",
+        "december_8_sha256": "3589463021044f5252e7e05161cacb5bd3158750196b5f8b3a180e30711c4541",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16154-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16154/10924.pbf",
+        "sha256": "f4b3f8104ab1003405f790e961c35a20af8864331ecd4829382d56fb659a0ddf",
+        "december_8_sha256": "f4b3f8104ab1003405f790e961c35a20af8864331ecd4829382d56fb659a0ddf",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16154-10924.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16154/10925.pbf",
+        "sha256": "00909b3702bd1e1505d891210b3aed442131e1ccb04a579936a1fd706607afdf",
+        "december_8_sha256": "00909b3702bd1e1505d891210b3aed442131e1ccb04a579936a1fd706607afdf",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16154-10925.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16154/10926.pbf",
+        "sha256": "e1f656d19ae9a9aec23fef12a0c6bf36290002fcdd145132b147c823e9787d85",
+        "december_8_sha256": "e1f656d19ae9a9aec23fef12a0c6bf36290002fcdd145132b147c823e9787d85",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16154-10926.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16154/10927.pbf",
+        "sha256": "03dc3c930dd24719bd011aefce8a022c76d96b3cdd5b124c72707918e67794f1",
+        "december_8_sha256": "03dc3c930dd24719bd011aefce8a022c76d96b3cdd5b124c72707918e67794f1",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16154-10927.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16154/10928.pbf",
+        "sha256": "1d9eb8e59cd96c995d43d442aba0aee27bd416bd75a3428df357ba00eb3bf0d5",
+        "december_8_sha256": "1d9eb8e59cd96c995d43d442aba0aee27bd416bd75a3428df357ba00eb3bf0d5",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16154-10928.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16155/10906.pbf",
+        "sha256": "742dad392a4e0395bd50b10261b3dedb0a51cf50a592a6a9cc9f304cf8f870be",
+        "december_8_sha256": "742dad392a4e0395bd50b10261b3dedb0a51cf50a592a6a9cc9f304cf8f870be",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16155-10906.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16155/10907.pbf",
+        "sha256": "abacaebf41166dcd398b88c36f60d9b8b4bd1c19ed27039c4870091fb8d8325c",
+        "december_8_sha256": "abacaebf41166dcd398b88c36f60d9b8b4bd1c19ed27039c4870091fb8d8325c",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16155-10907.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16155/10908.pbf",
+        "sha256": "0cc4619d3dd4aba5604ab8cfc994f624f83206e064938e69bdb3c658bae27d86",
+        "december_8_sha256": "0cc4619d3dd4aba5604ab8cfc994f624f83206e064938e69bdb3c658bae27d86",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16155-10908.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16155/10909.pbf",
+        "sha256": "47206ee7a0e65d6d19245130b84d373d1ff7742bea49065c5f05cf0c4aac709f",
+        "december_8_sha256": "47206ee7a0e65d6d19245130b84d373d1ff7742bea49065c5f05cf0c4aac709f",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16155-10909.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16155/10910.pbf",
+        "sha256": "52aa1ac2345494cf8bc6f8eaf72eccaa42f288fc918fcd0f45c4272ae8a85d0c",
+        "december_8_sha256": "52aa1ac2345494cf8bc6f8eaf72eccaa42f288fc918fcd0f45c4272ae8a85d0c",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16155-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16155/10911.pbf",
+        "sha256": "f0bb579296d59c356c1bc9ec8274eebfb0add891d3b51a3cf64a3c0e1fa023d3",
+        "december_8_sha256": "f0bb579296d59c356c1bc9ec8274eebfb0add891d3b51a3cf64a3c0e1fa023d3",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16155-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16155/10912.pbf",
+        "sha256": "bb0d9e4ca658995a998bf881564f2a504acc9811cbb55b3481888eabffef8a8a",
+        "december_8_sha256": "bb0d9e4ca658995a998bf881564f2a504acc9811cbb55b3481888eabffef8a8a",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16155-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16155/10913.pbf",
+        "sha256": "be5e05e23cfbda0b9436f404d52ca2025985d8c28e799683d0f6cce2c82083e7",
+        "december_8_sha256": "be5e05e23cfbda0b9436f404d52ca2025985d8c28e799683d0f6cce2c82083e7",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16155-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16155/10923.pbf",
+        "sha256": "b6df04c5695868f1d60d55dd20f2f046ee0f3a3aa97421c53878fbe8bf66cd67",
+        "december_8_sha256": "b6df04c5695868f1d60d55dd20f2f046ee0f3a3aa97421c53878fbe8bf66cd67",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16155-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16155/10924.pbf",
+        "sha256": "ede4c48de3403c3228f821c6b5766afb812bfb0a9f4a8805761c7531048d3bf3",
+        "december_8_sha256": "ede4c48de3403c3228f821c6b5766afb812bfb0a9f4a8805761c7531048d3bf3",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16155-10924.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16155/10925.pbf",
+        "sha256": "66df22c128232654c3b59fdaf58e15065a12b1d77e9e5bb8fad12108c4b614e5",
+        "december_8_sha256": "66df22c128232654c3b59fdaf58e15065a12b1d77e9e5bb8fad12108c4b614e5",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16155-10925.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16155/10926.pbf",
+        "sha256": "5928f27bbc54086be0496dba457a1bbb4bbdc51b9b4c97709fdfee7a3f844e54",
+        "december_8_sha256": "5928f27bbc54086be0496dba457a1bbb4bbdc51b9b4c97709fdfee7a3f844e54",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16155-10926.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16155/10927.pbf",
+        "sha256": "8b3a412b65c00e9de6dc7e0aa2d1c9158b3e39e0a9d07d5ffe1aac42700dfefe",
+        "december_8_sha256": "8b3a412b65c00e9de6dc7e0aa2d1c9158b3e39e0a9d07d5ffe1aac42700dfefe",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16155-10927.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16155/10928.pbf",
+        "sha256": "c744f71c011d878433d725b0ac74eb50173eaf1667ce1a7fd235bdb5695436ac",
+        "december_8_sha256": "c744f71c011d878433d725b0ac74eb50173eaf1667ce1a7fd235bdb5695436ac",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16155-10928.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16155/10929.pbf",
+        "sha256": "99fc5345abfd9c86f7c4c4a4cd447d507340d5d51d0e06a7423c7c9c94f86200",
+        "december_8_sha256": "99fc5345abfd9c86f7c4c4a4cd447d507340d5d51d0e06a7423c7c9c94f86200",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16155-10929.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16155/10930.pbf",
+        "sha256": "bee6fe36f5e6f83f13d6d186b51ee8f0f5735dd4c9bbce0cc10b5f4159e9406b",
+        "december_8_sha256": "bee6fe36f5e6f83f13d6d186b51ee8f0f5735dd4c9bbce0cc10b5f4159e9406b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16155-10930.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10906.pbf",
+        "sha256": "1bf5b93e26d7e882f9cc98dd96d16b8f087faf70e02a6c149a7fca2cbb2d3c06",
+        "december_8_sha256": "1bf5b93e26d7e882f9cc98dd96d16b8f087faf70e02a6c149a7fca2cbb2d3c06",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10906.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10907.pbf",
+        "sha256": "1673152d851108e4f121461fae8639817e96d58ddc0965c49f447b2d1e1fc68f",
+        "december_8_sha256": "1673152d851108e4f121461fae8639817e96d58ddc0965c49f447b2d1e1fc68f",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10907.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10908.pbf",
+        "sha256": "a6092166623f49ae93442fa2ee1bab799e618b77fb272ceef15ebb3438fcd5a0",
+        "december_8_sha256": "a6092166623f49ae93442fa2ee1bab799e618b77fb272ceef15ebb3438fcd5a0",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10908.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10909.pbf",
+        "sha256": "3521cadeaacc83056696fdbc8f7ea0d6c440ec171adaa150410981c5da3544ec",
+        "december_8_sha256": "3521cadeaacc83056696fdbc8f7ea0d6c440ec171adaa150410981c5da3544ec",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10909.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10910.pbf",
+        "sha256": "9cf9e21a3645549aebb4125e788744b4d07a40f5cd892479d37c18f781801b9e",
+        "december_8_sha256": "9cf9e21a3645549aebb4125e788744b4d07a40f5cd892479d37c18f781801b9e",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10911.pbf",
+        "sha256": "d12ebee077dce56e9f3c608b98679b886d6ca93d961a0133f54e69db97de2f59",
+        "december_8_sha256": "d12ebee077dce56e9f3c608b98679b886d6ca93d961a0133f54e69db97de2f59",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10912.pbf",
+        "sha256": "0ac0b42f74d9dc353950e93dbbe31d1e08a06cc9936e270c3b5e087d930ee489",
+        "december_8_sha256": "0ac0b42f74d9dc353950e93dbbe31d1e08a06cc9936e270c3b5e087d930ee489",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10913.pbf",
+        "sha256": "b9fb7b3b558340fb7cea3c18c997541e5450cf1fd63bc4d4858e35fcaaf8c791",
+        "december_8_sha256": "b9fb7b3b558340fb7cea3c18c997541e5450cf1fd63bc4d4858e35fcaaf8c791",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10919.pbf",
+        "sha256": "03bde1c2c48b1783f03a9b16c5027f0432d0d7e067eb900126b9e8ca285b3ef4",
+        "december_8_sha256": "03bde1c2c48b1783f03a9b16c5027f0432d0d7e067eb900126b9e8ca285b3ef4",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10919.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10920.pbf",
+        "sha256": "0db916359acf22d96b0b4d396583666928d6d1ca425344d4addeff32cb83ba41",
+        "december_8_sha256": "0db916359acf22d96b0b4d396583666928d6d1ca425344d4addeff32cb83ba41",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10920.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10921.pbf",
+        "sha256": "ca5d7109af4c1aa4b1cdb3cd80c40af1cf55ecf52bcbb20f0eb1325d79812f76",
+        "december_8_sha256": "ca5d7109af4c1aa4b1cdb3cd80c40af1cf55ecf52bcbb20f0eb1325d79812f76",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10921.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10922.pbf",
+        "sha256": "eb7a6932e24787b92c975fc75ffbd7f7b210b50f41c98515c2681946e3fd1796",
+        "december_8_sha256": "eb7a6932e24787b92c975fc75ffbd7f7b210b50f41c98515c2681946e3fd1796",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10923.pbf",
+        "sha256": "14fc2a4b60e5f33aadc9978ee3a57df3d1e76a11b211b7d04cdd97d989381b8b",
+        "december_8_sha256": "14fc2a4b60e5f33aadc9978ee3a57df3d1e76a11b211b7d04cdd97d989381b8b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10924.pbf",
+        "sha256": "3d91b442876e3e073acc04178a656655b7444bdeefc5bccdd020df93452a4dd0",
+        "december_8_sha256": "3d91b442876e3e073acc04178a656655b7444bdeefc5bccdd020df93452a4dd0",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10924.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10925.pbf",
+        "sha256": "e4067e3674e578f2f9e81c73842daa73d1ad1d71ab8c2e9f23080b07ddbd011d",
+        "december_8_sha256": "e4067e3674e578f2f9e81c73842daa73d1ad1d71ab8c2e9f23080b07ddbd011d",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10925.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10926.pbf",
+        "sha256": "f28a29cf630af7587793d56854256447715f650eb4f1bb851fd9ef635a25b97e",
+        "december_8_sha256": "f28a29cf630af7587793d56854256447715f650eb4f1bb851fd9ef635a25b97e",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10926.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10927.pbf",
+        "sha256": "847061a71c84fb237c557eae1c8f5560766702d3b81552cba23e2b101bb8811c",
+        "december_8_sha256": "847061a71c84fb237c557eae1c8f5560766702d3b81552cba23e2b101bb8811c",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10927.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10928.pbf",
+        "sha256": "2640a3269b699d4d75d64f496b304463c479da15bc62689ebe076c0d4054c47b",
+        "december_8_sha256": "2640a3269b699d4d75d64f496b304463c479da15bc62689ebe076c0d4054c47b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10928.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10929.pbf",
+        "sha256": "6151089b218ec68c1a9486c739782cbabed30dd05628b914d6ab531393f6a2c8",
+        "december_8_sha256": "6151089b218ec68c1a9486c739782cbabed30dd05628b914d6ab531393f6a2c8",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10929.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16156/10930.pbf",
+        "sha256": "e8533f3583bd3b8a88e8b1773b9a3aa2ce226b4ed215aa187ba1715aa198b9f7",
+        "december_8_sha256": "e8533f3583bd3b8a88e8b1773b9a3aa2ce226b4ed215aa187ba1715aa198b9f7",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16156-10930.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16157/10907.pbf",
+        "sha256": "1b4559cff229ad2691ff0e7d0ed3a528969a64d501942bfa5c68111cf3ac097a",
+        "december_8_sha256": "1b4559cff229ad2691ff0e7d0ed3a528969a64d501942bfa5c68111cf3ac097a",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16157-10907.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16157/10908.pbf",
+        "sha256": "a112eda9f78de8a638fea9cfd33c545817e89f7e9ecc1a931123b0dac2b222fe",
+        "december_8_sha256": "a112eda9f78de8a638fea9cfd33c545817e89f7e9ecc1a931123b0dac2b222fe",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16157-10908.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16157/10909.pbf",
+        "sha256": "d3e1b8d1ef601e697da0b33035cc133124d445fecf8c6880231c7dc83b5a1130",
+        "december_8_sha256": "d3e1b8d1ef601e697da0b33035cc133124d445fecf8c6880231c7dc83b5a1130",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16157-10909.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16157/10910.pbf",
+        "sha256": "8d5e6eca81ea487a99b27a386c6e0c46af462866a9e6ab31744e6b9917e10120",
+        "december_8_sha256": "8d5e6eca81ea487a99b27a386c6e0c46af462866a9e6ab31744e6b9917e10120",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16157-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16157/10911.pbf",
+        "sha256": "6f49a37c99af5832971c17efa42d1fb912985d3fb088c5689c19d2a73869fbfb",
+        "december_8_sha256": "6f49a37c99af5832971c17efa42d1fb912985d3fb088c5689c19d2a73869fbfb",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16157-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16157/10912.pbf",
+        "sha256": "275f37f339dbfb30c8075eefd44c36ef8697afa68de0bbbcf102e617f40c1a2e",
+        "december_8_sha256": "275f37f339dbfb30c8075eefd44c36ef8697afa68de0bbbcf102e617f40c1a2e",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16157-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16157/10913.pbf",
+        "sha256": "2b6f2ac864a9c175dca3c9c924dbc10eeb67ccdb9db521db46dd4258ca6b8b67",
+        "december_8_sha256": "2b6f2ac864a9c175dca3c9c924dbc10eeb67ccdb9db521db46dd4258ca6b8b67",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16157-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16157/10919.pbf",
+        "sha256": "2f4687762a0dc0e6ee19dc2e093b71c780c3c3b6dfa5cbe34cd8f2ba7ce576fa",
+        "december_8_sha256": "2f4687762a0dc0e6ee19dc2e093b71c780c3c3b6dfa5cbe34cd8f2ba7ce576fa",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16157-10919.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16157/10920.pbf",
+        "sha256": "698193b01b6b538fa3073c564ab4e0cf13b4e845229fb49a7f5fe85a8feb92e4",
+        "december_8_sha256": "698193b01b6b538fa3073c564ab4e0cf13b4e845229fb49a7f5fe85a8feb92e4",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16157-10920.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16157/10921.pbf",
+        "sha256": "ac7e5410b0aceb7f0c4df28360351b84fc0915cfeeebdcadc07e93c765fc4c64",
+        "december_8_sha256": "ac7e5410b0aceb7f0c4df28360351b84fc0915cfeeebdcadc07e93c765fc4c64",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16157-10921.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16157/10922.pbf",
+        "sha256": "ca7ad7b904feeec4e1ef96baa68d9bf08f90a26c395f98a8537e672120b55bb3",
+        "december_8_sha256": "ca7ad7b904feeec4e1ef96baa68d9bf08f90a26c395f98a8537e672120b55bb3",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16157-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16157/10923.pbf",
+        "sha256": "6c505549130fe7b29d45643a7bae54f04f54da942a305e3ae144177b87417400",
+        "december_8_sha256": "6c505549130fe7b29d45643a7bae54f04f54da942a305e3ae144177b87417400",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16157-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16157/10925.pbf",
+        "sha256": "9f426582b6b33e1f3d1b9b836906e60269787aa3f0c0e9b3b6997f05cab2cc84",
+        "december_8_sha256": "9f426582b6b33e1f3d1b9b836906e60269787aa3f0c0e9b3b6997f05cab2cc84",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16157-10925.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16157/10926.pbf",
+        "sha256": "f067169dc43158403a2cbe1ece07977153ce4f2910d8971d3140ef02d8455468",
+        "december_8_sha256": "f067169dc43158403a2cbe1ece07977153ce4f2910d8971d3140ef02d8455468",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16157-10926.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16157/10927.pbf",
+        "sha256": "78bcf0976a168b26e6b2dc51fd98ed29e0a1f605e89f084c3fbf9e851fe0293e",
+        "december_8_sha256": "78bcf0976a168b26e6b2dc51fd98ed29e0a1f605e89f084c3fbf9e851fe0293e",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16157-10927.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16157/10928.pbf",
+        "sha256": "8b40ac234e04af11d15f0525f219f7c732b751413bd09efe8a4b8ac654221c36",
+        "december_8_sha256": "8b40ac234e04af11d15f0525f219f7c732b751413bd09efe8a4b8ac654221c36",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16157-10928.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16157/10929.pbf",
+        "sha256": "50cbd46f195522d0072a0191d7a4b618e69ca615acbb487db9772a37d87e5be4",
+        "december_8_sha256": "50cbd46f195522d0072a0191d7a4b618e69ca615acbb487db9772a37d87e5be4",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16157-10929.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16157/10930.pbf",
+        "sha256": "24a9c2c3ad21a856820f8b2ef560da0f99a644e6b5e8db90c161ad0b0b958dc8",
+        "december_8_sha256": "24a9c2c3ad21a856820f8b2ef560da0f99a644e6b5e8db90c161ad0b0b958dc8",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16157-10930.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16158/10907.pbf",
+        "sha256": "d5ad240c2226bf941f2c7db9602f29062216c7f85b58720353b1048a550682bf",
+        "december_8_sha256": "d5ad240c2226bf941f2c7db9602f29062216c7f85b58720353b1048a550682bf",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16158-10907.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16158/10908.pbf",
+        "sha256": "64588a2f21dd7befd4f2907932c60adb06372d8dfd70c0c0f0dff6def0955746",
+        "december_8_sha256": "64588a2f21dd7befd4f2907932c60adb06372d8dfd70c0c0f0dff6def0955746",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16158-10908.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16158/10909.pbf",
+        "sha256": "2f712fd786b457cf2061169d396751b1ba20bf59328282aae6b8442fb50eef4e",
+        "december_8_sha256": "2f712fd786b457cf2061169d396751b1ba20bf59328282aae6b8442fb50eef4e",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16158-10909.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16158/10910.pbf",
+        "sha256": "2fdef1cee84f7246ac53e7e723334f10f262acb89d9cb36a3b8359f39932d85a",
+        "december_8_sha256": "2fdef1cee84f7246ac53e7e723334f10f262acb89d9cb36a3b8359f39932d85a",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16158-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16158/10911.pbf",
+        "sha256": "8185f912e846a3bc7f47979834c9f8bb34afc6f3bd5fd8858472bbdc3b2d9315",
+        "december_8_sha256": "8185f912e846a3bc7f47979834c9f8bb34afc6f3bd5fd8858472bbdc3b2d9315",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16158-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16158/10912.pbf",
+        "sha256": "79bcca7245e022c8a650f6a36c5f4e6c73a7c245a6d3b75f0a77e797a39ffa0f",
+        "december_8_sha256": "79bcca7245e022c8a650f6a36c5f4e6c73a7c245a6d3b75f0a77e797a39ffa0f",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16158-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16158/10913.pbf",
+        "sha256": "ccf46ba0277a3161490e58a49f73c11a205fc37c92d1357e12cd29be0ca2ba79",
+        "december_8_sha256": "ccf46ba0277a3161490e58a49f73c11a205fc37c92d1357e12cd29be0ca2ba79",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16158-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16158/10919.pbf",
+        "sha256": "ebea8af5dda5742e2f1940ea02147ff7bda2c3d7a5ffcf31a9ed07c7cb323e48",
+        "december_8_sha256": "ebea8af5dda5742e2f1940ea02147ff7bda2c3d7a5ffcf31a9ed07c7cb323e48",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16158-10919.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16158/10920.pbf",
+        "sha256": "ad82a0497def015a92ff6e2df0c396160b2adebdbc307dfe2c99ce1cad11db59",
+        "december_8_sha256": "ad82a0497def015a92ff6e2df0c396160b2adebdbc307dfe2c99ce1cad11db59",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16158-10920.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16158/10921.pbf",
+        "sha256": "eb004206e58451ceba66003c52091e96de26739626ae1ce3ba4698bb5b8771a2",
+        "december_8_sha256": "eb004206e58451ceba66003c52091e96de26739626ae1ce3ba4698bb5b8771a2",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16158-10921.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16158/10922.pbf",
+        "sha256": "46eb4e75eea68dfebf5772dc14731797d2e2c82c4cbc2059f94ee526e0dbbc44",
+        "december_8_sha256": "46eb4e75eea68dfebf5772dc14731797d2e2c82c4cbc2059f94ee526e0dbbc44",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16158-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16158/10923.pbf",
+        "sha256": "1b874fba839b1387fda1e854b6c99e65a03991a755286ebc72c76efb934a93f9",
+        "december_8_sha256": "1b874fba839b1387fda1e854b6c99e65a03991a755286ebc72c76efb934a93f9",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16158-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16158/10926.pbf",
+        "sha256": "9dfcf1b64c34197c3bba26b0cfdf169ffda0e3315698fde45d9af2bb9f9e054a",
+        "december_8_sha256": "9dfcf1b64c34197c3bba26b0cfdf169ffda0e3315698fde45d9af2bb9f9e054a",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16158-10926.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16158/10927.pbf",
+        "sha256": "d7845965b087cbe0912b197786ad443494f7f2ae9eefb801fb56cfec7b9118e1",
+        "december_8_sha256": "d7845965b087cbe0912b197786ad443494f7f2ae9eefb801fb56cfec7b9118e1",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16158-10927.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16158/10928.pbf",
+        "sha256": "00f6f0218955c0c7e8d13a5916134dae7ddb6efbfc1b8c45bc7f8712d14a3bba",
+        "december_8_sha256": "00f6f0218955c0c7e8d13a5916134dae7ddb6efbfc1b8c45bc7f8712d14a3bba",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16158-10928.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16158/10929.pbf",
+        "sha256": "46a1317aa82fdd4f92a654675a4f2e1077fd6dd4a3ab0e1add8f61a343b5add5",
+        "december_8_sha256": "46a1317aa82fdd4f92a654675a4f2e1077fd6dd4a3ab0e1add8f61a343b5add5",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16158-10929.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16158/10930.pbf",
+        "sha256": "11b237a5ba0338f57ea1d08c5a77f40d5f9ca91bec1258bb2c351da85bb05760",
+        "december_8_sha256": "11b237a5ba0338f57ea1d08c5a77f40d5f9ca91bec1258bb2c351da85bb05760",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16158-10930.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16158/10931.pbf",
+        "sha256": "47556155adcbb68e3a0c783049174470efdc975541c180d0c2ecee8f71d9e529",
+        "december_8_sha256": "47556155adcbb68e3a0c783049174470efdc975541c180d0c2ecee8f71d9e529",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16158-10931.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10907.pbf",
+        "sha256": "8a3a7222686f801ef3bccdfe7ea7c678b156e664cc21cbdc905b28cb8f8001b8",
+        "december_8_sha256": "8a3a7222686f801ef3bccdfe7ea7c678b156e664cc21cbdc905b28cb8f8001b8",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10907.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10908.pbf",
+        "sha256": "3e2787c42572fa3d81a7ad4ba7699619c10d86459d8973394a40ea694533ab93",
+        "december_8_sha256": "3e2787c42572fa3d81a7ad4ba7699619c10d86459d8973394a40ea694533ab93",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10908.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10909.pbf",
+        "sha256": "4b5cd28f20040704e9699d1361de2c9dcc9e1d487d6e09a1f696294461797ffd",
+        "december_8_sha256": "4b5cd28f20040704e9699d1361de2c9dcc9e1d487d6e09a1f696294461797ffd",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10909.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10910.pbf",
+        "sha256": "1885b8f84708a2220a616925e7b5606347a85673beee518dc7c6b5d422a4d85b",
+        "december_8_sha256": "1885b8f84708a2220a616925e7b5606347a85673beee518dc7c6b5d422a4d85b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10911.pbf",
+        "sha256": "258530ac30973536a1a8d001259cdad692509af23cafcc332ba03d7fc27e71bd",
+        "december_8_sha256": "258530ac30973536a1a8d001259cdad692509af23cafcc332ba03d7fc27e71bd",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10912.pbf",
+        "sha256": "bd7ff3d682babcae5186d5d9e7c5fdd03c8617aa3ab2219cb0d5318bc56ebc41",
+        "december_8_sha256": "bd7ff3d682babcae5186d5d9e7c5fdd03c8617aa3ab2219cb0d5318bc56ebc41",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10913.pbf",
+        "sha256": "4c0df7ddf0289cc6f8dfaacb7abf173553fb593110f297c7a702a60a99f67afb",
+        "december_8_sha256": "4c0df7ddf0289cc6f8dfaacb7abf173553fb593110f297c7a702a60a99f67afb",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10919.pbf",
+        "sha256": "d3d2913e496b9c77b861b475958042b48f3a50a298d96052e8a53857a8afc643",
+        "december_8_sha256": "d3d2913e496b9c77b861b475958042b48f3a50a298d96052e8a53857a8afc643",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10919.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10920.pbf",
+        "sha256": "f5c9c46d6c92e0562735f184ab94b3d12e8b913ce70e724a8bf4e72df30fc7d6",
+        "december_8_sha256": "f5c9c46d6c92e0562735f184ab94b3d12e8b913ce70e724a8bf4e72df30fc7d6",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10920.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10921.pbf",
+        "sha256": "77ca76494a87b37bf8d3add79abfba2dd89a1382d268ec942fe7c955908a2bf9",
+        "december_8_sha256": "77ca76494a87b37bf8d3add79abfba2dd89a1382d268ec942fe7c955908a2bf9",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10921.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10922.pbf",
+        "sha256": "33ebf54be15551b309aa6f92bfd6b253e6a2aaca9ad9bc0173f3178c9671b3a5",
+        "december_8_sha256": "33ebf54be15551b309aa6f92bfd6b253e6a2aaca9ad9bc0173f3178c9671b3a5",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10923.pbf",
+        "sha256": "5ce604ade4121eacb13cb2207672abfd5b54f55c031294577fa7819134f186a7",
+        "december_8_sha256": "5ce604ade4121eacb13cb2207672abfd5b54f55c031294577fa7819134f186a7",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10924.pbf",
+        "sha256": "502803c90cd6c7e8b88a811304df1eaa54c2b6f08c1229309da36ed99ceb9e04",
+        "december_8_sha256": "502803c90cd6c7e8b88a811304df1eaa54c2b6f08c1229309da36ed99ceb9e04",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10924.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10925.pbf",
+        "sha256": "3aae724b6c43ca1a42acb1aacf32b11e69033568e5ab350f1f3d0dcb3c020ef4",
+        "december_8_sha256": "3aae724b6c43ca1a42acb1aacf32b11e69033568e5ab350f1f3d0dcb3c020ef4",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10925.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10926.pbf",
+        "sha256": "ea0c344fa05e91a03ff517abe81a3fbc01da8bdc54c063bef6997a7a8c7cf669",
+        "december_8_sha256": "ea0c344fa05e91a03ff517abe81a3fbc01da8bdc54c063bef6997a7a8c7cf669",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10926.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10927.pbf",
+        "sha256": "324f85d6bac037a37bcfc45a0876234014a61b2a09bf16a2971c4d3310698c4a",
+        "december_8_sha256": "324f85d6bac037a37bcfc45a0876234014a61b2a09bf16a2971c4d3310698c4a",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10927.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10928.pbf",
+        "sha256": "8ffd79b63efc535bf0f243e063ce7efe11a561f6e89d2e7f336fc62e056bb3c0",
+        "december_8_sha256": "8ffd79b63efc535bf0f243e063ce7efe11a561f6e89d2e7f336fc62e056bb3c0",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10928.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10929.pbf",
+        "sha256": "a8eaedbec62ebcb1b21e03491176dafc1f20f8499c4734a82c73075cd105cbc4",
+        "december_8_sha256": "a8eaedbec62ebcb1b21e03491176dafc1f20f8499c4734a82c73075cd105cbc4",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10929.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10930.pbf",
+        "sha256": "f837778bfa8c38ceccf51e13f94a61a235144f08bd87c6531c954a2d00b37e8d",
+        "december_8_sha256": "f837778bfa8c38ceccf51e13f94a61a235144f08bd87c6531c954a2d00b37e8d",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10930.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16159/10931.pbf",
+        "sha256": "15821c7a258707f629f7a5845eeec376aeb38b3d242ea9e7c67b0744aaae70cf",
+        "december_8_sha256": "15821c7a258707f629f7a5845eeec376aeb38b3d242ea9e7c67b0744aaae70cf",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16159-10931.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10907.pbf",
+        "sha256": "198066177f7491f0fff71c7e5a59b5daf9739ce2009183d25713066abfde41c3",
+        "december_8_sha256": "198066177f7491f0fff71c7e5a59b5daf9739ce2009183d25713066abfde41c3",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10907.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10908.pbf",
+        "sha256": "3e8d00862d862b5196fc02872320078cb2133cc23f806ca71784be5c34715cfa",
+        "december_8_sha256": "3e8d00862d862b5196fc02872320078cb2133cc23f806ca71784be5c34715cfa",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10908.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10909.pbf",
+        "sha256": "32fe43ff762dbc6d638cd8f55a14e9b81d745542c5a5136202f2a372e341fb1a",
+        "december_8_sha256": "32fe43ff762dbc6d638cd8f55a14e9b81d745542c5a5136202f2a372e341fb1a",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10909.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10910.pbf",
+        "sha256": "72c5e6746041770123826c6ebe9fb805a48e3f561c686263e6841756e0871540",
+        "december_8_sha256": "72c5e6746041770123826c6ebe9fb805a48e3f561c686263e6841756e0871540",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10911.pbf",
+        "sha256": "87cc1ec41f3b0990c5f5f86234155670c014f8c8c5949f1084cd5f004a142e19",
+        "december_8_sha256": "87cc1ec41f3b0990c5f5f86234155670c014f8c8c5949f1084cd5f004a142e19",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10912.pbf",
+        "sha256": "1e229b3f59b5dcc2bfd4b0575d1a6f4143c5f5cea444c6966224ff22fb34f69e",
+        "december_8_sha256": "1e229b3f59b5dcc2bfd4b0575d1a6f4143c5f5cea444c6966224ff22fb34f69e",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10913.pbf",
+        "sha256": "8e3d0ef2735835b687e9f7e96d0d677c9650418fd4d3052e9c100c8780060fad",
+        "december_8_sha256": "8e3d0ef2735835b687e9f7e96d0d677c9650418fd4d3052e9c100c8780060fad",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10914.pbf",
+        "sha256": "2543ee6e536edbe50002c0fe8d9770f0e62167709433eb8734feb35f6a4de222",
+        "december_8_sha256": "2543ee6e536edbe50002c0fe8d9770f0e62167709433eb8734feb35f6a4de222",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10914.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10920.pbf",
+        "sha256": "07f7f6220e197b8ea5ebb8e2628a04b29584d28802fd2f70651b64b2ef4eec08",
+        "december_8_sha256": "07f7f6220e197b8ea5ebb8e2628a04b29584d28802fd2f70651b64b2ef4eec08",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10920.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10921.pbf",
+        "sha256": "1f5309c6ff96a6e18248c87971fdac74197cbfbed042ca9c4145d510c58056fb",
+        "december_8_sha256": "1f5309c6ff96a6e18248c87971fdac74197cbfbed042ca9c4145d510c58056fb",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10921.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10922.pbf",
+        "sha256": "33cddb972cfba22bec60d8f420c5cab82d6e30b90b70d50186ae761f04f72ff5",
+        "december_8_sha256": "33cddb972cfba22bec60d8f420c5cab82d6e30b90b70d50186ae761f04f72ff5",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10923.pbf",
+        "sha256": "a23a44ef8b102dfaec6f410f0e06bf153b9070effcc933f7d56d6b3969ccbd05",
+        "december_8_sha256": "a23a44ef8b102dfaec6f410f0e06bf153b9070effcc933f7d56d6b3969ccbd05",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10924.pbf",
+        "sha256": "69855b94b40bde70305a2357c6ef551713206da469d183d6ffec3b9fe8e42240",
+        "december_8_sha256": "69855b94b40bde70305a2357c6ef551713206da469d183d6ffec3b9fe8e42240",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10924.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10925.pbf",
+        "sha256": "353899e69dc6b52be49e8342b36be9b47f1640ebfcc92c92d009e7ffd5396ff0",
+        "december_8_sha256": "353899e69dc6b52be49e8342b36be9b47f1640ebfcc92c92d009e7ffd5396ff0",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10925.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10926.pbf",
+        "sha256": "aafdc75ef2d5d91551f462a3bf5a23dc61e537d0ff8c693723bbd41156e8546b",
+        "december_8_sha256": "aafdc75ef2d5d91551f462a3bf5a23dc61e537d0ff8c693723bbd41156e8546b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10926.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10927.pbf",
+        "sha256": "f734dcc3ddc18b0bdb9ec9e3fe8e0bc3855fb71e57f6929a665fcafdfe52dd1f",
+        "december_8_sha256": "f734dcc3ddc18b0bdb9ec9e3fe8e0bc3855fb71e57f6929a665fcafdfe52dd1f",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10927.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10928.pbf",
+        "sha256": "ea56573617082e6569ca771fc5efab9844ef66cab03390ed2a780504b22d6bd7",
+        "december_8_sha256": "ea56573617082e6569ca771fc5efab9844ef66cab03390ed2a780504b22d6bd7",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10928.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10929.pbf",
+        "sha256": "2d273a9e8ac6f1aaf5fefc9e4b588051de55e333b06bcb4ebd8cbdc3ac672b37",
+        "december_8_sha256": "2d273a9e8ac6f1aaf5fefc9e4b588051de55e333b06bcb4ebd8cbdc3ac672b37",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10929.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10930.pbf",
+        "sha256": "f6209cc3eed7b864079061198d2e19766b2330db23d5afe3d47d6760f85e4dd4",
+        "december_8_sha256": "f6209cc3eed7b864079061198d2e19766b2330db23d5afe3d47d6760f85e4dd4",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10930.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16160/10931.pbf",
+        "sha256": "083c9048d18184c3cc820072c6caec0944e3f04b42f04963d6e14f3d89fef6bf",
+        "december_8_sha256": "083c9048d18184c3cc820072c6caec0944e3f04b42f04963d6e14f3d89fef6bf",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16160-10931.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16161/10907.pbf",
+        "sha256": "e663cc34959c0e7406e4614866f0376523c0292f76b5787e5e547535220dae08",
+        "december_8_sha256": "e663cc34959c0e7406e4614866f0376523c0292f76b5787e5e547535220dae08",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16161-10907.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16161/10908.pbf",
+        "sha256": "0144334c6584e6eb4ecaac6e983e0c4aa8e169af378c7c9439baaa4ff02ef781",
+        "december_8_sha256": "0144334c6584e6eb4ecaac6e983e0c4aa8e169af378c7c9439baaa4ff02ef781",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16161-10908.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16161/10909.pbf",
+        "sha256": "1372a38073a02926ec67b1c087014575117ac130c884e0de8d1b9c6104e4d538",
+        "december_8_sha256": "1372a38073a02926ec67b1c087014575117ac130c884e0de8d1b9c6104e4d538",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16161-10909.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16161/10910.pbf",
+        "sha256": "bdae17cf1feb13a57c84a3d5cdcddadee0e848c411a3755287f43ca453896156",
+        "december_8_sha256": "bdae17cf1feb13a57c84a3d5cdcddadee0e848c411a3755287f43ca453896156",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16161-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16161/10911.pbf",
+        "sha256": "a5612fdc29d167a7ed648718cd14f2f97f9ffbbc8f4159bbddcd2ca6cba8aeb9",
+        "december_8_sha256": "a5612fdc29d167a7ed648718cd14f2f97f9ffbbc8f4159bbddcd2ca6cba8aeb9",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16161-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16161/10912.pbf",
+        "sha256": "36f3ceefe4d45d53740b62b7c8993f4c84ae189fccb3e79c2d417d82d860aa1d",
+        "december_8_sha256": "36f3ceefe4d45d53740b62b7c8993f4c84ae189fccb3e79c2d417d82d860aa1d",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16161-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16161/10913.pbf",
+        "sha256": "9e614a5ac268423ccf41bf34a2c3020ccbeb4a2b26e25896a8768b031329be81",
+        "december_8_sha256": "9e614a5ac268423ccf41bf34a2c3020ccbeb4a2b26e25896a8768b031329be81",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16161-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16161/10914.pbf",
+        "sha256": "60313d4bc140a423a40b0b135f5b4bed543229b29a741da8283a58a8fed02442",
+        "december_8_sha256": "60313d4bc140a423a40b0b135f5b4bed543229b29a741da8283a58a8fed02442",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16161-10914.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16161/10922.pbf",
+        "sha256": "c9c89e3fb46f0e03eb545ff9f17c755a4b867c1e5385ca64a4b3342ee6fca40f",
+        "december_8_sha256": "c9c89e3fb46f0e03eb545ff9f17c755a4b867c1e5385ca64a4b3342ee6fca40f",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16161-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16161/10923.pbf",
+        "sha256": "c485e69dd1e3f2fc393fd7ed9ee7dfe86f98dd140804692a4f4a0156317de35a",
+        "december_8_sha256": "c485e69dd1e3f2fc393fd7ed9ee7dfe86f98dd140804692a4f4a0156317de35a",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16161-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16161/10924.pbf",
+        "sha256": "f28bb23dbcecee9418d222eb45689f7076b7e10f61513ba2e31d4c88cd49fbdf",
+        "december_8_sha256": "f28bb23dbcecee9418d222eb45689f7076b7e10f61513ba2e31d4c88cd49fbdf",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16161-10924.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16161/10925.pbf",
+        "sha256": "dd075e5d6c6e0104596534517b8bd29debb5e83c03bd64c82f305e9a2eee97e8",
+        "december_8_sha256": "dd075e5d6c6e0104596534517b8bd29debb5e83c03bd64c82f305e9a2eee97e8",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16161-10925.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16161/10926.pbf",
+        "sha256": "94cae001d28535403812c0f1eb36ab5dcd4828f6414fcf3684d59d0e4be6ba02",
+        "december_8_sha256": "94cae001d28535403812c0f1eb36ab5dcd4828f6414fcf3684d59d0e4be6ba02",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16161-10926.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16161/10927.pbf",
+        "sha256": "ac710c92a1febff804d535205569664b06386449743e5f1d4e747f91bdff3d31",
+        "december_8_sha256": "ac710c92a1febff804d535205569664b06386449743e5f1d4e747f91bdff3d31",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16161-10927.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16161/10928.pbf",
+        "sha256": "a3af6996b258293731ba6902779e6e0d1eacf4019a2ac790331d964c00f4fc87",
+        "december_8_sha256": "a3af6996b258293731ba6902779e6e0d1eacf4019a2ac790331d964c00f4fc87",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16161-10928.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16161/10929.pbf",
+        "sha256": "df4b7e665a09495c9330ae6574ccf70c457c0562d60826a2e65be8202cfde536",
+        "december_8_sha256": "df4b7e665a09495c9330ae6574ccf70c457c0562d60826a2e65be8202cfde536",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16161-10929.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16161/10930.pbf",
+        "sha256": "96c23f1091b769ac0ab8d8fd78eed96d65a50bdccfe94818144cf2b245f57b19",
+        "december_8_sha256": "96c23f1091b769ac0ab8d8fd78eed96d65a50bdccfe94818144cf2b245f57b19",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16161-10930.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16161/10931.pbf",
+        "sha256": "32e23679717929b20dac8306068c5af40ec98eacf0bbac507230ff6cf2cea56b",
+        "december_8_sha256": "32e23679717929b20dac8306068c5af40ec98eacf0bbac507230ff6cf2cea56b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16161-10931.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16162/10912.pbf",
+        "sha256": "12167691e7bee5e0ece4ea5e950461a1d9e54ec078ca6da191f5c768b1adfc44",
+        "december_8_sha256": "12167691e7bee5e0ece4ea5e950461a1d9e54ec078ca6da191f5c768b1adfc44",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16162-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16162/10913.pbf",
+        "sha256": "21e16b57eda51ff35c780a1b13198d3397ca75551a7cb7df7beca1c72263ed68",
+        "december_8_sha256": "21e16b57eda51ff35c780a1b13198d3397ca75551a7cb7df7beca1c72263ed68",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16162-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16162/10914.pbf",
+        "sha256": "31cb20afb4cc16907977c2a02a87b41fe51ee141ac5613df2cc5e6ff6251941b",
+        "december_8_sha256": "31cb20afb4cc16907977c2a02a87b41fe51ee141ac5613df2cc5e6ff6251941b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16162-10914.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16162/10922.pbf",
+        "sha256": "6b3c551391a77706c00d0d69ac0208b1c69362dd8022e086012f60a60174556b",
+        "december_8_sha256": "6b3c551391a77706c00d0d69ac0208b1c69362dd8022e086012f60a60174556b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16162-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16162/10923.pbf",
+        "sha256": "ff7a5bd3e1a5a098a1878ab753dc2403cabc203a2876737e4c6146dd696814d7",
+        "december_8_sha256": "ff7a5bd3e1a5a098a1878ab753dc2403cabc203a2876737e4c6146dd696814d7",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16162-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16162/10924.pbf",
+        "sha256": "197385d19b08caf1e90db6fb0dd3d6aa076a853a800f8965416aeb11ea16309e",
+        "december_8_sha256": "197385d19b08caf1e90db6fb0dd3d6aa076a853a800f8965416aeb11ea16309e",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16162-10924.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16162/10925.pbf",
+        "sha256": "74a51f7236db7c5c21d60c68cd2e966726f164db666809380228506900d7813e",
+        "december_8_sha256": "74a51f7236db7c5c21d60c68cd2e966726f164db666809380228506900d7813e",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16162-10925.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16162/10926.pbf",
+        "sha256": "1c0cda712a06b6ed425b30ba8f1831502abacd723f647d4c2408dbf7ebc66835",
+        "december_8_sha256": "1c0cda712a06b6ed425b30ba8f1831502abacd723f647d4c2408dbf7ebc66835",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16162-10926.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16162/10927.pbf",
+        "sha256": "34de69674ba462b9baf4e52632ad80fefe40969e32e989e3ba26064058d4743e",
+        "december_8_sha256": "34de69674ba462b9baf4e52632ad80fefe40969e32e989e3ba26064058d4743e",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16162-10927.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16162/10928.pbf",
+        "sha256": "28f3dd27585dfde1588a7d8ae9eedf05974668a2012d60a994af1a309bf34db8",
+        "december_8_sha256": "28f3dd27585dfde1588a7d8ae9eedf05974668a2012d60a994af1a309bf34db8",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16162-10928.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16162/10929.pbf",
+        "sha256": "a7d2079dab26f3a8a5119825f5d02c70023da3e11513c3be6dd38586ad021269",
+        "december_8_sha256": "a7d2079dab26f3a8a5119825f5d02c70023da3e11513c3be6dd38586ad021269",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16162-10929.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16162/10930.pbf",
+        "sha256": "7dcd4397e065f06a672a877eda3efc01f942fc59f1d62d4c743ddfd02ae27206",
+        "december_8_sha256": "7dcd4397e065f06a672a877eda3efc01f942fc59f1d62d4c743ddfd02ae27206",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16162-10930.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16163/10922.pbf",
+        "sha256": "427601d6d92f03f5decea838711908f346619200503270c60c7fbfdcf28c8bfd",
+        "december_8_sha256": "427601d6d92f03f5decea838711908f346619200503270c60c7fbfdcf28c8bfd",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16163-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16163/10923.pbf",
+        "sha256": "494836bb19051380154d3624705b590ca40997c0ad9955aed2ddb15afc3a9540",
+        "december_8_sha256": "494836bb19051380154d3624705b590ca40997c0ad9955aed2ddb15afc3a9540",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16163-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16163/10924.pbf",
+        "sha256": "d699ec09c621a5c4422f78f9f1dd49ff0d51c58dd6cac6f847c761fbde584aee",
+        "december_8_sha256": "d699ec09c621a5c4422f78f9f1dd49ff0d51c58dd6cac6f847c761fbde584aee",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16163-10924.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16163/10925.pbf",
+        "sha256": "bcff179111b76e908c5fb64448914142c2422e7acb9d162d53f18feb46a073c5",
+        "december_8_sha256": "bcff179111b76e908c5fb64448914142c2422e7acb9d162d53f18feb46a073c5",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16163-10925.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16163/10926.pbf",
+        "sha256": "d1ea4486fb4a5bddf54b5e86f5d8b132d3f237ba02dfd42627c739c881165235",
+        "december_8_sha256": "d1ea4486fb4a5bddf54b5e86f5d8b132d3f237ba02dfd42627c739c881165235",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16163-10926.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16163/10927.pbf",
+        "sha256": "2326172db0a6fa3538e45ae947e3892732ce1c63fe789cdf5aa55ac7421ee7ce",
+        "december_8_sha256": "2326172db0a6fa3538e45ae947e3892732ce1c63fe789cdf5aa55ac7421ee7ce",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16163-10927.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16163/10928.pbf",
+        "sha256": "be690e5c8c7c72aaf3a330d4978e24dcef098786d93b96024c5b702235aae7b0",
+        "december_8_sha256": "be690e5c8c7c72aaf3a330d4978e24dcef098786d93b96024c5b702235aae7b0",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16163-10928.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16163/10929.pbf",
+        "sha256": "f14526dd02783204f4ffafa309262bf2d12ddca30582f45486dc5375a38c13bc",
+        "december_8_sha256": "f14526dd02783204f4ffafa309262bf2d12ddca30582f45486dc5375a38c13bc",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16163-10929.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16163/10930.pbf",
+        "sha256": "95319e49dd4952d85dc77538f136828283cbdd104042b416ad55683fff335f23",
+        "december_8_sha256": "95319e49dd4952d85dc77538f136828283cbdd104042b416ad55683fff335f23",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16163-10930.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10909.pbf",
+        "sha256": "3f0475cc3cc3ce05aeb0bf0f733492df5f99681ce1e98c2c9ffd9623382e6a72",
+        "december_8_sha256": "3f0475cc3cc3ce05aeb0bf0f733492df5f99681ce1e98c2c9ffd9623382e6a72",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10909.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10910.pbf",
+        "sha256": "302a4a28be7f70a3707d85aa31a01e90ef67604d19a6e04c1ea7b406e71b0842",
+        "december_8_sha256": "302a4a28be7f70a3707d85aa31a01e90ef67604d19a6e04c1ea7b406e71b0842",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10911.pbf",
+        "sha256": "6ad7a98bd73f6c417a2bd41126aba0044a91fc26675e409dafda07a9a2d8f8ba",
+        "december_8_sha256": "6ad7a98bd73f6c417a2bd41126aba0044a91fc26675e409dafda07a9a2d8f8ba",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10912.pbf",
+        "sha256": "d12c682fbb484738113be5882d255e7ddea623d71db55a74e1318be237138f0f",
+        "december_8_sha256": "d12c682fbb484738113be5882d255e7ddea623d71db55a74e1318be237138f0f",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10913.pbf",
+        "sha256": "cca2692dd2958cd3c59e14cd1e5b6129c9a98480dba7f705af03141526d4bcb5",
+        "december_8_sha256": "cca2692dd2958cd3c59e14cd1e5b6129c9a98480dba7f705af03141526d4bcb5",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10914.pbf",
+        "sha256": "502401086d496a7ed79bfaecae89aa9a811224288969b72195c71059bb7645a7",
+        "december_8_sha256": "502401086d496a7ed79bfaecae89aa9a811224288969b72195c71059bb7645a7",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10914.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10915.pbf",
+        "sha256": "32b2d5382310f7b2156d3ec625f178dbfac1f73eced1de40664f8041ccc40a7b",
+        "december_8_sha256": "32b2d5382310f7b2156d3ec625f178dbfac1f73eced1de40664f8041ccc40a7b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10915.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10917.pbf",
+        "sha256": "c0d58cb2ecc13b4d25b21d668cd11c00c1d6b53e478aa300f15f620356ae4ef8",
+        "december_8_sha256": "c0d58cb2ecc13b4d25b21d668cd11c00c1d6b53e478aa300f15f620356ae4ef8",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10917.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10918.pbf",
+        "sha256": "af2f4e1279944174be75a31ce4cd46d3a84a7c16dcc89c0a4d825fed957b92c9",
+        "december_8_sha256": "af2f4e1279944174be75a31ce4cd46d3a84a7c16dcc89c0a4d825fed957b92c9",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10918.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10919.pbf",
+        "sha256": "1c5c185ff7cac717dcd2a6f089850bf0226edd216123c0c33b368ad6179eab38",
+        "december_8_sha256": "1c5c185ff7cac717dcd2a6f089850bf0226edd216123c0c33b368ad6179eab38",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10919.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10920.pbf",
+        "sha256": "af42487d96275348bd7bd3f68f29d91ff06cc824071ccf484047a1008ea4cd0b",
+        "december_8_sha256": "af42487d96275348bd7bd3f68f29d91ff06cc824071ccf484047a1008ea4cd0b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10920.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10922.pbf",
+        "sha256": "20c7a4a1714b57e69d1f117a843d333947c0912d5b9dddc117debf6d4310d24d",
+        "december_8_sha256": "20c7a4a1714b57e69d1f117a843d333947c0912d5b9dddc117debf6d4310d24d",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10923.pbf",
+        "sha256": "88709dd864af63fde3bf0b006733b69961084d1b9ca3776a2eb90884d47d95ca",
+        "december_8_sha256": "88709dd864af63fde3bf0b006733b69961084d1b9ca3776a2eb90884d47d95ca",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10924.pbf",
+        "sha256": "f9aa437fb49bb07bc7c9c953dbd51da069600ce8519c1cdd0ffcfa31d489c969",
+        "december_8_sha256": "f9aa437fb49bb07bc7c9c953dbd51da069600ce8519c1cdd0ffcfa31d489c969",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10924.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10925.pbf",
+        "sha256": "450906308f143e1b8dc3e3004f624b3e8ccb25fe4878bfcb275762931ddd6dfa",
+        "december_8_sha256": "450906308f143e1b8dc3e3004f624b3e8ccb25fe4878bfcb275762931ddd6dfa",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10925.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10926.pbf",
+        "sha256": "65240bb7b93da3dd4badd07a9f6ab8a6769ffd19e272d549a98d56487dad823b",
+        "december_8_sha256": "65240bb7b93da3dd4badd07a9f6ab8a6769ffd19e272d549a98d56487dad823b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10926.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10927.pbf",
+        "sha256": "babf3b5d03fb2dba9a367d92e8c99d4826154c8bc3ffc8f1555df87f2b26796e",
+        "december_8_sha256": "babf3b5d03fb2dba9a367d92e8c99d4826154c8bc3ffc8f1555df87f2b26796e",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10927.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10928.pbf",
+        "sha256": "6d7736a8b15cbdc279b3e013b164d460841b8cb92e249c18899c10818320bc1b",
+        "december_8_sha256": "6d7736a8b15cbdc279b3e013b164d460841b8cb92e249c18899c10818320bc1b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10928.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10929.pbf",
+        "sha256": "bebba672957b4a3da7cfca1083a5f793c821174858d4db1eccecfca3d2386463",
+        "december_8_sha256": "bebba672957b4a3da7cfca1083a5f793c821174858d4db1eccecfca3d2386463",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10929.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16164/10930.pbf",
+        "sha256": "15990b79f95a66b726ba57acd6f7f06ede4fec75272630859b81c08b063f1a31",
+        "december_8_sha256": "15990b79f95a66b726ba57acd6f7f06ede4fec75272630859b81c08b063f1a31",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16164-10930.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16165/10909.pbf",
+        "sha256": "bc93c3b724cfdcada43b568a675948d897a660c99f2e521ee26e5473eef9461f",
+        "december_8_sha256": "bc93c3b724cfdcada43b568a675948d897a660c99f2e521ee26e5473eef9461f",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16165-10909.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16165/10910.pbf",
+        "sha256": "f7e50128b3145c7291d36619c9dc7af37325cf1a9b8b3395775ad72452d0c8b5",
+        "december_8_sha256": "f7e50128b3145c7291d36619c9dc7af37325cf1a9b8b3395775ad72452d0c8b5",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16165-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16165/10911.pbf",
+        "sha256": "fcd1cd7b6e94377c396fff12d3d844178365cf3b5af07b7cc02952824056f3ec",
+        "december_8_sha256": "fcd1cd7b6e94377c396fff12d3d844178365cf3b5af07b7cc02952824056f3ec",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16165-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16165/10912.pbf",
+        "sha256": "494ec8179722208f325f309aacedb216bd6c3ecf8917c161b10192ec89671a9d",
+        "december_8_sha256": "494ec8179722208f325f309aacedb216bd6c3ecf8917c161b10192ec89671a9d",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16165-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16165/10913.pbf",
+        "sha256": "3d85891dff458a71201f2d4c6b1c19e3d986fd4f0b59b3258c191604963cb88b",
+        "december_8_sha256": "3d85891dff458a71201f2d4c6b1c19e3d986fd4f0b59b3258c191604963cb88b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16165-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16165/10914.pbf",
+        "sha256": "83133f3dad049c409db9626d077c0eaf13de0f7914cf029dc0ab5c3acf289e1c",
+        "december_8_sha256": "83133f3dad049c409db9626d077c0eaf13de0f7914cf029dc0ab5c3acf289e1c",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16165-10914.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16165/10915.pbf",
+        "sha256": "a08d4f2568df6a85067995d765d8d49d3d78a84e1abed606a6881c41745358dc",
+        "december_8_sha256": "a08d4f2568df6a85067995d765d8d49d3d78a84e1abed606a6881c41745358dc",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16165-10915.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16165/10917.pbf",
+        "sha256": "461ea231d17676f72db3d965ab2cd682037e6db7e0db353e68882a1ab6f3e3ec",
+        "december_8_sha256": "461ea231d17676f72db3d965ab2cd682037e6db7e0db353e68882a1ab6f3e3ec",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16165-10917.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16165/10918.pbf",
+        "sha256": "ef3462208344cb9f52067f395e36c712040b4a590729721453c194704a8960a6",
+        "december_8_sha256": "ef3462208344cb9f52067f395e36c712040b4a590729721453c194704a8960a6",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16165-10918.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16165/10919.pbf",
+        "sha256": "1a9c4eea6c94370e6b6f64bb4be7501436f8bbc9ad741178bafddc9e90cbe5ae",
+        "december_8_sha256": "1a9c4eea6c94370e6b6f64bb4be7501436f8bbc9ad741178bafddc9e90cbe5ae",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16165-10919.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16165/10920.pbf",
+        "sha256": "798768a6d8fb6749e3ab7120b5853d25983160ffcd0a3120c218ca6f59c8bd28",
+        "december_8_sha256": "798768a6d8fb6749e3ab7120b5853d25983160ffcd0a3120c218ca6f59c8bd28",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16165-10920.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16165/10922.pbf",
+        "sha256": "696021747c9fe1792495d2f102b74034b7a5be708e8a50ea5e414461ac070e44",
+        "december_8_sha256": "696021747c9fe1792495d2f102b74034b7a5be708e8a50ea5e414461ac070e44",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16165-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16165/10923.pbf",
+        "sha256": "235484625d170fe0b80e679087f9ec16ef4488400f52eef73a6736fb3344eae2",
+        "december_8_sha256": "235484625d170fe0b80e679087f9ec16ef4488400f52eef73a6736fb3344eae2",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16165-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16165/10924.pbf",
+        "sha256": "802e06d0dc34583f4be93fa422cc4d0f10ec4c25657a0fd758649d018946ad05",
+        "december_8_sha256": "802e06d0dc34583f4be93fa422cc4d0f10ec4c25657a0fd758649d018946ad05",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16165-10924.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16165/10925.pbf",
+        "sha256": "908e1272907ff1cbc1ff003c86351386b9e7af7b65fbffa0ac340ab0f0530bd1",
+        "december_8_sha256": "908e1272907ff1cbc1ff003c86351386b9e7af7b65fbffa0ac340ab0f0530bd1",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16165-10925.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16165/10926.pbf",
+        "sha256": "18fde7bc426dce18130fc63b07f8e14bcae88fda021a354ada86e142f2d4f68e",
+        "december_8_sha256": "18fde7bc426dce18130fc63b07f8e14bcae88fda021a354ada86e142f2d4f68e",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16165-10926.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16166/10909.pbf",
+        "sha256": "888301164af8d190233a68ff2a8757f3dee78c3ee833450625fc0a423a2c7fad",
+        "december_8_sha256": "888301164af8d190233a68ff2a8757f3dee78c3ee833450625fc0a423a2c7fad",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16166-10909.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16166/10910.pbf",
+        "sha256": "b55dd36672874475ed026feb305d528fe1ae163bffdbc5f3e44d96dccfb4d939",
+        "december_8_sha256": "b55dd36672874475ed026feb305d528fe1ae163bffdbc5f3e44d96dccfb4d939",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16166-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16166/10911.pbf",
+        "sha256": "49a1d3d57b9fdaed04b2bde858ba083afa418137466961c2d9aed0d6e299cb26",
+        "december_8_sha256": "49a1d3d57b9fdaed04b2bde858ba083afa418137466961c2d9aed0d6e299cb26",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16166-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16166/10912.pbf",
+        "sha256": "07233dd695e7e5e413f6d840befc8e5e4f1a38d9eb17d78df603067dd5958dff",
+        "december_8_sha256": "07233dd695e7e5e413f6d840befc8e5e4f1a38d9eb17d78df603067dd5958dff",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16166-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16166/10913.pbf",
+        "sha256": "9d844188fc4083c370d1f8ddfc4f0f99f60a5c18d95611d27bb328f12ff97a22",
+        "december_8_sha256": "9d844188fc4083c370d1f8ddfc4f0f99f60a5c18d95611d27bb328f12ff97a22",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16166-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16166/10914.pbf",
+        "sha256": "85612bbdf683b7d5258b09295cbef6e9e1c640c52c8fac9f2dbf988f900f1cbe",
+        "december_8_sha256": "85612bbdf683b7d5258b09295cbef6e9e1c640c52c8fac9f2dbf988f900f1cbe",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16166-10914.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16166/10915.pbf",
+        "sha256": "e006d94f6422f375a708f3bd524338a11f907e4c64a97270aabd32b572b0c642",
+        "december_8_sha256": "e006d94f6422f375a708f3bd524338a11f907e4c64a97270aabd32b572b0c642",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16166-10915.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16166/10917.pbf",
+        "sha256": "08f1d6e3611ce6a4d8a00ad3f9eaa3da25776e0bf4eba5d3fc00dc7f5b593621",
+        "december_8_sha256": "08f1d6e3611ce6a4d8a00ad3f9eaa3da25776e0bf4eba5d3fc00dc7f5b593621",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16166-10917.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16166/10918.pbf",
+        "sha256": "6610651ade98a7f407396e516f96fd64945cfa8254b923d8d0eb87d02e6e1cc7",
+        "december_8_sha256": "6610651ade98a7f407396e516f96fd64945cfa8254b923d8d0eb87d02e6e1cc7",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16166-10918.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16166/10919.pbf",
+        "sha256": "218da8504ef11ebbce4b12bfd5fa487ffe28874681f49d117bf09d9537bb1435",
+        "december_8_sha256": "218da8504ef11ebbce4b12bfd5fa487ffe28874681f49d117bf09d9537bb1435",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16166-10919.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16166/10920.pbf",
+        "sha256": "d27499421093c411b7153499011c15f6b187bf9c147f3db0ed40e0cfc9d5a438",
+        "december_8_sha256": "d27499421093c411b7153499011c15f6b187bf9c147f3db0ed40e0cfc9d5a438",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16166-10920.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16166/10922.pbf",
+        "sha256": "a42f850752d7603ba2af88a477e272e325573d4667ddb577f77d0213e82687a8",
+        "december_8_sha256": "a42f850752d7603ba2af88a477e272e325573d4667ddb577f77d0213e82687a8",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16166-10922.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16166/10923.pbf",
+        "sha256": "8e66a89796fc2a484beb4af75a8fe56f7e0710eb6981b6114111b94d5b3d4c9e",
+        "december_8_sha256": "8e66a89796fc2a484beb4af75a8fe56f7e0710eb6981b6114111b94d5b3d4c9e",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16166-10923.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16166/10924.pbf",
+        "sha256": "c207ecf9177e7dd451b93084a365485643e56c973d342d2935e62c0ca12a662f",
+        "december_8_sha256": "c207ecf9177e7dd451b93084a365485643e56c973d342d2935e62c0ca12a662f",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16166-10924.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16166/10925.pbf",
+        "sha256": "9555c3e309a75986e576c9d17e731fd313872aca4b87877b6fdbe3377ed46189",
+        "december_8_sha256": "9555c3e309a75986e576c9d17e731fd313872aca4b87877b6fdbe3377ed46189",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16166-10925.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16166/10926.pbf",
+        "sha256": "777940d5dc40288ef9bd2132df6e6e780207d486f57d7aecbd3c232336d5eda3",
+        "december_8_sha256": "777940d5dc40288ef9bd2132df6e6e780207d486f57d7aecbd3c232336d5eda3",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16166-10926.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16167/10909.pbf",
+        "sha256": "bb6301201c418635046f6a63daeb15d73a988c711a04890f279062ac67ee4880",
+        "december_8_sha256": "bb6301201c418635046f6a63daeb15d73a988c711a04890f279062ac67ee4880",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16167-10909.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16167/10910.pbf",
+        "sha256": "d4e0be623eba0ce87f0b8a1d7365873599d101c9f03fa67a0cfb65538b72597a",
+        "december_8_sha256": "d4e0be623eba0ce87f0b8a1d7365873599d101c9f03fa67a0cfb65538b72597a",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16167-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16167/10911.pbf",
+        "sha256": "4e10aa172e966dfa9460568900807403beb45bab894dbc435403714b37bf0cda",
+        "december_8_sha256": "4e10aa172e966dfa9460568900807403beb45bab894dbc435403714b37bf0cda",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16167-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16167/10912.pbf",
+        "sha256": "d0db22c3248e5f21cb7a5f6d2f05581f1ce7170615a1d34621625fccdcea7a87",
+        "december_8_sha256": "d0db22c3248e5f21cb7a5f6d2f05581f1ce7170615a1d34621625fccdcea7a87",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16167-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16167/10913.pbf",
+        "sha256": "036b5f6924df440904c34affc84b71993fc25abb48e1e5ea67bd3c4643adfc7a",
+        "december_8_sha256": "036b5f6924df440904c34affc84b71993fc25abb48e1e5ea67bd3c4643adfc7a",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16167-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16167/10914.pbf",
+        "sha256": "d856bc60d622c4fd340a819487a3890f8464abab9bde9c6a33f5271c3c38b4ed",
+        "december_8_sha256": "d856bc60d622c4fd340a819487a3890f8464abab9bde9c6a33f5271c3c38b4ed",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16167-10914.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16167/10915.pbf",
+        "sha256": "4524e7b1732a210b7e7f800841031d2885696bd33a75d41cc4f43ecb91790984",
+        "december_8_sha256": "4524e7b1732a210b7e7f800841031d2885696bd33a75d41cc4f43ecb91790984",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16167-10915.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16167/10916.pbf",
+        "sha256": "4e936f00bd0bc55dc49715462c1617f53e574b8cd2de0f60b10856465406645e",
+        "december_8_sha256": "4e936f00bd0bc55dc49715462c1617f53e574b8cd2de0f60b10856465406645e",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16167-10916.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16167/10917.pbf",
+        "sha256": "854cb64f67ea4d16b3fbda3584b01c4be5fe70e681d0b976b038fd35aecc31b3",
+        "december_8_sha256": "854cb64f67ea4d16b3fbda3584b01c4be5fe70e681d0b976b038fd35aecc31b3",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16167-10917.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16167/10918.pbf",
+        "sha256": "4faf602a2feccf948f71927db74ee4a8e4faa39bb6c4ce22e7df76570aefe756",
+        "december_8_sha256": "4faf602a2feccf948f71927db74ee4a8e4faa39bb6c4ce22e7df76570aefe756",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16167-10918.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16167/10919.pbf",
+        "sha256": "316e3e14830b5154fee9b9e1aa9a76fd69d5b5ecbc1965decf30ae9769889bae",
+        "december_8_sha256": "316e3e14830b5154fee9b9e1aa9a76fd69d5b5ecbc1965decf30ae9769889bae",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16167-10919.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16167/10920.pbf",
+        "sha256": "e4cc91d785e52b04265696805bd666952b71f5ba37dfd2063e8fb4a1120cfe1b",
+        "december_8_sha256": "e4cc91d785e52b04265696805bd666952b71f5ba37dfd2063e8fb4a1120cfe1b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16167-10920.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16168/10909.pbf",
+        "sha256": "721bc27abf1c1cb6d0746483312b53f82dacab30e13c5bbac54ff7ef8514eba9",
+        "december_8_sha256": "721bc27abf1c1cb6d0746483312b53f82dacab30e13c5bbac54ff7ef8514eba9",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16168-10909.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16168/10910.pbf",
+        "sha256": "13ca157031d6fd950578a8c00329f0089c86de5aafd40bc2bfc668191f1f1490",
+        "december_8_sha256": "13ca157031d6fd950578a8c00329f0089c86de5aafd40bc2bfc668191f1f1490",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16168-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16168/10911.pbf",
+        "sha256": "dd9f6720426c9ef8c06a76a697d2197cf394a7c9e699c13b1ed11c37b0ad1465",
+        "december_8_sha256": "dd9f6720426c9ef8c06a76a697d2197cf394a7c9e699c13b1ed11c37b0ad1465",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16168-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16168/10912.pbf",
+        "sha256": "44ce38f6e03fce2adc32742c10855959b3c862edad14413e90f4c52766ecd861",
+        "december_8_sha256": "44ce38f6e03fce2adc32742c10855959b3c862edad14413e90f4c52766ecd861",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16168-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16168/10913.pbf",
+        "sha256": "91b5d3a2ae2830cef1c5a94ebf564cc9cb947e1007e593bb7f2ffbca8b158d9a",
+        "december_8_sha256": "91b5d3a2ae2830cef1c5a94ebf564cc9cb947e1007e593bb7f2ffbca8b158d9a",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16168-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16168/10914.pbf",
+        "sha256": "307fc9da0524a2649d472cc7c50ce2bcf7a609adc060752bf282db3ba9c73df7",
+        "december_8_sha256": "307fc9da0524a2649d472cc7c50ce2bcf7a609adc060752bf282db3ba9c73df7",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16168-10914.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16168/10915.pbf",
+        "sha256": "36dd83b8a75c64b091fcbdb30c2e24c6f86f5f29bfb47ce7d09170160940a0a8",
+        "december_8_sha256": "36dd83b8a75c64b091fcbdb30c2e24c6f86f5f29bfb47ce7d09170160940a0a8",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16168-10915.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16168/10916.pbf",
+        "sha256": "2e880140b9ef0a13b2c9b9d4076b5bab6038ec0424ca5eb84535a362136b0e7e",
+        "december_8_sha256": "2e880140b9ef0a13b2c9b9d4076b5bab6038ec0424ca5eb84535a362136b0e7e",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16168-10916.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16169/10912.pbf",
+        "sha256": "ac4496dafaa6a09cf6ed466309c862c01b2c3747ac2a228d82463335a4e24f02",
+        "december_8_sha256": "ac4496dafaa6a09cf6ed466309c862c01b2c3747ac2a228d82463335a4e24f02",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16169-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16169/10913.pbf",
+        "sha256": "d0a6edc56ee26b160cdc4a459786fb91a15f50edf7f674e7b09d6c455e7d7015",
+        "december_8_sha256": "d0a6edc56ee26b160cdc4a459786fb91a15f50edf7f674e7b09d6c455e7d7015",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16169-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16169/10914.pbf",
+        "sha256": "fc83427baf3e0be5794c138d2f2f147a4ca7dd40a367ae14b8fe1d7415dec89e",
+        "december_8_sha256": "fc83427baf3e0be5794c138d2f2f147a4ca7dd40a367ae14b8fe1d7415dec89e",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16169-10914.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16169/10915.pbf",
+        "sha256": "67ed15df62c69f51ae6f2c3bdfcbbe67303210375a33be7f552393332931bf21",
+        "december_8_sha256": "67ed15df62c69f51ae6f2c3bdfcbbe67303210375a33be7f552393332931bf21",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16169-10915.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16169/10916.pbf",
+        "sha256": "0502ac16fefdf3dd7ead945bb8fe1721e69e9d6156b1da105e38cd354986b999",
+        "december_8_sha256": "0502ac16fefdf3dd7ead945bb8fe1721e69e9d6156b1da105e38cd354986b999",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16169-10916.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16170/10913.pbf",
+        "sha256": "5f77121b7d2596d9c6b93e5d966c46d6f3111e749369e84bf07958481e7daa75",
+        "december_8_sha256": "5f77121b7d2596d9c6b93e5d966c46d6f3111e749369e84bf07958481e7daa75",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16170-10913.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16170/10914.pbf",
+        "sha256": "4cb23938c83b254f9aca13ca6ee5d15a47589e3be5dd7b82f21dd63ade402be6",
+        "december_8_sha256": "4cb23938c83b254f9aca13ca6ee5d15a47589e3be5dd7b82f21dd63ade402be6",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16170-10914.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16170/10915.pbf",
+        "sha256": "d5e0517c2bf49beec3e235c149984acd7653c3fa6555a4e43bb54b87595b6ac9",
+        "december_8_sha256": "d5e0517c2bf49beec3e235c149984acd7653c3fa6555a4e43bb54b87595b6ac9",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16170-10915.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16170/10916.pbf",
+        "sha256": "dbdc2c5009bb5de5770f19ce6a3c1d6e13d2a1130c8deebcf13a8355b90e103f",
+        "december_8_sha256": "dbdc2c5009bb5de5770f19ce6a3c1d6e13d2a1130c8deebcf13a8355b90e103f",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16170-10916.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16173/10910.pbf",
+        "sha256": "ff68e804b25db9a5ef32bc713bf0b417a0ee009347fbcc6aac2aad5956289fab",
+        "december_8_sha256": "ff68e804b25db9a5ef32bc713bf0b417a0ee009347fbcc6aac2aad5956289fab",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16173-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16173/10911.pbf",
+        "sha256": "91f651b174e78a14b63ef9285c4d520db66a1d96e57d84a348562779e81856a2",
+        "december_8_sha256": "91f651b174e78a14b63ef9285c4d520db66a1d96e57d84a348562779e81856a2",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16173-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16173/10912.pbf",
+        "sha256": "af90d58ae98a511d1fad55682034f4de74cc71b6065c93f8d5e80c891a988a14",
+        "december_8_sha256": "af90d58ae98a511d1fad55682034f4de74cc71b6065c93f8d5e80c891a988a14",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16173-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16174/10910.pbf",
+        "sha256": "e72274e5fbb26ef7682be72daf3f58d97a90b3f6ee6e1d438545027b54c56619",
+        "december_8_sha256": "e72274e5fbb26ef7682be72daf3f58d97a90b3f6ee6e1d438545027b54c56619",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16174-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16174/10911.pbf",
+        "sha256": "b33fbd62ba46c5c312be710cc509e73fa0b0701ae32bf56f65c45141a8375e2f",
+        "december_8_sha256": "b33fbd62ba46c5c312be710cc509e73fa0b0701ae32bf56f65c45141a8375e2f",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16174-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16174/10912.pbf",
+        "sha256": "351adb0823a34ef5c2b037926f3e098b5a6440189724dc519d91234fbe2eb22c",
+        "december_8_sha256": "351adb0823a34ef5c2b037926f3e098b5a6440189724dc519d91234fbe2eb22c",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16174-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16175/10910.pbf",
+        "sha256": "2cfa8976c3d9aafc850f2db04d7d9921abe7d7645da5c00e84769e4d7e214b54",
+        "december_8_sha256": "2cfa8976c3d9aafc850f2db04d7d9921abe7d7645da5c00e84769e4d7e214b54",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16175-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16175/10911.pbf",
+        "sha256": "0c6dfa0b69c3cfacd56d9dbe361a32b50e356d89ee659a4445b6dbc5df5deba8",
+        "december_8_sha256": "0c6dfa0b69c3cfacd56d9dbe361a32b50e356d89ee659a4445b6dbc5df5deba8",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16175-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16175/10912.pbf",
+        "sha256": "41bf06edb8032602585552b1dbca60d92e11a13fc2cd64b4e68c305c941cbc6e",
+        "december_8_sha256": "41bf06edb8032602585552b1dbca60d92e11a13fc2cd64b4e68c305c941cbc6e",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16175-10912.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16176/10910.pbf",
+        "sha256": "d0db5fabd54009116c65a9727e93cd5e34da885bc1f3b44f7da48df117450e7b",
+        "december_8_sha256": "d0db5fabd54009116c65a9727e93cd5e34da885bc1f3b44f7da48df117450e7b",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16176-10910.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16176/10911.pbf",
+        "sha256": "b47f1c2540d7ac9da4464c8222a72bed30467836c8757ff01a2366a641319029",
+        "december_8_sha256": "b47f1c2540d7ac9da4464c8222a72bed30467836c8757ff01a2366a641319029",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16176-10911.pbf"
+      },
+      {
+        "url": "https://connectivity-tool-lite.dft.gov.uk/maptiles/scores/15/16176/10912.pbf",
+        "sha256": "2c14054a879239c398d351c6c672b228e71317617a3dc6b8738922cf88470fb3",
+        "december_8_sha256": "2c14054a879239c398d351c6c672b228e71317617a3dc6b8738922cf88470fb3",
+        "retained_path": "references/connectivity-review-2026-10-24/dft/15-16176-10912.pbf"
+      }
+    ]
+  },
+  "ons_banes": {
+    "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/OA_EW_BGC_with_RUCOA11/FeatureServer/0/query?f=geojson&where=lad11cd%3D%27E06000022%27&outFields=%2A&returnGeometry=true&outSR=4326",
+    "file": "ons-banes-current.geojson",
+    "sha256": "37b085ef5bc0ef04801a9981f606fd5e845b527bc14708ae7cdb0e23bcaf0905",
+    "matched_features": 583,
+    "maximum_coordinate_delta_degrees": 9.979663786127905e-14
+  },
+  "ons_neighbour_queries": [
+    {
+      "policy": "3.1",
+      "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/OA_EW_BGC_with_RUCOA11/FeatureServer/0/query?f=geojson&where=1%3D1&geometry=-2.4901619%2C51.413930799999996%2C-2.4617072%2C51.422356300000004&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&inSR=4326&outSR=4326&outFields=%2A&returnGeometry=true",
+      "sha256": "60d2be435e60a1017ed20c03465c2b54769586c61829a7611bfed6d91e188645",
+      "features": 7,
+      "file": "ons-near-3_1.geojson"
+    },
+    {
+      "policy": "3.12",
+      "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/OA_EW_BGC_with_RUCOA11/FeatureServer/0/query?f=geojson&where=1%3D1&geometry=-2.5562101999999998%2C51.4072606%2C-2.5522102%2C51.411260600000006&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&inSR=4326&outSR=4326&outFields=%2A&returnGeometry=true",
+      "sha256": "f1fab527345792579942c812f8c49cc93f388e2fdfcf065caee6b1eaf3c18604",
+      "features": 7,
+      "file": "ons-near-3_12.geojson"
+    },
+    {
+      "policy": "3.14",
+      "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/OA_EW_BGC_with_RUCOA11/FeatureServer/0/query?f=geojson&where=1%3D1&geometry=-2.5719017999999996%2C51.3972944%2C-2.5636452000000003%2C51.406710000000004&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&inSR=4326&outSR=4326&outFields=%2A&returnGeometry=true",
+      "sha256": "61b78e9fae81f99923647808fe746729e94a61b9e44b16a44d2ab1edbfd88d6a",
+      "features": 13,
+      "file": "ons-near-3_14.geojson"
+    },
+    {
+      "policy": "3.9",
+      "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/OA_EW_BGC_with_RUCOA11/FeatureServer/0/query?f=geojson&where=1%3D1&geometry=-2.5406174999999998%2C51.4190687%2C-2.5207655000000004%2C51.433871100000005&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&inSR=4326&outSR=4326&outFields=%2A&returnGeometry=true",
+      "sha256": "8ce009eb00d272f9af4dd4e739acc99dadce87e6781673b465085a10f943940a",
+      "features": 10,
+      "file": "ons-near-3_9.geojson"
+    },
+    {
+      "policy": "4.5",
+      "url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/OA_EW_BGC_with_RUCOA11/FeatureServer/0/query?f=geojson&where=1%3D1&geometry=-2.4313878%2C51.280107%2C-2.4187849000000003%2C51.2886236&geometryType=esriGeometryEnvelope&spatialRel=esriSpatialRelIntersects&inSR=4326&outSR=4326&outFields=%2A&returnGeometry=true",
+      "sha256": "2ecd5f9e1483589aa8d1225b81e67bea2e9c836d67b70a54457ef634ff104f3a",
+      "features": 4,
+      "file": "ons-near-4_5.geojson"
+    }
+  ],
+  "council_publications": [
+    {
+      "url": "https://haveyoursay.bathnes.gov.uk/localplan/",
+      "file": "portal.html",
+      "sha256": "a46bf945b8cf9b1d2af406aa29e5e23bd607956468dcfe687d2c01e92286339e",
+      "matches_8_december": true
+    },
+    {
+      "url": "https://democracy.bathnes.gov.uk/ieListDocuments.aspx?CId=272&MId=7130",
+      "file": "agenda.html",
+      "sha256": "ca44a58f9cc0f2462dd32401a491675096375da6bca47834f1b2ca9b13bd61b6",
+      "matches_8_december": true
+    },
+    {
+      "url": "https://democracy.bathnes.gov.uk/documents/s94979/Attachment%201%20-%20Modifications%20to%20Draft%20Local%20Plan.pdf",
+      "file": "mods.pdf",
+      "sha256": "ff4d6b2a882f397f186d5e6d1782d107080bf83a1a38db104d8a9b5a0b9a2e3e",
+      "matches_8_december": true
+    },
+    {
+      "url": "https://democracy.bathnes.gov.uk/documents/s94978/Full%20Council%20Report%20LP%20Submission.pdf",
+      "file": "report.pdf",
+      "sha256": "c2eca1b707927eac8516a9bca91d88605eaac7a68e54a731370345182525d66b",
+      "matches_8_december": true
+    }
+  ],
+  "ons_new_features": 28,
+  "ons_unknown_samples_checked": 93,
+  "ons_unresolved_samples": [],
+  "ons_joins": [
+    {
+      "policy": "3.1",
+      "square_id": "366150_168850",
+      "oa11cd": "E00075111",
+      "ruc": "F1",
+      "lad11cd": "E06000025"
+    },
+    {
+      "policy": "3.1",
+      "square_id": "366250_169050",
+      "oa11cd": "E00075111",
+      "ruc": "F1",
+      "lad11cd": "E06000025"
+    },
+    {
+      "policy": "3.1",
+      "square_id": "366350_169150",
+      "oa11cd": "E00075111",
+      "ruc": "F1",
+      "lad11cd": "E06000025"
+    },
+    {
+      "policy": "3.1",
+      "square_id": "367150_168850",
+      "oa11cd": "E00075111",
+      "ruc": "F1",
+      "lad11cd": "E06000025"
+    },
+    {
+      "policy": "3.1",
+      "square_id": "367550_168650",
+      "oa11cd": "E00075111",
+      "ruc": "F1",
+      "lad11cd": "E06000025"
+    },
+    {
+      "policy": "3.1",
+      "square_id": "367650_168650",
+      "oa11cd": "E00075111",
+      "ruc": "F1",
+      "lad11cd": "E06000025"
+    },
+    {
+      "policy": "3.1",
+      "square_id": "367750_168750",
+      "oa11cd": "E00075111",
+      "ruc": "F1",
+      "lad11cd": "E06000025"
+    },
+    {
+      "policy": "3.1",
+      "square_id": "367850_168750",
+      "oa11cd": "E00075111",
+      "ruc": "F1",
+      "lad11cd": "E06000025"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "362650_170050",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "362750_169850",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "362750_169950",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "362750_170050",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "362850_169750",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "362850_169850",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "362850_169950",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "362850_170050",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "362950_169650",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "362950_169750",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "362950_169850",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "362950_169950",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "362950_170050",
+      "oa11cd": "E00073342",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363050_169550",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363050_169650",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363050_169750",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363050_169850",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363050_169950",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363150_169550",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363150_169650",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363150_169750",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363150_169850",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363150_169950",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363250_169350",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363250_169550",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363250_169650",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363250_169750",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363250_169850",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363350_169250",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363350_169650",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363350_169750",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363350_169850",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363450_169650",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363450_169750",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363450_169850",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363450_169950",
+      "oa11cd": "E00073342",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363550_169750",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363550_169850",
+      "oa11cd": "E00073342",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363550_169950",
+      "oa11cd": "E00073342",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363550_170450",
+      "oa11cd": "E00073342",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363650_169750",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363650_169850",
+      "oa11cd": "E00073342",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363650_169950",
+      "oa11cd": "E00073342",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363750_169750",
+      "oa11cd": "E00073386",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363750_169850",
+      "oa11cd": "E00073342",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363750_169950",
+      "oa11cd": "E00073342",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363750_170050",
+      "oa11cd": "E00073342",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.9",
+      "square_id": "363750_170150",
+      "oa11cd": "E00073342",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.12",
+      "square_id": "361550_167950",
+      "oa11cd": "E00074294",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.14",
+      "square_id": "360450_166850",
+      "oa11cd": "E00074388",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.14",
+      "square_id": "360550_166950",
+      "oa11cd": "E00074388",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.14",
+      "square_id": "360550_167050",
+      "oa11cd": "E00074388",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.14",
+      "square_id": "360650_167050",
+      "oa11cd": "E00074380",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.14",
+      "square_id": "360650_167350",
+      "oa11cd": "E00073809",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.14",
+      "square_id": "360750_167350",
+      "oa11cd": "E00073809",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "3.14",
+      "square_id": "360750_167450",
+      "oa11cd": "E00073810",
+      "ruc": "C1",
+      "lad11cd": "E06000023"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370150_153950",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370250_153750",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370250_153850",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370250_153950",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370250_154050",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370250_154150",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370350_153750",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370350_153850",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370350_153950",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370350_154050",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370350_154150",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370450_153850",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370450_153950",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370450_154050",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370450_154150",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370550_153750",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370550_153850",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370550_153950",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370550_154050",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370550_154150",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370550_154250",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370650_153850",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370650_153950",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370650_154050",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370650_154150",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370650_154250",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370750_153950",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370750_154050",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    },
+    {
+      "policy": "4.5",
+      "square_id": "370750_154150",
+      "oa11cd": "E00148048",
+      "ruc": "F1",
+      "lad11cd": "E07000187"
+    }
+  ],
+  "expanded_ons_path": "research/connectivity-rerun-2026-12-10/ons-ruc-expanded.geojson",
+  "expanded_ons_sha256": "e0f679f99a2ee08e6af7d83d8bb95c09ff487f35b93dd2ca7d473b943b83fd69"
+}
