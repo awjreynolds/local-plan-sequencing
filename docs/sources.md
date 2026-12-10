@@ -8,3 +8,5 @@ The original project code and its technical documentation use the [MIT License](
 - OpenStreetMap contributors, named reference locations for the Policy 4.10 screen, retrieved with Nominatim. [OpenStreetMap copyright and licence](https://www.openstreetmap.org/copyright)
 
 The [10 December source manifest](../references/connectivity-rerun-2026-12-10/manifest.json) records retrieval URLs and SHA-256 hashes. Its retained paths identify evidence in the working archive. Follow the [rerun instructions](rerun.md) to fetch the public inputs from their publishers.
+
+[Somerdale Bridge evidence](../research/council-2026-12-15/somerdale-bridge.md) gives the sources and arithmetic for the statement’s comparison.

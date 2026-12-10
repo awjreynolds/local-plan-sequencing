@@ -10,8 +10,8 @@ Before submission, reassess sites under Policy 1.1 using the DfT’s recommended
 
 Several sites should be built in parallel. The Council forecasts 1,368 district homes at Haydon, North Radstock and Writhlington. At 2.25 people per home, that’s about 3,100 residents. Wessex Water’s 2018 upgrade plan allowed for the sewage load equivalent to 3,025 extra residents across Radstock’s whole catchment. The Council gives no spare capacity figure after existing use and commitments. My appendix gives 20 examples of shared capacity across sewage works, schools, GP surgeries and transport links. Show which phases each service can support and when.
 
-Take Somerdale Bridge, a link from Keynsham towards Conham. The 14 February 2014 Section 106 agreement required £1 million towards it by occupation of the 350th home. The Council received £1.3 million on 2 October 2020. The deadline secured the payment, not the bridge. Six years later, construction funding is still unsecured. The wider scheme’s January 2023 estimate was £4.8 million. Allowing for inflation, that’s about £5.6 million today.
+Take Somerdale Bridge, a link from Keynsham towards Conham. The bridge needs paths on both banks. The 14 February 2014 Section 106 agreement required £1 million towards the crossing and path by occupation of the 350th home. The Council received £1.3 million on 2 October 2020. The deadline secured the payment. Six years later, construction funding is still unsecured. Allowing for inflation, the wider scheme’s £4.8 million estimate in January 2023 is about £5.6 million today, over £4 million more than the developer’s payment.
 
 Under Policy 6.34, require developers to deliver sewage treatment capacity, school places, GP capacity and walking, wheeling and cycling routes before building the homes that depend on them. For shared facilities, name the provider and secure full funding. Allow occupation only once services are working. Enforce that limit even if a developer faces insolvency.
 
-383 spoken words. About 3 minutes 12 seconds at 120 words per minute before pauses.
+398 spoken words. About 3 minutes 19 seconds at 120 words per minute before pauses.
