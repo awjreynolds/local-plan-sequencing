@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "slug": "banes",
+  "name": "Bath and North East Somerset draft Local Plan",
+  "evidence_date": "2026-09",
+  "scenario": "September 2026 infrastructure evidence snapshot",
+  "status": "worked evidence case; dated sequence unresolved",
+  "plan_input": "inputs/plan.json"
+}

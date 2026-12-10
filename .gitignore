@@ -14,3 +14,5 @@ __pycache__/
 /data/raw/
 /sites/
 /outputs/
+/cases/*/sources/**
+!/cases/*/sources/.gitkeep

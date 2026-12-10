@@ -1,0 +1,14 @@
+{
+  "scenario_id": "{{COUNCIL_SLUG}}-baseline",
+  "allocations": [],
+  "evidence": [],
+  "demands": [],
+  "model": {
+    "assets": [],
+    "links": [],
+    "interventions": [],
+    "phases": [],
+    "capacity_periods": []
+  },
+  "rates": []
+}

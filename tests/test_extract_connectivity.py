@@ -15,12 +15,86 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import extract_connectivity as MODULE
 from build_report import build_report
 from build_published_allocation_inventory import independent_review_binding
-from shapely.geometry import box, Polygon, MultiPolygon
+from shapely.geometry import box, Polygon, MultiPolygon, mapping
 from shapely.ops import transform
 from shapely.strtree import STRtree
 
 
 class ExtractionTests(unittest.TestCase):
+    def test_council_site_inventory_retains_unmapped_and_rejects_mismatch(self):
+        with tempfile.TemporaryDirectory() as folder:
+            folder = Path(folder)
+            sites = folder / 'sites.geojson'
+            inventory = folder / 'inventory.csv'
+            polygon = mapping(box(-2.4, 51.3, -2.39, 51.31))
+            sites.write_text(json.dumps({'type': 'FeatureCollection', 'features': [
+                {'type': 'Feature', 'properties': {'policy': 'S1', 'site': 'Mill'}, 'geometry': polygon}
+            ]}))
+            inventory.write_text('policy,site\nS1,Mill\nS2,Unmapped\n')
+            rows, geometries, unmapped = MODULE.load_council_sites(sites, inventory)
+            self.assertEqual([row['policy'] for row in rows], ['S1'])
+            self.assertEqual(set(geometries), {'S1'})
+            self.assertEqual(unmapped[0]['policy'], 'S2')
+            inventory.write_text('policy,site\n S1 , Mill \n S2 , Unmapped \n')
+            rows, _, unmapped = MODULE.load_council_sites(sites, inventory)
+            self.assertEqual(rows[0]['policy'], 'S1')
+            self.assertEqual(rows[0]['site'], 'Mill')
+            self.assertEqual(unmapped[0]['policy'], 'S2')
+            self.assertEqual(unmapped[0]['site'], 'Unmapped')
+            inventory.write_text('policy,site\nS1,Other name\n')
+            with self.assertRaisesRegex(ValueError, 'site names differ'):
+                MODULE.load_council_sites(sites, inventory)
+            for bad in (None, '', 123):
+                sites.write_text(json.dumps({'type': 'FeatureCollection', 'features': [
+                    {'type': 'Feature', 'properties': {'policy': bad, 'site': 'Mill'}, 'geometry': polygon}
+                ]}))
+                with self.assertRaisesRegex(ValueError, 'non-empty policy and site'):
+                    MODULE.load_council_sites(sites)
+                sites.write_text(json.dumps({'type': 'FeatureCollection', 'features': [
+                    {'type': 'Feature', 'properties': {'policy': 'S1', 'site': bad}, 'geometry': polygon}
+                ]}))
+                with self.assertRaisesRegex(ValueError, 'non-empty policy and site'):
+                    MODULE.load_council_sites(sites)
+            sites.write_text(json.dumps({'type': 'FeatureCollection', 'features': [
+                {'type': 'Feature', 'properties': {'policy': 'S1', 'site': 'Mill'}, 'geometry': polygon},
+                {'type': 'Feature', 'properties': {'policy': 'S1', 'site': 'Mill'}, 'geometry': polygon},
+            ]}))
+            with self.assertRaisesRegex(ValueError, 'unique'):
+                MODULE.load_council_sites(sites)
+
+    def test_council_path_runs_without_banes_inventory_or_network(self):
+        with tempfile.TemporaryDirectory() as folder:
+            folder = Path(folder)
+            sites, inventory, matrix, ruc = [folder / name for name in ('sites.geojson', 'inventory.csv', 'matrix.json', 'ruc.geojson')]
+            cell = MODULE.GridCell('375000_165000', 375000, 165000, 50.0, 1, 1)
+            polygon = transform(MODULE.TO_WGS.transform, box(374950, 164950, 375050, 165050))
+            sites.write_text(json.dumps({'type': 'FeatureCollection', 'features': [
+                {'type': 'Feature', 'properties': {'policy': 'S1', 'site': 'Mill'}, 'geometry': mapping(polygon)}
+            ]}))
+            inventory.write_text('policy,site\n S1 , Mill \n S2 , Unmapped \n')
+            thresholds = {'P10': 10, 'P20': 20, 'P90': 90}
+            matrix.write_text(json.dumps({'S46': {'national': thresholds, 'ruralUrban': {'ruralVillage': thresholds}}}))
+            ruc.write_text(json.dumps({'type': 'FeatureCollection', 'features': [
+                {'type': 'Feature', 'properties': {'RUCOA11CD': 'E1', 'oa11cd': 'OA1'},
+                 'geometry': mapping(box(-2.5, 51.2, -2.2, 51.5))}
+            ]}))
+            output = folder / 'output'
+            with patch.object(MODULE, 'tiles_for_geometry', return_value=[(1, 1)]), \
+                 patch.object(MODULE, 'fetch_tile', return_value=(b'tile', hashlib.sha256(b'tile').hexdigest())), \
+                 patch.object(MODULE, 'decode_cells', return_value=[cell]):
+                MODULE.main(['--sites-geojson', str(sites), '--site-inventory', str(inventory),
+                             '--matrix', str(matrix), '--ruc', str(ruc), '--output-dir', str(output),
+                             '--tile-cache', str(folder / 'tiles'), '--geometry-date', '2026-12-01'])
+            with (output / 'allocation_connectivity_summary.csv').open(newline='') as handle:
+                summary = list(csv.DictReader(handle))
+            self.assertEqual([(row['policy'], row['sample_cells']) for row in summary], [('S1', '1')])
+            self.assertEqual(summary[0]['selection_method'], 'cell centre covered by input polygon')
+            provenance = json.loads((output / 'provenance.json').read_text())
+            self.assertEqual(provenance['mapped_policies'], 1)
+            self.assertEqual(provenance['unmapped_policies'][0]['policy'], 'S2')
+            self.assertEqual(provenance['geometry_evidence_date'], '2026-12-01')
+            self.assertNotIn('published_kmz_path', provenance)
+
     def test_independent_inventory_review_binds_exact_records_only(self):
         records=[{'policy':'test', 'value':'café'}]
         digest=hashlib.sha256(json.dumps(records,sort_keys=True,ensure_ascii=False,separators=(',',':')).encode()).hexdigest()
@@ -45,6 +119,12 @@ class ExtractionTests(unittest.TestCase):
         self.assertEqual({r['geometry_source'] for r in rows},{'published_kmz'})
         self.assertTrue(all(r['policy_physical_pages'] and r['policy_source_url'] for r in rows))
         self.assertNotIn('working_ruc',rows[0])
+
+    def test_published_geometry_when_original_available(self):
+        rows=list(csv.DictReader(io.StringIO((ROOT/'data/allocations.csv').read_text())))
+        if not (ROOT/rows[0]['geometry_path']).is_file():
+            self.skipTest('B&NES KMZ is fetched separately from the published repository')
+        ids={r['policy'] for r in rows}
         geoms=MODULE.published_geometries(rows)
         self.assertEqual(set(geoms),ids)
         self.assertTrue(all(g.is_valid and not g.is_empty for g in geoms.values()))

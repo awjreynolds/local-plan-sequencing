@@ -1,0 +1,6 @@
+{
+  "slug": "{{COUNCIL_SLUG}}",
+  "name": "{{COUNCIL_NAME}}",
+  "status": "collecting_evidence",
+  "evidence_cutoff": null
+}

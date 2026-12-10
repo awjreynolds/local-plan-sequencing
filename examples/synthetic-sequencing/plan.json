@@ -1,0 +1,36 @@
+{
+  "scenario_id": "synthetic-shared-school-late-upgrade",
+  "allocations": [
+    {"allocation_id": "A", "homes_max": "15"},
+    {"allocation_id": "B", "homes_max": "16"}
+  ],
+  "evidence": [
+    {"evidence_id": "synthetic", "source_ref": "synthetic test fixture", "source_date": "2030-01-01"}
+  ],
+  "demands": [
+    {"demand_id": "A-primary", "allocation_id": "A", "infrastructure_type": "primary", "additional_demand_min": "15", "additional_demand_max": "15", "demand_unit": "pupil_places", "evidence_ids": ["synthetic"]},
+    {"demand_id": "B-primary", "allocation_id": "B", "infrastructure_type": "primary", "additional_demand_min": "16", "additional_demand_max": "16", "demand_unit": "pupil_places", "evidence_ids": ["synthetic"]}
+  ],
+  "rates": [
+    {"allocation_id": "A", "infrastructure_type": "primary", "per_home": "1", "evidence_ids": ["synthetic"]},
+    {"allocation_id": "B", "infrastructure_type": "primary", "per_home": "1", "evidence_ids": ["synthetic"]}
+  ],
+  "model": {
+    "assets": [
+      {"asset_id": "school", "receiving_asset": "Synthetic shared school", "infrastructure_type": "primary", "unit": "pupil_places", "baseline_capacity": "100", "baseline_load": "80", "background_reservation": "0", "baseline_date": "2029-01-01", "confidence": "CONFIRMED", "evidence_ids": ["synthetic"]}
+    ],
+    "links": [
+      {"allocation_id": "A", "asset_id": "school", "infrastructure_type": "primary", "demand_share": "1", "confidence": "CONFIRMED", "evidence_ids": ["synthetic"]},
+      {"allocation_id": "B", "asset_id": "school", "infrastructure_type": "primary", "demand_share": "1", "confidence": "CONFIRMED", "evidence_ids": ["synthetic"]}
+    ],
+    "interventions": [
+      {"intervention_id": "extension", "asset_id": "school", "unit": "pupil_places", "capacity_increase": "20", "funding_status": "FUNDED", "confidence": "CONFIRMED", "commitment_status": "COMMITTED", "delivery_date": "2033-01-01", "evidence_ids": ["synthetic"]}
+    ],
+    "phases": [
+      {"phase_id": "A-1", "allocation_id": "A", "homes": "15", "occupation_date": "2030-01-01", "evidence_ids": ["synthetic"]},
+      {"phase_id": "B-1", "allocation_id": "B", "homes": "15", "occupation_date": "2032-01-01", "evidence_ids": ["synthetic"]},
+      {"phase_id": "B-2", "allocation_id": "B", "homes": "1", "occupation_date": "2034-01-01", "evidence_ids": ["synthetic"]}
+    ],
+    "capacity_periods": []
+  }
+}

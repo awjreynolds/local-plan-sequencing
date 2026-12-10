@@ -1,4 +1,4 @@
-# Rerun the B&NES connectivity analysis
+# Run the DfT connectivity calculation
 
 Use Python 3.12 or later and run these commands from the repository root. The first run needs network access to the Council, DfT, and ONS.
 
@@ -42,9 +42,21 @@ The comparison CSV and JSON are the workbook's calculation inputs. The original 
 
 ## Use the code for your council
 
-1. Fork the repository and collect your council’s dated draft allocation polygons and policy schedule. Give each site a stable policy ID and retain any policies without mapped polygons in the inventory. Record the source URL, date and hash.
-2. Use `data/allocations.csv` and `data/consultation-2026-09-18/published-allocation-inventory.json` as examples of the matching mapped and full inventories. Update the paths and B&NES coverage checks in `scripts/extract_connectivity.py`. If your map uses different feature fields or format, adapt `parse_kml` in `scripts/build_published_geography.py` or supply geometries keyed by the same policy IDs.
-3. Supply the ONS 2011 Rural Urban Classification Output Area polygons covering your sites and adjoining areas, with `RUCOA11CD` and `oa11cd` properties in WGS84 GeoJSON. Use the corresponding DfT scores and Matrix. The extractor downloads missing score tiles. Keep a source manifest for your run.
-4. Check the selected squares, coverage gaps and any bands spanning two grades before publishing. Replace the 2025 options comparisons and any point estimates with evidence from your council. Keep transport connectivity and shared infrastructure capacity separate.
+Create a [council case](agent-runbook.md), then give each allocation a stable `policy` ID and `site` name. Export the official allocation polygons as a WGS84 GeoJSON FeatureCollection. Each Polygon or MultiPolygon feature needs `properties.policy` and `properties.site`. A separate CSV with `policy,site` columns keeps policies without a mapped polygon in the inventory. Record the map's publisher, date and hash in the case evidence manifest.
 
-The B&NES 58-policy workbook, Council grades and capacity index describe this council’s evidence.
+Supply the ONS 2011 Rural Urban Classification Output Area polygons covering the sites and neighbouring areas, with `RUCOA11CD` and `oa11cd` properties in WGS84 GeoJSON. Supply the corresponding DfT Matrix JSON. The extractor downloads missing DfT score tiles into the given cache. Run from the repository root:
+
+```sh
+python scripts/extract_connectivity.py \
+  --sites-geojson cases/westshire/inputs/sites.geojson \
+  --site-inventory cases/westshire/inputs/sites.csv \
+  --ruc cases/westshire/inputs/ons-ruc.geojson \
+  --matrix cases/westshire/inputs/dft-matrix.json \
+  --tile-cache work/westshire-tiles \
+  --output-dir work/westshire-connectivity \
+  --geometry-date 2026-12-10
+```
+
+Replace the example paths and date with the actual files and map publication date. The optional inventory keeps unmapped policy IDs visible in provenance. Without it, the run covers mapped polygons only. The B&NES default command above retains its strict published-source and 57-polygon checks; the council input path does not impose B&NES counts or names.
+
+Review the selected squares, ONS joins, coverage gaps, and any band range spanning grades. Keep the score and peer comparison separate from a council's own method and from infrastructure capacity. The B&NES 58-policy workbook, 2025 options grades, and capacity index describe B&NES evidence; another council needs its own comparisons and provider inputs. The [DfT guidance](https://connectivity-tool-lite.dft.gov.uk/help/interpreting-connectivity-scores) says a score is not a final site-suitability judgement.
