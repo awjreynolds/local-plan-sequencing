@@ -42,7 +42,7 @@ The comparison CSV and JSON are the workbook's calculation inputs. The original 
 
 ## Use the code for your council
 
-Create a [council case](agent-runbook.md), then give each allocation a stable `policy` ID and `site` name. Export the official allocation polygons as a WGS84 GeoJSON FeatureCollection. Each Polygon or MultiPolygon feature needs `properties.policy` and `properties.site`. A separate CSV with `policy,site` columns keeps policies without a mapped polygon in the inventory. Record the map's publisher, date and hash in the case evidence manifest.
+Create a [council case](agent-runbook.md), then give each allocation a stable `policy` ID and `site` name. Obtain the authority's dated GIS allocation boundaries, such as GeoJSON, KML or KMZ. Convert the checked boundaries to a WGS84 GeoJSON FeatureCollection. Each Polygon or MultiPolygon feature needs `properties.policy` and `properties.site`. Reconcile feature IDs, site names and polygon counts against the published policy schedule. Record the GIS publisher, date, format, conversion and file hash in the case evidence manifest. A PDF map alone is insufficient to establish a calculation boundary. If no verified polygon exists, retain the policy in a separate CSV with `policy,site` columns and report its DfT score as unassessed. Continue its infrastructure review.
 
 Supply the ONS 2011 Rural Urban Classification Output Area polygons covering the sites and neighbouring areas, with `RUCOA11CD` and `oa11cd` properties in WGS84 GeoJSON. Supply the corresponding DfT Matrix JSON. The extractor downloads missing DfT score tiles into the given cache. Run from the repository root:
 

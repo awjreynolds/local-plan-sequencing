@@ -40,6 +40,7 @@ def capacity_requirements(catchments: list[dict], timeline: list[dict], model: d
                       and number(r["cumulative_demand_exact"]) is not None
                       and number(r["cumulative_demand_exact"]) > number(r["assessed_headroom_exact"])]
         unknown_dates = [r["occupation_date"] for r in occupied_events if r["residual_capacity_exact"] == ""]
+        unassigned_phased = any(r.get("unassigned_phased_allocation_ids") for r in dated)
         items = sorted((i for i in model["interventions"] if i["asset_id"] == aid), key=lambda i: i["intervention_id"])
         refs = set(asset["evidence_ids"].split(";"))
         refs.update(e for r in dated for e in r["evidence_ids"].split(";") if e)
@@ -49,6 +50,8 @@ def capacity_requirements(catchments: list[dict], timeline: list[dict], model: d
             dated_status = "INFRASTRUCTURE-FIRST REQUIRED IN SCENARIO"
         elif unknown_dates:
             dated_status = "CAPACITY UNKNOWN AT OCCUPATION"
+        elif unassigned_phased:
+            dated_status = "PARTIAL PHASED DEMAND SCENARIO"
         else:
             dated_status = "WITHIN MODELLED CAPACITY AT ASSESSED DATES"
         rows.append({

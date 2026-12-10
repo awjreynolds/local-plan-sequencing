@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "draft-plan",
+      "path": "sources/draft-plan-and-trajectory.txt",
+      "sha256": "a2fd1ef8ed65560e30c9a3aadebc73c77c8e04bb15b78a7b7f8c38c6e1b43456",
+      "source_date": "2026-01-01",
+      "origin": "fictional training fixture"
+    },
+    {
+      "source_id": "provider-capacity",
+      "path": "sources/provider-capacity.txt",
+      "sha256": "b685b4760acd7d7e4b2875ccc363e736d93d0342b3452a6eacf9b918cb329f07",
+      "source_date": "2029-01-01",
+      "origin": "fictional training fixture"
+    }
+  ]
+}

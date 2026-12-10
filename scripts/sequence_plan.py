@@ -34,11 +34,12 @@ TIMELINE_FIELDS = [
     "occupation_date", "asset_id", "occupied_homes", "cumulative_demand", "unit",
     "capacity_increase_available_by_date", "residual_capacity", "status",
     "capacity_assessment_basis", "baseline_availability_status", "capacity_period_id",
-    "evidence_ids",
+    "unassigned_phased_allocation_ids", "evidence_ids",
 ]
 ACTION_FIELDS = [
     "triage_tier", "triage_basis", "target_kind", "target_id", "affected_allocations",
-    "action", "reason", "first_assessed_date", "evidence_ids",
+    "action", "reason", "first_assessed_date", "responsible_body", "closure_condition",
+    "evidence_ids",
 ]
 SITE_FIELDS = [
     "allocation_id", "site_name", "assessment_status", "infrastructure_type",
@@ -46,6 +47,9 @@ SITE_FIELDS = [
     "link_confidence", "unassigned_share", "related_asset_ids",
     "qualitative_summary", "dependency_status", "evidence_ids",
 ]
+SITE_PHASE_FIELDS = ["allocation_id", "site_name", "first_occupation_date",
+                     "phase_assessment", "unresolved_actions", "trigger_owners",
+                     "trigger_closure_conditions", "evidence_ids"]
 TRIAGE = {
     "RESOLVE_DATED_BREACH": (1, "Negative residual at an assessed scenario event"),
     "RESOLVE_DATED_UNKNOWN": (2, "Capacity unresolved at an assessed occupation event"),
@@ -91,7 +95,12 @@ def load_scenario(path: Path) -> tuple[dict, dict[str, dict], dict[tuple[str, st
     if not evidence:
         raise ValueError("Input needs evidence")
     for item in evidence.values():
-        if not item.get("source_ref"):
+        if item.get("evidence_status") in {"ASSUMPTION", "UNKNOWN"}:
+            if not isinstance(item.get("basis"), str) or not item["basis"].strip():
+                raise ValueError(f"Evidence {item['evidence_id']} needs basis")
+            if item.get("source_ref") not in (None, ""):
+                raise ValueError(f"Evidence {item['evidence_id']} assumption or unknown needs no source_ref")
+        elif not item.get("source_ref"):
             raise ValueError(f"Evidence {item['evidence_id']} needs source_ref")
     evidence_ids = set(evidence)
     for allocation in allocations.values():
@@ -105,6 +114,16 @@ def load_scenario(path: Path) -> tuple[dict, dict[str, dict], dict[tuple[str, st
             if not dependency.get("infrastructure_type") or not dependency.get("summary"):
                 raise ValueError(f"Allocation {allocation['allocation_id']} has incomplete qualitative dependency")
             _refs(dependency, f"Allocation {allocation['allocation_id']} qualitative dependency", evidence_ids)
+            if dependency.get("occupation_trigger"):
+                status = dependency.get("trigger_status", "UNRESOLVED")
+                if status not in {"UNRESOLVED", "SATISFIED"}:
+                    raise ValueError("Qualitative trigger needs UNRESOLVED or SATISFIED status")
+                if status == "UNRESOLVED" and not (dependency.get("responsible_body")
+                                                   and dependency.get("closure_condition")):
+                    raise ValueError("Unresolved qualitative trigger needs owner and closure condition")
+                if status == "SATISFIED":
+                    _refs({"evidence_ids": dependency.get("resolution_evidence_ids")},
+                          "Satisfied qualitative trigger", evidence_ids)
     demands = _rows(data.get("demands"), "demands")
     _unique(demands, "demand_id", "demand")
     demand_pairs = set()
@@ -131,6 +150,12 @@ def load_scenario(path: Path) -> tuple[dict, dict[str, dict], dict[tuple[str, st
         for row in model[field]:
             _refs(row, f"model.{field}", evidence_ids)
     validate_model(model, allocations, evidence_ids)
+    for phase in model["phases"]:
+        basis = phase.get("date_basis")
+        if basis not in {"SOURCE_EXACT", "SCENARIO_ASSUMPTION"}:
+            raise ValueError(f"Phase {phase.get('phase_id')} needs explicit date_basis")
+        if basis == "SCENARIO_ASSUMPTION" and not phase.get("date_assumption"):
+            raise ValueError(f"Phase {phase.get('phase_id')} needs date_assumption")
     rates: dict[tuple[str, str], Decimal | None] = {}
     for rate in _rows(data.get("rates", []), "rates"):
         pair = (rate.get("allocation_id"), rate.get("infrastructure_type"))
@@ -149,22 +174,28 @@ def load_scenario(path: Path) -> tuple[dict, dict[str, dict], dict[tuple[str, st
 def action_queue(data: dict, catchments: list[dict], timeline: list[dict], requirements: list[dict]) -> list[dict]:
     model = data["model"]
     queue: list[dict] = []
-    seen: set[tuple[str, str, str]] = set()
+    seen: set[tuple[str, str, str, str, str, str]] = set()
     asset_allocations = defaultdict(set)
     for link in model["links"]:
         asset_allocations[link["asset_id"]].add(link["allocation_id"])
     for asset in model["assets"]:
         asset_allocations[asset["asset_id"]].update(asset.get("related_allocation_ids", []))
+    linked_allocations = {link["allocation_id"] for link in model["links"]}
 
-    def add(kind: str, target: str, action: str, reason: str, refs: str, day: str = "") -> None:
-        key = (kind, target, action)
+    def add(kind: str, target: str, action: str, reason: str, refs: str, day: str = "",
+            owner: str = "", closure: str = "") -> None:
+        trigger = action == "RESOLVE_QUALITATIVE_TRIGGER"
+        key = (kind, target, action, reason if trigger else "",
+               owner if trigger else "", closure if trigger else "")
         if key not in seen:
             tier, basis = TRIAGE.get(action, (4, "Undated evidence or scenario input gap"))
             affected = sorted(asset_allocations[target]) if kind == "asset" else [target]
             queue.append({"triage_tier": tier, "triage_basis": basis,
                           "target_kind": kind, "target_id": target,
                           "affected_allocations": ";".join(affected), "action": action,
-                          "reason": reason, "first_assessed_date": day, "evidence_ids": refs})
+                          "reason": reason, "first_assessed_date": day,
+                          "responsible_body": owner, "closure_condition": closure,
+                          "evidence_ids": refs})
             seen.add(key)
 
     shares = defaultdict(lambda: Decimal(0))
@@ -185,6 +216,23 @@ def action_queue(data: dict, catchments: list[dict], timeline: list[dict], requi
                 add("allocation", aid, action,
                     "No demand or dependency assessment is recorded for this allocation",
                     ";".join(allocation.get("evidence_ids", [])))
+        for dependency in allocation.get("qualitative_dependencies", []):
+            if dependency.get("occupation_trigger") and dependency.get("trigger_status", "UNRESOLVED") == "UNRESOLVED":
+                first = min((p["occupation_date"] for p in model["phases"]
+                             if p["allocation_id"] == aid and number(p["homes"]) > 0), default="")
+                add("allocation", aid, "RESOLVE_QUALITATIVE_TRIGGER",
+                    dependency["occupation_trigger"],
+                    ";".join(dependency["evidence_ids"]), first,
+                    dependency["responsible_body"], dependency["closure_condition"])
+    unlinked_phases = defaultdict(list)
+    for phase in model["phases"]:
+        if number(phase["homes"]) > 0 and phase["allocation_id"] not in linked_allocations:
+            unlinked_phases[phase["allocation_id"]].append(phase)
+    for aid, phases in unlinked_phases.items():
+        add("allocation", aid, "UNTESTED_PHASE",
+            "Dated occupation has no receiving-asset link; shared capacity remains unresolved",
+            ";".join(sorted({e for p in phases for e in p["evidence_ids"]})),
+            min(p["occupation_date"] for p in phases))
     unmapped = defaultdict(list)
     unmapped_refs = defaultdict(set)
     qualitative = defaultdict(list)
@@ -345,17 +393,64 @@ def site_dependencies(data: dict) -> list[dict]:
     return rows
 
 
+def site_phase_summary(data: dict, timeline: list[dict], actions: list[dict]) -> list[dict]:
+    """Report conditional site outcomes without treating an asset test as clearance."""
+    rows = []
+    links = defaultdict(set)
+    for link in data["model"]["links"]:
+        links[link["allocation_id"]].add(link["asset_id"])
+    for allocation in sorted(data["allocations"], key=lambda row: row["allocation_id"]):
+        aid = allocation["allocation_id"]
+        phases = [p for p in data["model"]["phases"]
+                  if p["allocation_id"] == aid and number(p["homes"]) > 0]
+        first_occupation = min((p["occupation_date"] for p in phases), default="")
+        relevant = [r for r in timeline if r["asset_id"] in links[aid]
+                    and first_occupation and r["occupation_date"] >= first_occupation]
+        site_actions = [a for a in actions if aid in a["affected_allocations"].split(";")]
+        kinds = {a["action"] for a in site_actions}
+        if "RESOLVE_QUALITATIVE_TRIGGER" in kinds:
+            assessment = "QUALITATIVE_OCCUPATION_TRIGGER_UNRESOLVED"
+        elif not phases:
+            assessment = "NO_DATED_OCCUPATION_SCENARIO"
+        elif "UNTESTED_PHASE" in kinds or not links[aid]:
+            assessment = "PHASE_RECEIVING_ASSET_UNRESOLVED"
+        elif any(r["status"] == "INFRASTRUCTURE-FIRST REQUIRED" for r in relevant):
+            assessment = "MODELLED_CAPACITY_BREACH"
+        elif any(r["status"] != "WITHIN MODELLED CAPACITY" for r in relevant) or any(
+            a in kinds for a in ("CONFIRM_RECEIVING_ASSET", "CONFIRM_ASSET_MAPPING")
+        ):
+            assessment = "CAPACITY_OR_CATCHMENT_UNRESOLVED"
+        else:
+            assessment = "LINKED_ASSETS_WITHIN_MODELLED_SCENARIO_ONLY"
+        refs = set(allocation.get("evidence_ids", []))
+        refs.update(e for p in phases for e in p["evidence_ids"])
+        refs.update(e for a in site_actions for e in a["evidence_ids"].split(";") if e)
+        triggers = [a for a in site_actions if a["action"] == "RESOLVE_QUALITATIVE_TRIGGER"]
+        rows.append({"allocation_id": aid, "site_name": allocation.get("name", ""),
+                     "first_occupation_date": first_occupation,
+                     "phase_assessment": assessment,
+                     "unresolved_actions": ";".join(sorted(kinds)),
+                     "trigger_owners": ";".join(sorted({a["responsible_body"] for a in triggers})),
+                     "trigger_closure_conditions": " | ".join(sorted({a["closure_condition"] for a in triggers})),
+                     "evidence_ids": ";".join(sorted(refs))})
+    return rows
+
+
 def run(input_path: Path, output_dir: Path) -> dict:
     data, _allocations, rates = load_scenario(input_path)
     catchments = aggregate_assets(data["model"], data["demands"])
-    timeline = sequence_phases(data["model"], rates)
+    rate_evidence = {(r["allocation_id"], r["infrastructure_type"]): r["evidence_ids"]
+                     for r in data.get("rates", [])}
+    timeline = sequence_phases(data["model"], rates, rate_evidence)
     requirements = capacity_requirements(catchments, timeline, data["model"])
     actions = action_queue(data, catchments, timeline, requirements)
     dependencies = site_dependencies(data)
+    phases = site_phase_summary(data, timeline, actions)
     result = {"scenario_id": data["scenario_id"], "allocations": data["allocations"],
               "assets": catchments,
               "timeline": timeline, "requirements": requirements, "actions": actions,
               "site_dependencies": dependencies,
+              "site_phase_summary": phases,
               "interpretation": "Scenario arithmetic only. Unknowns and uncertain links are unresolved; no site rank or lawful occupation threshold is assigned."}
     if output_dir.exists():
         raise FileExistsError(f"Output directory already exists: {output_dir}")
@@ -373,6 +468,7 @@ def run(input_path: Path, output_dir: Path) -> dict:
         write_csv(staging / "dated-sequencing.csv", timeline, TIMELINE_FIELDS)
         write_csv(staging / "action-queue.csv", actions, ACTION_FIELDS)
         write_csv(staging / "site-dependencies.csv", dependencies, SITE_FIELDS)
+        write_csv(staging / "site-phase-summary.csv", phases, SITE_PHASE_FIELDS)
         staging.rename(output_dir)
     return result
 

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "source_checks": [
+    {"source_id": "draft-plan", "check": "Six quoted inputs matched their source lines", "status": "agent-checked"},
+    {"source_id": "provider-capacity", "check": "Capacity, period and extension statements matched source lines", "status": "agent-checked"}
+  ],
+  "calculation_checks": [
+    {"check": "15 plus 16 homes produce 31 primary pupils at one per home", "status": "agent-checked"},
+    {"check": "20 existing places plus 20 extension places cover 31 by 2034/35, with a pre-extension breach", "status": "agent-checked"}
+  ],
+  "unresolved": ["Canal Yard wastewater receiving works and dated headroom"]
+}

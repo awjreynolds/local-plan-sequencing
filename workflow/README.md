@@ -2,6 +2,8 @@
 
 Read [the agent runbook](../docs/agent-runbook.md) before starting. Keep the council's originals, structured evidence, inputs, reviews, decisions, and outputs under its own `cases/<slug>/` folder. The shared scripts perform deterministic checks and calculations. These files are ordinary repository instructions, independent of any agent product.
 
+Follow the [fictional officer case](../examples/officer-mini-case/README.md) once before building a real case. It links two retained sources to a site inventory, a claim ledger, an annual trajectory scenario, and unresolved service work.
+
 Work in this order:
 
 1. [Register and assess sources](intake.md). Establish the policy inventory and the source version for each claim.

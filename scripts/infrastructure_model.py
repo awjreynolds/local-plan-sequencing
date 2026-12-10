@@ -21,7 +21,7 @@ COMMITMENT_STATUSES = {"PROPOSED", "COMMITTED", "COMMISSIONED"}
 # A physical asset can be real while its allocation-to-asset relationship is only
 # a candidate.  Such a relationship must not turn the asset's headroom into an
 # allocation-specific capacity conclusion.
-UNCERTAIN_MAPPING = {"INFERRED", "UNKNOWN", "DISPUTED"}
+UNCERTAIN_MAPPING = {"PROVISIONAL", "INFERRED", "UNKNOWN", "DISPUTED"}
 
 
 def require(condition: bool, message: str) -> None:
@@ -172,10 +172,6 @@ def validate_model(model: dict, allocations: dict, evidence_ids: set[str]) -> No
     for allocation, total in phase_totals.items():
         maximum = number(allocations[allocation].get("homes_max"))
         require(maximum is None or total <= maximum, f"Phases exceed allocation: {allocation}")
-    linked_allocations = {link["allocation_id"] for link in model["links"]}
-    for allocation in phase_totals:
-        require(allocation in linked_allocations,
-                f"Phase allocation has no receiving-asset link: {allocation}")
     validate_capacity_periods(model, evidence_ids)
 
 
@@ -421,7 +417,8 @@ def aggregate_assets(model: dict, demands: list[dict]) -> list[dict]:
     return output
 
 
-def sequence_phases(model: dict, rates: dict[tuple[str, str], Decimal | None]) -> list[dict]:
+def sequence_phases(model: dict, rates: dict[tuple[str, str], Decimal | None],
+                    rate_evidence: dict[tuple[str, str], list[str]] | None = None) -> list[dict]:
     """Evaluate each dated phase against cumulative occupation and dated upgrades.
 
     Same-day phases are simultaneous. Allocation order in a file cannot give priority.
@@ -432,16 +429,23 @@ def sequence_phases(model: dict, rates: dict[tuple[str, str], Decimal | None]) -
     # Dated sequencing is only meaningful for demand that has an explicit
     # receiving-asset link.  Reuse the same share checks as the undated view.
     links_by_asset, shares_by_pair = _link_index(model, assets)
-    linked_allocations = {link["allocation_id"] for link in model.get("links", [])}
     for phase in model.get("phases", []):
-        require(phase.get("allocation_id") in linked_allocations,
-                f"Phase allocation has no receiving-asset link: {phase.get('allocation_id')}")
         homes = number(phase.get("homes"))
         require(homes is not None and homes >= 0, "Invalid phase homes")
         _parse_full_date(phase.get("occupation_date"), "phase occupation date")
     for key, rate in rates.items():
         value = number(rate)
         require(value is None or value >= 0, f"Negative demand rate: {key}")
+    rate_evidence = rate_evidence or {}
+    positive_allocations = {p["allocation_id"] for p in model["phases"] if number(p["homes"]) > 0}
+    linked_allocations = {link["allocation_id"] for link in model.get("links", [])}
+    completely_unlinked = positive_allocations - linked_allocations
+    unassigned_by_type = defaultdict(set)
+    for allocation, kind in rates:
+        if allocation in positive_allocations and shares_by_pair[(allocation, kind)] < 1:
+            unassigned_by_type[kind].add(allocation)
+    # A site without any receiving link can affect other unrecorded domains.
+    # Keep every asset result partial until its receiving assets are confirmed.
     dates = {p["occupation_date"] for p in model["phases"]}
     if dates:
         start, end = min(dates), max(dates)
@@ -457,8 +461,12 @@ def sequence_phases(model: dict, rates: dict[tuple[str, str], Decimal | None]) -
         dates.update(day for day in events if start <= day <= end)
     output = []
     for day in sorted(dates):
+        active_unassigned = {p["allocation_id"] for p in model["phases"]
+                             if p["occupation_date"] <= day and number(p["homes"]) > 0}
         for aid, asset in sorted(assets.items()):
             links = links_by_asset.get(aid, [])
+            unassigned_phased = (unassigned_by_type[asset["infrastructure_type"]]
+                                 | completely_unlinked) & active_unassigned
             demand = ZERO
             unknown = False
             occupied = ZERO
@@ -485,7 +493,9 @@ def sequence_phases(model: dict, rates: dict[tuple[str, str], Decimal | None]) -
             increase = credited_increase([i for i in model["interventions"] if i["asset_id"] == aid], day)
             baseline, baseline_status = _dated_headroom(asset, day, links)
             active_period = None
-            if aid in periods_by_asset:
+            if aid not in periods_by_asset:
+                baseline, baseline_status = None, "CAPACITY_PERIOD_NOT_SUPPLIED"
+            else:
                 active_period = next((p for p in periods_by_asset[aid]
                                       if p["valid_from"] <= day <= p["valid_to"]), None)
                 if active_period is None:
@@ -501,6 +511,8 @@ def sequence_phases(model: dict, rates: dict[tuple[str, str], Decimal | None]) -
                 basis = baseline_status
             elif _asset_mapping_is_uncertain(asset, links):
                 basis = "ASSET_MAPPING_UNCERTAIN"
+            elif unassigned_phased:
+                basis = "UNASSIGNED_PHASED_DEMAND"
             elif partial_allocations:
                 basis = "PARTIAL_CATCHMENT_MAPPING"
             elif unknown:
@@ -514,6 +526,7 @@ def sequence_phases(model: dict, rates: dict[tuple[str, str], Decimal | None]) -
                 "mapped_demand_share": display(mapped_share),
                 "unmapped_demand_share": display(unmapped_share),
                 "partial_mapping_count": partial_allocations,
+                "unassigned_phased_allocation_ids": ";".join(sorted(unassigned_phased)),
                 "baseline_availability_status": baseline_status,
                 "capacity_period_id": active_period["period_id"] if active_period else "",
                 "assessed_headroom_exact": str(baseline) if baseline is not None else "",
@@ -528,10 +541,13 @@ def sequence_phases(model: dict, rates: dict[tuple[str, str], Decimal | None]) -
                        and any(link["allocation_id"] == p["allocation_id"] for link in links)
                        for e in p["evidence_ids"]}
                     | {e for i in model["interventions"] if i["asset_id"] == aid for e in i["evidence_ids"]}
+                    | {e for link in links for e in rate_evidence.get(
+                        (link["allocation_id"], link["infrastructure_type"]), [])}
                     | set(active_period["evidence_ids"] if active_period else []))),
                 "capacity_assessment_basis": basis,
                 "status": "CAPACITY UNKNOWN" if residual is None else
-                          "INFRASTRUCTURE-FIRST REQUIRED" if residual < 0 else "WITHIN MODELLED CAPACITY",
+                          "INFRASTRUCTURE-FIRST REQUIRED" if residual < 0 else
+                          "PARTIAL MODELLED CAPACITY" if unassigned_phased else "WITHIN MODELLED CAPACITY",
             })
     return output
 

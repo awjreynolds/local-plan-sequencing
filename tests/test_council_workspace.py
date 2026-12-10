@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import hashlib
 import json
+import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -97,6 +99,127 @@ class CouncilWorkspaceTests(unittest.TestCase):
             plan["evidence"][0]["source_id"] = manifest["sources"][0]["source_id"]
             plan_path.write_text(json.dumps(plan))
             self.assertEqual(check_council(case), (1, []))
+
+    def test_reviewed_case_rejects_unbound_and_unclassified_claims(self):
+        with tempfile.TemporaryDirectory() as directory:
+            case = init_council("new-council", "New Council", Path(directory))
+            (case / "sources" / "real.txt").write_text("Published allocation")
+            register_sources(case)
+            manifest = json.loads((case / "evidence" / "source-manifest.json").read_text())
+            source_id = manifest["sources"][0]["source_id"]
+            plan_path = case / "inputs" / "plan.json"
+            plan = json.loads(plan_path.read_text())
+            plan["allocations"] = [{"allocation_id": "A"}]
+            plan["evidence"] = [{"evidence_id": "claim", "source_ref": "missing.pdf",
+                                  "source_id": source_id, "source_page": "line 1"}]
+            plan_path.write_text(json.dumps(plan))
+            self.assertEqual(check_council(case, True), (1, []))
+            self.assertTrue(any("explicit evidence_status" in e for e in check_council(case, source_bound=True)[1]))
+            plan["evidence"][0]["evidence_status"] = "RETAINED_ORIGINAL"
+            plan_path.write_text(json.dumps(plan))
+            self.assertTrue(any("exact registered" in e for e in check_council(case, source_bound=True)[1]))
+            plan["evidence"][0]["evidence_status"] = "ASSUMPTION"
+            plan["evidence"][0]["basis"] = "Training-only scenario"
+            plan_path.write_text(json.dumps(plan))
+            self.assertTrue(any("must not cite" in e for e in check_council(case, source_bound=True)[1]))
+
+    def test_reviewed_case_accepts_bound_original_and_classified_unknown(self):
+        with tempfile.TemporaryDirectory() as directory:
+            case = init_council("reviewed-council", "Reviewed Council", Path(directory))
+            (case / "sources" / "plan.txt").write_text("Allocation A")
+            register_sources(case)
+            manifest = json.loads((case / "evidence" / "source-manifest.json").read_text())
+            source_id = manifest["sources"][0]["source_id"]
+            plan_path = case / "inputs" / "plan.json"
+            plan = json.loads(plan_path.read_text())
+            plan["allocations"] = [{"allocation_id": "A", "evidence_ids": ["policy"]}]
+            plan["evidence"] = [
+                {"evidence_id": "policy", "evidence_status": "RETAINED_ORIGINAL",
+                 "source_ref": "sources/plan.txt", "source_id": source_id, "source_page": "line 1"},
+                {"evidence_id": "capacity-gap", "evidence_status": "UNKNOWN",
+                 "basis": "No provider capacity statement supplied"},
+            ]
+            plan_path.write_text(json.dumps(plan))
+            (case / "inputs" / "site-inventory.json").write_text(json.dumps({
+                "schema_version": 1, "sites": [{"allocation_id": "A", "name": "Test site", "evidence_ids": ["policy"]}],
+            }))
+            (case / "evidence" / "claim-ledger.json").write_text(json.dumps({
+                "schema_version": 1, "claims": [{"evidence_id": "policy", "source_id": source_id,
+                    "source_page": "line 1", "quote": "Allocation A", "interpretation": "One site"}],
+            }))
+            self.assertEqual(check_council(case, source_bound=True), (1, []))
+
+    def test_fictional_officer_case_is_bound_and_detects_inventory_drift(self):
+        example = Path(__file__).resolve().parents[1] / "examples" / "officer-mini-case"
+        self.assertEqual(check_council(example, source_bound=True), (2, []))
+        with tempfile.TemporaryDirectory() as directory:
+            case = Path(directory) / "officer-mini-case"
+            shutil.copytree(example, case)
+            inventory_path = case / "inputs" / "site-inventory.json"
+            inventory = json.loads(inventory_path.read_text())
+            inventory["sites"].pop()
+            inventory_path.write_text(json.dumps(inventory))
+            self.assertTrue(any("allocation IDs differ" in e
+                                for e in check_council(case, source_bound=True)[1]))
+
+    def test_claim_ledger_needs_matching_nonempty_locator(self):
+        example = Path(__file__).resolve().parents[1] / "examples" / "officer-mini-case"
+        with tempfile.TemporaryDirectory() as directory:
+            case = Path(directory) / "officer-mini-case"
+            shutil.copytree(example, case)
+            ledger_path = case / "evidence" / "claim-ledger.json"
+            ledger = json.loads(ledger_path.read_text())
+            ledger["claims"][0]["source_page"] = "line 999"
+            ledger_path.write_text(json.dumps(ledger))
+            self.assertTrue(any("source locator differs" in error
+                                for error in check_council(case, source_bound=True)[1]))
+            del ledger["claims"][0]["source_page"]
+            ledger_path.write_text(json.dumps(ledger))
+            self.assertTrue(any("source locator differs" in error
+                                for error in check_council(case, source_bound=True)[1]))
+
+    def test_external_reviewed_evidence_has_explicit_url_hash_and_date(self):
+        with tempfile.TemporaryDirectory() as directory:
+            case = init_council("external-town", "External Town", Path(directory))
+            plan_path = case / "inputs" / "plan.json"
+            plan = json.loads(plan_path.read_text())
+            plan["allocations"] = [{"allocation_id": "A", "evidence_ids": ["policy"]}]
+            evidence = {"evidence_id": "policy", "evidence_status": "EXTERNAL_REVIEWED",
+                        "source_id": "public-plan", "source_ref": "https://example.org/policy.pdf",
+                        "source_page": "page 2", "source_sha256": "a" * 64,
+                        "retrieved_date": "2026-01-01"}
+            plan["evidence"] = [evidence]
+            plan_path.write_text(json.dumps(plan))
+            (case / "inputs" / "site-inventory.json").write_text(json.dumps({
+                "sites": [{"allocation_id": "A", "evidence_ids": ["policy"]}],
+            }))
+            (case / "evidence" / "claim-ledger.json").write_text(json.dumps({
+                "claims": [{"evidence_id": "policy", "source_id": "public-plan", "source_page": "page 2",
+                            "quote": "Fictional policy", "interpretation": "One allocation"}],
+            }))
+            self.assertEqual(check_council(case, source_bound=True), (0, []))
+            evidence["source_ref"] = "missing.pdf"
+            plan_path.write_text(json.dumps(plan))
+            self.assertTrue(any("HTTPS public URL" in error
+                                for error in check_council(case, source_bound=True)[1]))
+
+    def test_fictional_officer_case_runs_with_unresolved_trigger(self):
+        root = Path(__file__).resolve().parents[1]
+        case = root / "examples" / "officer-mini-case"
+        with tempfile.TemporaryDirectory() as directory:
+            run = subprocess.run([
+                sys.executable, str(root / "scripts" / "sequence_plan.py"),
+                "--input", str(case / "inputs" / "plan.json"),
+                "--output-dir", str(Path(directory) / "run"),
+            ], capture_output=True, text=True)
+            self.assertEqual(run.returncode, 0, run.stderr)
+            import csv
+            with (Path(directory) / "run" / "site-phase-summary.csv").open(newline="") as stream:
+                rows = list(csv.DictReader(stream))
+            canal = next(row for row in rows if row["allocation_id"] == "B")
+            self.assertIn("RESOLVE_QUALITATIVE_TRIGGER", canal["unresolved_actions"])
+            mill_field = next(row for row in rows if row["allocation_id"] == "A")
+            self.assertEqual(mill_field["phase_assessment"], "MODELLED_CAPACITY_BREACH")
 
 
 if __name__ == "__main__":

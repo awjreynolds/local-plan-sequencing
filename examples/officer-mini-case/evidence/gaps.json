@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "gaps": [
+    {
+      "gap_id": "canal-yard-wastewater",
+      "allocation_id": "B",
+      "question": "Which wastewater works receives Canal Yard, and what dated headroom remains after other growth?",
+      "responsible_role": "Water provider and council infrastructure officer",
+      "next_evidence": "Written connection and capacity response with date, unit and background commitments",
+      "acceptance_criterion": "Confirmed receiving asset, connection, and reconciled dated capacity before first occupation"
+    }
+  ]
+}

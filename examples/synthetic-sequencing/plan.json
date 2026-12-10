@@ -27,10 +27,12 @@
       {"intervention_id": "extension", "asset_id": "school", "unit": "pupil_places", "capacity_increase": "20", "funding_status": "FUNDED", "confidence": "CONFIRMED", "commitment_status": "COMMITTED", "delivery_date": "2033-01-01", "evidence_ids": ["synthetic"]}
     ],
     "phases": [
-      {"phase_id": "A-1", "allocation_id": "A", "homes": "15", "occupation_date": "2030-01-01", "evidence_ids": ["synthetic"]},
-      {"phase_id": "B-1", "allocation_id": "B", "homes": "15", "occupation_date": "2032-01-01", "evidence_ids": ["synthetic"]},
-      {"phase_id": "B-2", "allocation_id": "B", "homes": "1", "occupation_date": "2034-01-01", "evidence_ids": ["synthetic"]}
+      {"phase_id": "A-1", "allocation_id": "A", "homes": "15", "occupation_date": "2030-01-01", "date_basis": "SCENARIO_ASSUMPTION", "date_assumption": "Illustrative first occupation date", "evidence_ids": ["synthetic"]},
+      {"phase_id": "B-1", "allocation_id": "B", "homes": "15", "occupation_date": "2032-01-01", "date_basis": "SCENARIO_ASSUMPTION", "date_assumption": "Illustrative first occupation date", "evidence_ids": ["synthetic"]},
+      {"phase_id": "B-2", "allocation_id": "B", "homes": "1", "occupation_date": "2034-01-01", "date_basis": "SCENARIO_ASSUMPTION", "date_assumption": "Illustrative later occupation date", "evidence_ids": ["synthetic"]}
     ],
-    "capacity_periods": []
+    "capacity_periods": [
+      {"period_id": "synthetic-forecast", "asset_id": "school", "valid_from": "2029-01-01", "valid_to": "2034-12-31", "baseline_capacity": "100", "baseline_load": "80", "background_reservation": "0", "unit": "pupil_places", "confidence": "CONFIRMED", "baseline_includes_modelled_allocations": false, "capacity_includes_interventions": false, "evidence_ids": ["synthetic"]}
+    ]
   }
 }

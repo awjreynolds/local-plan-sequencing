@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "slug": "officer-mini-case",
+  "name": "Fictional Westshire Council (training example)",
+  "status": "fictional source-backed demonstration",
+  "plan_input": "inputs/plan.json"
+}

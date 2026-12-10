@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "claims": [
+    {"evidence_id": "policy-a", "source_id": "draft-plan", "source_page": "line 2", "quote": "Policy A allocates Mill Field for 15 homes.", "interpretation": "Allocation A has 15 homes in this fictional plan."},
+    {"evidence_id": "policy-b", "source_id": "draft-plan", "source_page": "line 3", "quote": "Policy B allocates Canal Yard for 16 homes.", "interpretation": "Allocation B has 16 homes in this fictional plan."},
+    {"evidence_id": "school-link", "source_id": "draft-plan", "source_page": "line 4", "quote": "Both policies identify Westshire Primary as the receiving school for additional primary pupils.", "interpretation": "Both allocations link to one school."},
+    {"evidence_id": "wastewater-requirement", "source_id": "draft-plan", "source_page": "line 5", "quote": "Policy B requires a confirmed foul drainage connection before first occupation. The receiving wastewater works is not identified.", "interpretation": "First occupation needs a confirmed connection; the receiving works is unresolved."},
+    {"evidence_id": "local-yield", "source_id": "draft-plan", "source_page": "line 6", "quote": "For this exercise, the local pupil yield is one primary pupil per new home.", "interpretation": "Use one pupil per home only inside this fictional exercise."},
+    {"evidence_id": "annual-trajectory", "source_id": "draft-plan", "source_page": "line 7", "quote": "The annual trajectory places all 15 Mill Field homes in 2030/31, 15 Canal Yard homes in 2032/33, and one Canal Yard home in 2034/35. It does not give exact occupation days.", "interpretation": "Exact phase days in plan.json are scenario assumptions."},
+    {"evidence_id": "school-baseline", "source_id": "provider-capacity", "source_page": "line 2", "quote": "Westshire Primary has 100 pupil places, 80 current pupils, and zero reserved places for other committed growth as at 1 January 2029.", "interpretation": "Existing headroom is 20 pupil places at the stated date."},
+    {"evidence_id": "school-period", "source_id": "provider-capacity", "source_page": "line 3", "quote": "For this exercise, the stated existing capacity and background load apply from 1 January 2029 to 31 March 2035. The modelled allocations are excluded from the background load.", "interpretation": "Use only the stated dated period."},
+    {"evidence_id": "school-extension", "source_id": "provider-capacity", "source_page": "line 4", "quote": "A confirmed, committed, fully funded extension adds 20 pupil places from 1 April 2033. The extension is excluded from existing capacity.", "interpretation": "Credit the extension from its stated delivery date."}
+  ]
+}

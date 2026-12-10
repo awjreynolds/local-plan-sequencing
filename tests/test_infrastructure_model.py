@@ -21,7 +21,14 @@ def fixture():
     links = [{"allocation_id": a, "asset_id": "school", "infrastructure_type": "primary",
               "demand_share": "1", "confidence": "CONFIRMED", "evidence_ids": ["synthetic"]}
              for a in ["A", "B"]]
-    return {"assets": [asset], "links": links, "interventions": [], "phases": []}
+    period = {"period_id": "synthetic-period", "asset_id": "school",
+              "valid_from": "2028-01-01", "valid_to": "2035-12-31",
+              "baseline_capacity": "100", "baseline_load": "80", "background_reservation": "0",
+              "unit": "pupil_places", "confidence": "CONFIRMED",
+              "baseline_includes_modelled_allocations": False,
+              "capacity_includes_interventions": False, "evidence_ids": ["synthetic"]}
+    return {"assets": [asset], "links": links, "interventions": [], "phases": [],
+            "capacity_periods": [period]}
 
 
 def demand(a, lo="15", hi="15", unit="pupil_places"):
@@ -233,12 +240,33 @@ class CapacityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "requires evidence"):
             validate_model(model, {"A": {}, "B": {}}, {"synthetic"})
 
-    def test_phase_without_receiving_asset_link_is_rejected(self):
+    def test_phase_without_receiving_asset_link_keeps_asset_scenario_partial(self):
         model = fixture()
         model["phases"] = [{"phase_id": "C1", "allocation_id": "C", "homes": "1",
                             "occupation_date": "2030-01-01", "evidence_ids": ["synthetic"]}]
-        with self.assertRaisesRegex(ValueError, "no receiving-asset link"):
-            validate_model(model, {"A": {}, "B": {}, "C": {}}, {"synthetic"})
+        validate_model(model, {"A": {}, "B": {}, "C": {}}, {"synthetic"})
+        row = sequence_phases(model, {})[0]
+        self.assertEqual(row["unassigned_phased_allocation_ids"], "C")
+        self.assertEqual(row["status"], "PARTIAL MODELLED CAPACITY")
+        self.assertEqual(row["capacity_assessment_basis"], "UNASSIGNED_PHASED_DEMAND")
+
+    def test_dated_capacity_requires_an_active_period(self):
+        model = fixture()
+        model["phases"] = [{"phase_id": "A1", "allocation_id": "A", "homes": "10",
+                            "occupation_date": "2030-01-01", "evidence_ids": ["synthetic"]}]
+        model["capacity_periods"] = []
+        row = sequence_phases(model, {("A", "primary"): Decimal(1)})[0]
+        self.assertEqual(row["baseline_availability_status"], "CAPACITY_PERIOD_NOT_SUPPLIED")
+        self.assertEqual(row["residual_capacity_exact"], "")
+
+    def test_provisional_link_suppresses_dated_headroom(self):
+        model = fixture()
+        model["links"][0]["confidence"] = "PROVISIONAL"
+        model["phases"] = [{"phase_id": "A1", "allocation_id": "A", "homes": "10",
+                            "occupation_date": "2030-01-01", "evidence_ids": ["synthetic"]}]
+        row = sequence_phases(model, {("A", "primary"): Decimal(1)})[0]
+        self.assertEqual(row["capacity_assessment_basis"], "ASSET_MAPPING_UNCERTAIN")
+        self.assertEqual(row["residual_capacity_exact"], "")
 
     def test_negative_and_nonfinite_numbers_fail(self):
         model = fixture()

@@ -28,6 +28,7 @@ class SequencePlanTests(unittest.TestCase):
             self.assertTrue((base / "result/action-queue.csv").exists())
             self.assertTrue((base / "result/evidence.json").exists())
             self.assertTrue((base / "result/site-dependencies.csv").exists())
+            self.assertTrue((base / "result/site-phase-summary.csv").exists())
             return result
 
     def test_shared_asset_breaches_before_late_upgrade(self):
@@ -50,7 +51,7 @@ class SequencePlanTests(unittest.TestCase):
 
     def test_dated_unknown_precedes_undated_gaps(self):
         plan = copy.deepcopy(self.fixture)
-        plan["model"]["assets"][0]["baseline_load"] = ""
+        plan["model"]["capacity_periods"][0]["baseline_load"] = ""
         result = self.execute(plan)
         self.assertEqual(result["actions"][0]["action"], "RESOLVE_DATED_UNKNOWN")
         self.assertEqual(result["actions"][0]["triage_tier"], 2)
@@ -174,6 +175,84 @@ class SequencePlanTests(unittest.TestCase):
             path = Path(directory) / "plan.json"
             path.write_text(json.dumps(plan))
             with self.assertRaisesRegex(ValueError, "unknown evidence"):
+                load_scenario(path)
+
+    def test_unlinked_phase_generates_site_action_and_partial_asset_result(self):
+        plan = copy.deepcopy(self.fixture)
+        plan["allocations"].append({"allocation_id": "C", "name": "Unlinked site", "homes_max": "2"})
+        plan["model"]["phases"] = plan["model"]["phases"][:1]
+        plan["model"]["phases"].append({"phase_id": "C-1", "allocation_id": "C", "homes": "1",
+                                        "occupation_date": "2030-01-01",
+                                        "date_basis": "SCENARIO_ASSUMPTION",
+                                        "date_assumption": "Illustrative first occupation",
+                                        "evidence_ids": ["synthetic"]})
+        result = self.execute(plan)
+        self.assertIn(("C", "UNTESTED_PHASE"),
+                      {(row["target_id"], row["action"]) for row in result["actions"]})
+        self.assertEqual(result["timeline"][0]["status"], "PARTIAL MODELLED CAPACITY")
+        self.assertEqual(result["requirements"][0]["dated_status"], "PARTIAL PHASED DEMAND SCENARIO")
+        site = next(row for row in result["site_phase_summary"] if row["allocation_id"] == "C")
+        self.assertEqual(site["phase_assessment"], "PHASE_RECEIVING_ASSET_UNRESOLVED")
+
+    def test_provisional_link_queues_mapping_confirmation(self):
+        plan = copy.deepcopy(self.fixture)
+        plan["model"]["links"][0]["confidence"] = "PROVISIONAL"
+        result = self.execute(plan)
+        self.assertEqual(result["assets"][0]["assessed_headroom_exact"], "")
+        self.assertEqual(result["timeline"][0]["residual_capacity_exact"], "")
+        self.assertIn("CONFIRM_ASSET_MAPPING", {row["action"] for row in result["actions"]})
+
+    def test_rate_evidence_reaches_dated_breach_action(self):
+        plan = copy.deepcopy(self.fixture)
+        plan["evidence"].append({"evidence_id": "rate-proof", "source_ref": "Synthetic rate source"})
+        plan["rates"][0]["evidence_ids"] = ["rate-proof"]
+        result = self.execute(plan)
+        breach = next(row for row in result["actions"] if row["action"] == "RESOLVE_DATED_BREACH")
+        self.assertIn("rate-proof", breach["evidence_ids"].split(";"))
+        self.assertIn("rate-proof", result["timeline"][0]["evidence_ids"].split(";"))
+
+    def test_qualitative_occupation_trigger_blocks_site_phase(self):
+        plan = copy.deepcopy(self.fixture)
+        plan["allocations"][0]["qualitative_dependencies"] = [{
+            "infrastructure_type": "transport", "summary": "Bridge needed",
+            "occupation_trigger": "Bridge required before first occupation",
+            "responsible_body": "Highway authority", "closure_condition": "Bridge open to traffic",
+            "evidence_ids": ["synthetic"]}]
+        result = self.execute(plan)
+        trigger = next(row for row in result["actions"] if row["action"] == "RESOLVE_QUALITATIVE_TRIGGER")
+        self.assertEqual(trigger["target_id"], "A")
+        self.assertEqual(trigger["responsible_body"], "Highway authority")
+        self.assertEqual(trigger["closure_condition"], "Bridge open to traffic")
+        self.assertEqual(trigger["evidence_ids"], "synthetic")
+        site = next(row for row in result["site_phase_summary"] if row["allocation_id"] == "A")
+        self.assertEqual(site["phase_assessment"], "QUALITATIVE_OCCUPATION_TRIGGER_UNRESOLVED")
+        self.assertEqual(site["trigger_owners"], "Highway authority")
+        self.assertEqual(site["trigger_closure_conditions"], "Bridge open to traffic")
+
+    def test_phase_date_basis_and_assumption_are_required(self):
+        for change, message in [({"date_basis": None}, "date_basis"),
+                                ({"date_basis": "SCENARIO_ASSUMPTION", "date_assumption": ""},
+                                 "date_assumption")]:
+            plan = copy.deepcopy(self.fixture)
+            plan["model"]["phases"][0].update(change)
+            with tempfile.TemporaryDirectory() as directory:
+                path = Path(directory) / "plan.json"
+                path.write_text(json.dumps(plan))
+                with self.assertRaisesRegex(ValueError, message):
+                    load_scenario(path)
+
+    def test_assumption_evidence_uses_basis_without_source_ref(self):
+        plan = copy.deepcopy(self.fixture)
+        plan["evidence"].append({"evidence_id": "timing-assumption",
+                                 "evidence_status": "ASSUMPTION",
+                                 "basis": "Annual homes assigned to 1 April for this scenario"})
+        plan["model"]["phases"][0]["evidence_ids"].append("timing-assumption")
+        self.execute(plan)
+        plan["evidence"][-1]["basis"] = ""
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "plan.json"
+            path.write_text(json.dumps(plan))
+            with self.assertRaisesRegex(ValueError, "needs basis"):
                 load_scenario(path)
 
 

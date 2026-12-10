@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scope_note": "Complete two-site inventory for a fictional training extract only.",
+  "sites": [
+    {"allocation_id": "A", "name": "Mill Field", "homes": "15", "assessment_status": "IN_SCOPE", "evidence_ids": ["policy-a"]},
+    {"allocation_id": "B", "name": "Canal Yard", "homes": "16", "assessment_status": "IN_SCOPE", "evidence_ids": ["policy-b"]}
+  ]
+}

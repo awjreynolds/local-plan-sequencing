@@ -6,4 +6,4 @@ Build a complete policy inventory before estimating demand. Record stable policy
 
 For each material fact, create an evidence record with its source ID, page or table, date, author, exact quote or calculation inputs, and a short interpretation. Record contrary evidence and unresolved readings in `evidence/gaps.json`. A source title or search result alone does not establish a provider conclusion.
 
-Run `scripts/check_council.py cases/<slug> --require-sources` after intake. The check verifies retained hashes and detects missing or unregistered originals. Review the content and page locators separately; a matching hash proves file identity, not interpretation.
+Run `scripts/check_council.py cases/<slug> --require-sources` after registering originals. Fill `inputs/site-inventory.json` and `evidence/claim-ledger.json`, then run `scripts/check_council.py cases/<slug> --source-bound`. The second check rejects an arbitrary file reference, verifies source IDs and locators against the manifest, and checks site coverage. Review the quoted content and surrounding pages separately; a matching hash proves file identity, not interpretation.
