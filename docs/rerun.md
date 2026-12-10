@@ -3,8 +3,8 @@
 Use Python 3.12 or later and run these commands from the repository root. The first run needs network access to the Council, DfT, and ONS.
 
 ```sh
-git clone https://github.com/awjreynolds/banes-local-plan.git
-cd banes-local-plan
+git clone https://github.com/awjreynolds/local-plan-sequencing.git
+cd local-plan-sequencing
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
