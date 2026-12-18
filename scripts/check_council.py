@@ -10,6 +10,8 @@ from datetime import date
 from pathlib import Path, PurePosixPath
 from urllib.parse import urlsplit
 
+from infrastructure_common import norm
+
 
 REQUIRED_DIRS = ("sources", "evidence", "inputs", "outputs", "reviews", "decisions")
 REQUIRED_FILES = ("case.json", "evidence/source-manifest.json", "inputs/plan.json")
@@ -23,6 +25,19 @@ def source_locators(row: dict) -> dict[str, str]:
     """Return explicit page/line locators without treating an absent field as a match."""
     return {key: str(row[key]).strip() for key in LOCATOR_FIELDS
             if row.get(key) is not None and str(row[key]).strip()}
+
+
+def _matches_text_quote(quote: object, locators: dict[str, str], lines: list[str]) -> bool:
+    """Match a retained plain-text excerpt within a one-based line or range."""
+    if not isinstance(quote, str) or not norm(quote):
+        return False
+    locator = locators.get("source_locator") or locators.get("source_page", "")
+    span = re.fullmatch(r"lines?\s+(\d+)(?:\s*[-–]\s*(\d+))?", locator, re.I)
+    if not span:
+        return False
+    start, end = int(span[1]), int(span[2] or span[1])
+    return (1 <= start <= end <= len(lines)
+            and norm(quote) in norm(" ".join(lines[start - 1:end])))
 
 
 def hash_file(path: Path) -> str:
@@ -94,6 +109,7 @@ def check_council(case_dir: Path, require_sources: bool = False,
     ids: set[str] = set()
     registered_paths: set[str] = set()
     paths_by_id: dict[str, str] = {}
+    verified_text: dict[str, Path] = {}
     root = case_dir.resolve()
     for index, source in enumerate(sources, 1):
         label = f"source {index}"
@@ -132,6 +148,8 @@ def check_council(case_dir: Path, require_sources: bool = False,
         actual = hash_file(path)
         if actual != expected:
             errors.append(f"{label} SHA-256 mismatch: {value}")
+        elif source_bound and path.suffix.lower() in {".txt", ".md"}:
+            verified_text[value] = path
     if check_unregistered:
         for value, _ in source_files(case_dir):
             if value not in registered_paths:
@@ -243,6 +261,7 @@ def check_council(case_dir: Path, require_sources: bool = False,
             errors.append("source-bound case needs a populated claim ledger")
         else:
             claim_ids: set[str] = set()
+            text_lines: dict[str, list[str]] = {}
             for claim in claims:
                 if not isinstance(claim, dict):
                     errors.append("claim ledger row must be an object")
@@ -261,6 +280,19 @@ def check_council(case_dir: Path, require_sources: bool = False,
                     errors.append(f"claim ledger source locator differs for evidence {evidence_id}")
                 if not (claim.get("quote") or claim.get("calculation_inputs")) or not claim.get("interpretation"):
                     errors.append(f"claim ledger evidence {evidence_id} needs quote or inputs and interpretation")
+                reference = fact.get("source_ref")
+                if (fact.get("evidence_status") == "RETAINED_ORIGINAL"
+                        and isinstance(reference, str) and reference in verified_text
+                        and "quote" in claim and claim["quote"] not in (None, "")):
+                    if reference not in text_lines:
+                        try:
+                            text_lines[reference] = verified_text[reference].read_text(
+                                encoding="utf-8-sig").splitlines()
+                        except UnicodeDecodeError:
+                            errors.append(f"{reference} needs UTF-8 text for quote checks")
+                            continue
+                    if not _matches_text_quote(claim["quote"], fact_locators, text_lines[reference]):
+                        errors.append(f"claim {evidence_id} quote needs matching text at the cited lines of {reference}")
             for evidence_id, fact in evidence_by_id.items():
                 if fact.get("evidence_status") in {"RETAINED_ORIGINAL", "EXTERNAL_REVIEWED"} and evidence_id not in claim_ids:
                     errors.append(f"factual evidence {evidence_id} is missing from claim ledger")

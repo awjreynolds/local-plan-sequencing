@@ -77,7 +77,7 @@ def _uncertain_mapping(value: object) -> bool:
     return value in UNCERTAIN_MAPPING
 
 
-def _demand_bounds(demand: dict) -> tuple[Decimal | None, Decimal | None]:
+def demand_bounds(demand: dict) -> tuple[Decimal | None, Decimal | None]:
     """Read exact demand bounds when present, retaining compatibility with older rows."""
     require("additional_demand_min" in demand and "additional_demand_max" in demand,
             f"Demand {demand.get('demand_id', '<unknown>')} needs demand bounds")
@@ -96,6 +96,30 @@ def _demand_bounds(demand: dict) -> tuple[Decimal | None, Decimal | None]:
             f"Demand {demand.get('demand_id', '<unknown>')} needs a unit when quantified")
     _evidence_refs(demand.get("evidence_ids"), f"Demand {demand.get('demand_id', '<unknown>')}")
     return lo, hi
+
+
+def _check_asset_identities(assets: list[dict]) -> None:
+    provider_ids = set()
+    names = {}
+    for asset in assets:
+        kind = asset["infrastructure_type"]
+        label = asset.get("receiving_asset")
+        require(isinstance(label, str) and bool(label.strip()), "Missing receiving asset name")
+        name = " ".join(label.casefold().split())
+        provider = asset.get("provider_asset_id")
+        if provider is not None:
+            require(isinstance(provider, str) and provider.strip(),
+                    "provider_asset_id must be a nonempty string")
+            provider = provider.strip()
+            require((kind, provider) not in provider_ids,
+                    f"Duplicate provider_asset_id for {kind}: {provider}")
+            provider_ids.add((kind, provider))
+        # Similar names are a review trigger, never grounds for automatic merging.
+        previous = names.get((kind, name))
+        if previous is not None and not (previous.get("provider_asset_id") and provider):
+            raise ValueError(f"Possible duplicate receiving asset {previous['asset_id']} and "
+                             f"{asset['asset_id']}: reconcile or supply distinct provider_asset_id values")
+        names[(kind, name)] = asset
 
 
 def validate_model(model: dict, allocations: dict, evidence_ids: set[str]) -> None:
@@ -144,6 +168,7 @@ def validate_model(model: dict, allocations: dict, evidence_ids: set[str]) -> No
         totals[(link["allocation_id"], link["infrastructure_type"])] += share
     for key, value in totals.items():
         require(value <= 1, f"Demand shares exceed one: {key}")
+    _check_asset_identities(model["assets"])
     for item in model["interventions"]:
         require(item["asset_id"] in assets, "Unknown intervention asset")
         require(item["unit"] == assets[item["asset_id"]]["unit"], "Intervention unit mismatch")
@@ -268,7 +293,7 @@ def _demand_index(demands: list[dict]) -> tuple[dict, dict[tuple[str, str], dict
         require(key[0] and key[1], f"Demand {item.get('demand_id', '<unknown>')} needs an allocation and type")
         require(key not in by_allocation_type,
                 f"Duplicate allocation/type demand: {key[0]} {key[1]}")
-        _demand_bounds(item)
+        demand_bounds(item)
         by_allocation_type[key] = item
     return demand_index, by_allocation_type
 
@@ -347,7 +372,7 @@ def aggregate_assets(model: dict, demands: list[dict]) -> list[dict]:
             demand = by_allocation_type[(link["allocation_id"], link["infrastructure_type"])]
             require(demand["demand_unit"] == asset["unit"], f"Demand/asset unit mismatch: {asset['asset_id']}")
             share = number(link["demand_share"])
-            lo, hi = _demand_bounds(demand)
+            lo, hi = demand_bounds(demand)
             mapped_share += share
             pair = (link["allocation_id"], link["infrastructure_type"])
             if shares_by_pair[pair] < 1:
