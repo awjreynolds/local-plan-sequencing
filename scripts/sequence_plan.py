@@ -16,6 +16,7 @@ from pathlib import Path
 from infrastructure_common import number, write_csv, write_json
 from infrastructure_model import (
     aggregate_assets,
+    demand_bounds,
     sequence_phases,
     validate_model,
 )
@@ -48,6 +49,7 @@ SITE_FIELDS = [
     "qualitative_summary", "dependency_status", "evidence_ids",
 ]
 SITE_PHASE_FIELDS = ["allocation_id", "site_name", "first_occupation_date",
+                     "last_occupation_date", "phased_homes", "unphased_to_max",
                      "phase_assessment", "unresolved_actions", "trigger_owners",
                      "trigger_closure_conditions", "evidence_ids"]
 TRIAGE = {
@@ -168,6 +170,21 @@ def load_scenario(path: Path) -> tuple[dict, dict[str, dict], dict[tuple[str, st
         if value is not None and value < 0:
             raise ValueError(f"Negative rate: {pair}")
         rates[pair] = value
+    # A partial trajectory need not meet the full demand minimum. Reject only
+    # contradictions which no completion of the stated trajectory could fix.
+    phased = defaultdict(Decimal)
+    for phase in model["phases"]:
+        phased[phase["allocation_id"]] += number(phase["homes"])
+    for demand in demands:
+        aid = demand["allocation_id"]
+        rate = rates.get((aid, demand["infrastructure_type"]))
+        if rate is None or not phased[aid]:
+            continue
+        lower, upper = demand_bounds(demand)
+        maximum = number(allocations[aid].get("homes_max"))
+        if ((upper is not None and phased[aid] * rate > upper)
+                or (lower is not None and maximum is not None and maximum * rate < lower)):
+            raise ValueError(f"Demand {demand['demand_id']} conflicts with per-home rate and housing bounds")
     return data, allocations, rates
 
 
@@ -201,9 +218,24 @@ def action_queue(data: dict, catchments: list[dict], timeline: list[dict], requi
     shares = defaultdict(lambda: Decimal(0))
     for link in model["links"]:
         shares[(link["allocation_id"], link["infrastructure_type"])] += number(link["demand_share"])
+    occupations = defaultdict(list)
+    for phase in model["phases"]:
+        if number(phase["homes"]) > 0:
+            occupations[phase["allocation_id"]].append(phase)
     assessed_allocations = {demand["allocation_id"] for demand in data["demands"]}
     for allocation in data["allocations"]:
         aid = allocation["allocation_id"]
+        phases = occupations[aid]
+        if phases:
+            maximum = number(allocation.get("homes_max"))
+            total = sum(number(p["homes"]) for p in phases)
+            if maximum is None or total < maximum:
+                gap = "Unknown housing upper bound" if maximum is None else f"{maximum - total} homes to upper bound"
+                refs = set(allocation.get("evidence_ids", []))
+                refs.update(e for phase in phases for e in phase["evidence_ids"])
+                add("allocation", aid, "REVIEW_PHASE_COVERAGE",
+                    f"{gap}. Reconcile the trajectory or record the partial scenario scope.",
+                    ";".join(sorted(refs)))
         if aid not in assessed_allocations:
             status = allocation.get("assessment_status")
             if status == "NON_DWELLING_REVIEWED":
@@ -218,17 +250,14 @@ def action_queue(data: dict, catchments: list[dict], timeline: list[dict], requi
                     ";".join(allocation.get("evidence_ids", [])))
         for dependency in allocation.get("qualitative_dependencies", []):
             if dependency.get("occupation_trigger") and dependency.get("trigger_status", "UNRESOLVED") == "UNRESOLVED":
-                first = min((p["occupation_date"] for p in model["phases"]
-                             if p["allocation_id"] == aid and number(p["homes"]) > 0), default="")
+                first = min((p["occupation_date"] for p in phases), default="")
                 add("allocation", aid, "RESOLVE_QUALITATIVE_TRIGGER",
                     dependency["occupation_trigger"],
                     ";".join(dependency["evidence_ids"]), first,
                     dependency["responsible_body"], dependency["closure_condition"])
-    unlinked_phases = defaultdict(list)
-    for phase in model["phases"]:
-        if number(phase["homes"]) > 0 and phase["allocation_id"] not in linked_allocations:
-            unlinked_phases[phase["allocation_id"]].append(phase)
-    for aid, phases in unlinked_phases.items():
+    for aid, phases in occupations.items():
+        if not phases or aid in linked_allocations:
+            continue
         add("allocation", aid, "UNTESTED_PHASE",
             "Dated occupation has no receiving-asset link; shared capacity remains unresolved",
             ";".join(sorted({e for p in phases for e in p["evidence_ids"]})),
@@ -404,6 +433,8 @@ def site_phase_summary(data: dict, timeline: list[dict], actions: list[dict]) ->
         phases = [p for p in data["model"]["phases"]
                   if p["allocation_id"] == aid and number(p["homes"]) > 0]
         first_occupation = min((p["occupation_date"] for p in phases), default="")
+        total = sum((number(p["homes"]) for p in phases), Decimal(0))
+        maximum = number(allocation.get("homes_max"))
         relevant = [r for r in timeline if r["asset_id"] in links[aid]
                     and first_occupation and r["occupation_date"] >= first_occupation]
         site_actions = [a for a in actions if aid in a["affected_allocations"].split(";")]
@@ -420,6 +451,8 @@ def site_phase_summary(data: dict, timeline: list[dict], actions: list[dict]) ->
             a in kinds for a in ("CONFIRM_RECEIVING_ASSET", "CONFIRM_ASSET_MAPPING")
         ):
             assessment = "CAPACITY_OR_CATCHMENT_UNRESOLVED"
+        elif "REVIEW_PHASE_COVERAGE" in kinds:
+            assessment = "PHASE_COVERAGE_UNRESOLVED"
         else:
             assessment = "LINKED_ASSETS_WITHIN_MODELLED_SCENARIO_ONLY"
         refs = set(allocation.get("evidence_ids", []))
@@ -428,6 +461,9 @@ def site_phase_summary(data: dict, timeline: list[dict], actions: list[dict]) ->
         triggers = [a for a in site_actions if a["action"] == "RESOLVE_QUALITATIVE_TRIGGER"]
         rows.append({"allocation_id": aid, "site_name": allocation.get("name", ""),
                      "first_occupation_date": first_occupation,
+                     "last_occupation_date": max((p["occupation_date"] for p in phases), default=""),
+                     "phased_homes": str(total) if phases else "",
+                     "unphased_to_max": str(maximum - total) if maximum is not None and phases else "",
                      "phase_assessment": assessment,
                      "unresolved_actions": ";".join(sorted(kinds)),
                      "trigger_owners": ";".join(sorted({a["responsible_body"] for a in triggers})),
